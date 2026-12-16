@@ -1,0 +1,239 @@
+{
+  "name": "Fighter Traits",
+  "description": "Drilled steel and a practised eye: order the blows so each opens the next, build strength through the fight, and turn every guard into an answer.",
+  "traitGroups": [
+    {
+      "name": "Fighter",
+      "description": "Focuses on the order of the blows: attacks that pay off in pairs and threes, guards that answer the attacker, and a drilled hand that keeps the right card ready.",
+      "color": { "r": 0.722, "g": 0.525, "b": 0.247, "a": 1.0 },
+      "palette": { "primary": { "ground": "#b8863f", "lines": "#c69e65" }, "dark": { "ground": "#290b01", "lines": "#611601" }, "light": { "ground": "#f2e8d9", "lines": "#e0cdbc" } },
+      "traits": [
+        {
+          "name": "Growing Rage",
+          "icon": "Target",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Power",
+              "parameters": [ -1, 1 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Weapons Training",
+          "icon": "QuickDraw",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Trait"
+            },
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 10 ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Improve",
+                  "parameters": [ 0, -1, "library" ],
+                  "children": [
+                    {
+                      "name": "Attack"
+                    },
+                    {
+                      "name": "Cost",
+                      "parameters": [ -1 ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Sparring Practice",
+          "icon": "SerratedBlade",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Cost",
+                  "parameters": [ -1 ]
+                }
+              ]
+            },
+            {
+              "name": "MoveCard",
+              "parameters": [ -1, 1, "hand", "library", "random" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Controlled Anger",
+          "icon": "ShieldWall",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Trait"
+            },
+            {
+              "name": "OnModifierGained",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Power",
+                  "parameters": [ 0, 0 ]
+                },
+                {
+                  "name": "Fortitude",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Grey Beard",
+          "icon": "Scales",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Vitality",
+              "parameters": [ 0, 10 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Locked Shields",
+          "icon": "Tower",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Trait"
+            },
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "AreaOfEffect",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Warrior's March",
+          "icon": "Drum",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Trait"
+            },
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Speed",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Tactical Assessment",
+          "icon": "Quiver",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Trait"
+            },
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Weakness",
+                  "parameters": [ 0, 1 ]
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Commanding Presence",
+          "icon": "Stake",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Trait"
+            },
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "AreaOfEffect",
+                  "parameters": [ 10 ]
+                },
+                {
+                  "name": "Exhaust"
+                }
+              ]
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

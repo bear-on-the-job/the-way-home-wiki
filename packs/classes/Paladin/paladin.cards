@@ -1,0 +1,1484 @@
+{
+  "name": "Paladin",
+  "description": "Oath, ward and mercy: stand behind a guard of faith, mend what the fight breaks, wash away what the foe lays on you, and smite hardest while the ward still holds.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Oathbound Strike",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Shining Strike",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 0.5 ]
+          },
+          {
+            "name": "AdjustHealth",
+            "parameters": [ 2 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Steel Guard",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Righteous Strike",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Hallowed Blow",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Punish",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Conversion",
+          "parameters": [ "block", "damage", 0.5 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Zealous Charge",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ 1, "after" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Resolute Strike",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Fortitude"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Shielded Swing",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Multi",
+          "parameters": [ 1 ],
+          "children": [
+            {
+              "name": "Protection",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Rebuking Blow",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 3 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Shield of Faith",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Oath of Devotion",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Plating",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Bulwark",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ 1, "after" ],
+          "children": [
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.25 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Keep the Faith",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 1 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Gleaming Shield",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Rebuff",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Unbowed",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Lay on Hands",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Poison"
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Oath of Vengeance",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "Power",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "Power",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Divine Favor",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "library", "choose" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Consecrated Arms",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Vow of Courage",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Anoint",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Burn"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Bleed"
+            }
+          ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Holy Avenger",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 3 ]
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 1 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Divine Smite",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Protection"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 8 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Judgement",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Closing Verdict",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.25 ]
+            }
+          ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 1 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Blinding Strike",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Aura of Protection",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Sacred Shield",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Retribution",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Sentinel",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Avenging Guard",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Oath of the Ancients",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Oath of Glory",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Crusader's Resolve",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            }
+          ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Cleansing Light",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            }
+          ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Oath of Redemption",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 3, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Wrath of the Righteous",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Lay to Rest",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.5 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Bastion",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Champion's Oath",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Unbreakable Vow",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Oath of Conquest",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ -1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Paragon",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            }
+          ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Judgment Day",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 10 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Aegis of the Dawn",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 8 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Poison"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Burn"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Bleed"
+            }
+          ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Holy Crusade",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "OnModifierGained",
+          "parameters": [ -1, 1 ],
+          "children": [
+            {
+              "name": "Protection"
+            },
+            {
+              "name": "Might",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ -1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

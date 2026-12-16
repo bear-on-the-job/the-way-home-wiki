@@ -1,0 +1,238 @@
+{
+  "name": "Wizard Traits",
+  "description": "Prepared spells and a well-kept book: hold the right page until it is needed, call back what you have studied, and meet every blow with a ward.",
+  "traitGroups": [
+    {
+      "name": "Wizard",
+      "description": "Focuses on the prepared page: spells kept in hand until their moment, a steady flow of draws, and wards that slow and weaken the attacker.",
+      "color": { "r": 0.333, "g": 0.4, "b": 0.784, "a": 1.0 },
+      "palette": { "primary": { "ground": "#5566c8", "lines": "#777fd3" }, "dark": { "ground": "#00004f", "lines": "#212170" }, "light": { "ground": "#d7eeff", "lines": "#b2c9d9" } },
+      "traits": [
+        {
+          "name": "Smoldering Inscription",
+          "icon": "Tremor",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ 0, 1 ],
+              "children": [
+                {
+                  "name": "Burn",
+                  "parameters": [ 0, 0 ]
+                },
+                {
+                  "name": "Might",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Icy Touch",
+          "icon": "Notes",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Slow",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Static Buildup",
+          "icon": "RuneStone",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Trait"
+            },
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Stun",
+                  "parameters": [ 0, 0 ]
+                },
+                {
+                  "name": "Power",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Glyph of Stone",
+          "icon": "Pillar",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Plating",
+                  "parameters": [ 0, 10 ]
+                },
+                {
+                  "name": "Exhaust"
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Unraveling Aura",
+          "icon": "Granite",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Weakness",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Borrowed Time",
+          "icon": "Strata",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Slow"
+                },
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Bookmark",
+          "icon": "Banner",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Modifier"
+                },
+                {
+                  "name": "Innate"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Cross Reference",
+          "icon": "WarHorn",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "MoveCard",
+                  "parameters": [ 0, 1, "discard", "hand" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Arcane Battery",
+          "icon": "Weight",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Preserve",
+              "parameters": [ -1, 3 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

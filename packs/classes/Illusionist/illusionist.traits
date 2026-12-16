@@ -1,0 +1,221 @@
+{
+  "name": "Illusionist Traits",
+  "description": "Smoke, mirrors and a quick hand: leave foes dazed and their blows faltering, strike from behind a double that was never there, and always have the next card up your sleeve.",
+  "traitGroups": [
+    {
+      "name": "Illusionist",
+      "description": "Focuses on the act: dazed foes that pay for every stumble, a convincing double to open the show, armour painted on, and a fresh card always up the sleeve.",
+      "color": { "r": 0.480, "g": 0.400, "b": 0.780, "a": 1.0 },
+      "palette": { "primary": { "ground": "#7a66c7", "lines": "#9585d2" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Splintered Spotlight",
+          "icon": "Target",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Stun",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Convincing Double",
+          "icon": "Lance",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "AddCard",
+              "parameters": [ 1, 2, "hand", "Phantom Strike" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Rude Awakening",
+          "icon": "Bell",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Stun"
+                },
+                {
+                  "name": "Damage",
+                  "parameters": [ 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Understudy",
+          "icon": "BoltShield",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Innate"
+                },
+                {
+                  "name": "EquipmentBlock",
+                  "parameters": [ 0.5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Painted Armor",
+          "icon": "Gauntlet",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardDrawn",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Plating",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Empty Threats",
+          "icon": "Hibernation",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Weakness"
+                },
+                {
+                  "name": "Lethargy",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Rehearsed Disappearance",
+          "icon": "Footprints",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Mirror Script",
+          "icon": "Icicles",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Innate"
+                },
+                {
+                  "name": "Cost",
+                  "parameters": [ -1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Up the Sleeve",
+          "icon": "QuickDraw",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "DrawCards",
+              "parameters": [ 3, 1 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

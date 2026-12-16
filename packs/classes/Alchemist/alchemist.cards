@@ -1,0 +1,1399 @@
+{
+  "name": "Alchemist",
+  "description": "A flask for every ailment: smoke that weakens, acid that eats through armour, fumes that sap strength and venom that lingers, each mixture priming the next reaction.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Pestle Swing",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Acid Flask",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "Damage",
+            "parameters": [ 4 ]
+          },
+          {
+            "name": "Frailty",
+            "parameters": [ 0, 1 ]
+          },
+          {
+            "name": "Pierce",
+            "parameters": [ 3 ]
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "Ranged",
+            "parameters": [ 10, 0 ]
+          }
+        ]
+      },
+      {
+        "name": "Leather Apron",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Flask Toss",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Fire Flask",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "FireDamage",
+              "parameters": [ 5 ]
+            }
+          ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Venom Vial",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Acid Splash",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Smoke Bomb",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Tainted Strike",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "WeaponRange"
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 3 ]
+        }
+      ]
+    },
+    {
+      "name": "Tar Flask",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Ice Flask",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            }
+          ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Lab Coat",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Corrosive Parry",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Flash Powder",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Fume Hood",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Choking Fumes",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Healing Salve",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 1, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Brew",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "library", "choose" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Transmute",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "exhaust", "choose" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Quick Mix",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Distill",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Poison"
+            }
+          ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Catalyst",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Recipe Book",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "library", "hand", "choose" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Sleeping Gas",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Alchemical Fire",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "FireDamage",
+          "parameters": [ 12 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 9 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Explosive Reaction",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "FireDamage",
+          "parameters": [ 10 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 10 ]
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Corrosive Flask",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Virulent Dose",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Toxic Cloud",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Antidote",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Poison"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Burn"
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Numbing Mist",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Flashpoint",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Ironhide Tonic",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Philosopher's Stone",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Elixir of Life",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Vaporize",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "AreaOfEffect",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Bandolier",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AddCard",
+          "parameters": [ 0, 2, "hand", "Acid Flask" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Mutagen",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Volatile Mixture",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "FireDamage",
+              "parameters": [ 6 ]
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 3 ]
+            },
+            {
+              "name": "Vulnerable",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Plague Bomb",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 10 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 8 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Acid Rain",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Panacea",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Poison"
+            }
+          ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Burn"
+            }
+          ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Corrosion",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Lingering Fumes",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ -1, 1 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Weakness",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Midas Touch",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "exhaust", "hand", "choose" ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Chain Reaction",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "FireDamage",
+              "parameters": [ 8 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 10 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Burn"
+            },
+            {
+              "name": "Vulnerable",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "Weakness",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "Lethargy",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Alkahest",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "The Great Work",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ -1, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "Lethargy",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ -1, 1 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "Frailty",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ -1, 1 ],
+          "children": [
+            {
+              "name": "Burn"
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "Innate"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    }
+  ]
+}

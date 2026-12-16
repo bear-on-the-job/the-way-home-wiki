@@ -1,0 +1,226 @@
+{
+  "name": "Shaman Traits",
+  "description": "Totems of fire, stone and wind: plant them to strengthen everyone inside the circle, set the foe alight with spirit fire, and let storm, quake and the ghost wolf slow and bleed whatever still stands.",
+  "traitGroups": [
+    {
+      "name": "Shaman",
+      "description": "Focuses on the circle: totems that shelter the allies around them, spirit fire that follows frost and answers every blow, and counsel from the ancestors as the fight opens.",
+      "color": { "r": 0.240, "g": 0.560, "b": 0.640, "a": 1.0 },
+      "palette": { "primary": { "ground": "#3d8fa3", "lines": "#64a5b5" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Elemental Accord",
+          "icon": "Avalanche",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Slow"
+                },
+                {
+                  "name": "Burn",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Ashes of the Old",
+          "icon": "Bonfire",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Burn",
+                  "parameters": [ 0, 4 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Spirit Brand",
+          "icon": "HornedHelm",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Innate"
+                },
+                {
+                  "name": "Bleed",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Sheltering Circle",
+          "icon": "IceShield",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Plating",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Ancestral Embers",
+          "icon": "Cauterize",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Burn",
+                  "parameters": [ 0, 4 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Spirit Hide",
+          "icon": "Hibernation",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Burn"
+                },
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "First Carving",
+          "icon": "Anvil",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Innate"
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Listening Stones",
+          "icon": "RuneStone",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Ancestral Counsel",
+          "icon": "Drum",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "DrawCards",
+              "parameters": [ 2, 1 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

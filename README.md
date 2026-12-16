@@ -1,5 +1,6 @@
 # The Way Home wiki
 
-The trait groups, traits and cards of The Way Home, with the tooltips the game shows, as a static page: open
-`index.html` or the GitHub Pages site. Built from the game's own content and code by its private repository
-(`Tools/Publish-Wiki.ps1`); edits here are overwritten on the next build.
+The trait groups, traits and cards of The Way Home, with the tooltips the game shows, as a static page: open the
+GitHub Pages site (the page fetches its files, so it needs http, not `file://`). The page loads the game's own pack
+files (`packs/`) and renders them in the browser with the game's own code compiled to WebAssembly (`_framework/`).
+Copied here by the private repository's `Tools/Publish-Wiki.ps1`; edits here are overwritten on the next publish.

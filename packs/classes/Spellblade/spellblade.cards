@@ -1,0 +1,1370 @@
+{
+  "name": "Spellblade",
+  "description": "Steel with a spell behind it: blows ordered so that each feeds the next, and the weapon's own bite sent across the field as a spell that goes straight through a guard.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Arcane Strike",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Jab",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 0.75 ]
+          },
+          {
+            "name": "Pierce",
+            "parameters": [ 3 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "Ranged",
+            "parameters": [ 15, 0 ]
+          }
+        ]
+      },
+      {
+        "name": "Hilt Guard",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Flame Edge",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Arcane Slash",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Rune Strike",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ 1, "after" ],
+          "children": [
+            {
+              "name": "FireDamage",
+              "parameters": [ 3 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Runic Thrust",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Rime Cut",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Cantrip",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "self", "library" ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Arcane Flourish",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "both" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.25 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Pivot Cut",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ 1, "both" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.25 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Frost Edge",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Spell Parry",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Warding Sigil",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Weakness"
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Burning Guard",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Burn",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Glancing Parry",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ 1, "after" ],
+          "children": [
+            {
+              "name": "Plating",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Layered Ward",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Shock Edge",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Keen Edge",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, -1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Pierce",
+              "parameters": [ 3 ]
+            }
+          ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Focus",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Quickcast",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "discard", "hand", "choose" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Inscribe Rune",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "library" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "FireDamage",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Gather Mana",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Spellstrike",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Burn",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Lightning Edge",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Steel Song",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Pierce",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Sigil Strike",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "FireDamage",
+              "parameters": [ 5 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Steel Wind",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 18, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Cascading Sigils",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Arcane Ward",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Absorb Elements",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "Burn"
+            }
+          ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Void Edge",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Spellguard",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Burning Riposte",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "FireDamage",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Twin Enchant",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AddCard",
+          "parameters": [ 0, 1, "hand", "Flame Edge" ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 0, 1, "hand", "Frost Edge" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Elemental Weapon",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ -1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Weave",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "hand" ],
+          "children": [
+            {
+              "name": "Modifier"
+            },
+            {
+              "name": "Retain",
+              "parameters": [ 0, 1, "self" ]
+            }
+          ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "War Magic",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AddCard",
+          "parameters": [ 0, 2, "hand", "Cantrip" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Spell Cleave",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Blink Strike",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 8 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "self", "library" ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Arcane Barrage",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 20, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Steel and Sorcery",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "Power",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Mirror Parry",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 8 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "self", "hand" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Eldritch Knight",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "OnCardPlayed",
+          "parameters": [ -1, 2 ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Fortitude",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "OnCardPlayed",
+          "parameters": [ -1, 2 ],
+          "children": [
+            {
+              "name": "Defense"
+            },
+            {
+              "name": "Power",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Arcane Surge",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Worldcleaver",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "both" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 10 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 20, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Bladesinger",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Defense"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.5 ]
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Runeforged Arsenal",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Improve",
+          "parameters": [ 0, -1, "library" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "FireDamage",
+              "parameters": [ 3 ]
+            },
+            {
+              "name": "Pierce",
+              "parameters": [ 3 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "Innate"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    }
+  ]
+}

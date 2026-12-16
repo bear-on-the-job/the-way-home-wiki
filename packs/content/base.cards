@@ -1,0 +1,72 @@
+{
+  "name": "Base",
+  "cards": [
+    {
+      "name": "Strike",
+      "description": "",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Melee"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/sword-strike-2"
+      }
+    },
+    {
+      "name": "Strong Strike",
+      "description": "",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Melee"
+        }
+      ],
+      "animation": { "speed": "slow" },
+      "imageData": {
+        "resourceName": "Texture/Cards/sword-strike-2"
+      }
+    },
+    {
+      "name": "Block",
+      "description": "",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "name": "Cleric Traits",
+  "description": "A healer who stands among the wounded: prayers that mend every ally in reach, light strikes that give a little life back, and wards that answer a blow with mercy for the whole company.",
+  "traitGroups": [
+    {
+      "name": "Cleric",
+      "description": "Focuses on mercy shared: strikes and guards that mend a little every time, healing that hardens into strength, and prayers kept ready for the moment they are needed.",
+      "color": { "r": 0.894, "g": 0.835, "b": 0.596, "a": 1.0 },
+      "palette": { "primary": { "ground": "#e4d598", "lines": "#e9ddad" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Tithe of Light",
+          "icon": "Blaze",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Mercy's Edge",
+          "icon": "Cauterize",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, 6 ],
+              "children": [
+                {
+                  "name": "Power",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Unanswered Prayer",
+          "icon": "Trumpet",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "FireDamage",
+                  "parameters": [ 4 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Sanctuary Bell",
+          "icon": "Bell",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Fortitude",
+              "parameters": [ 1, 2 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Last Candle",
+          "icon": "Bonfire",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierGained",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Vulnerable"
+                },
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Gentle Hands",
+          "icon": "Bandage",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Daily Devotion",
+          "icon": "Banner",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Innate"
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Illuminated Script",
+          "icon": "Notes",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Book of Offices",
+          "icon": "SpellBook",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

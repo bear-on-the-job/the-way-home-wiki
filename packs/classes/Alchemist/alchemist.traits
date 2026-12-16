@@ -1,0 +1,242 @@
+{
+  "name": "Alchemist Traits",
+  "description": "A flask for every ailment: smoke that weakens, acid that eats through armour, fumes that sap strength and venom that lingers, each mixture priming the next reaction.",
+  "traitGroups": [
+    {
+      "name": "Alchemist",
+      "description": "Focuses on the afflictions themselves: residues that turn each ailment into another, safety gear that pays for every cloud thrown, and a tidy bench that rewards steady work.",
+      "color": { "r": 0.420, "g": 0.680, "b": 0.300, "a": 1.0 },
+      "palette": { "primary": { "ground": "#6bad4c", "lines": "#89bd70" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Catalytic Residue",
+          "icon": "VenomEye",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Poison"
+                },
+                {
+                  "name": "Vulnerable",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Pressure Cooker",
+          "icon": "Blaze",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Burn",
+                  "parameters": [ 0, 5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Reactive Solvent",
+          "icon": "BrokenChain",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Frailty",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Safety Goggles",
+          "icon": "Visor",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Weakness"
+                },
+                {
+                  "name": "Plating",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Buffered Solution",
+          "icon": "Bandage",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Antivenom Reserve",
+          "icon": "Antidote",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Innate"
+                },
+                {
+                  "name": "Fortitude",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Clean Glassware",
+          "icon": "IceBlock",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Vulnerable"
+                },
+                {
+                  "name": "Energy",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Three-Part Formula",
+          "icon": "Weight",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Personal Recipe",
+          "icon": "Snowdrift",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1392 @@
+{
+  "name": "Barbarian",
+  "description": "Rage, scars and heavy iron: pay in blood for blows that land harder, and stay standing to swing again.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Fury Strike",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ],
+        "imageData": {
+          "resourceName": "Texture/Cards/barbarian/fury-strike"
+        }
+      },
+      {
+        "name": "Shout",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "Weakness",
+            "parameters": [ 0, 2 ]
+          },
+          {
+            "name": "AreaOfEffect",
+            "parameters": [ 0, 10 ]
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "Ranged",
+            "parameters": [ 10, 0 ]
+          }
+        ],
+        "animation": { "effect": "sonic" },
+        "imageData": {
+          "resourceName": "Texture/Cards/barbarian/shout"
+        }
+      },
+      {
+        "name": "Guard",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ],
+        "imageData": {
+          "resourceName": "Texture/Cards/barbarian/guard"
+        }
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Reckless Strike",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/reckless-strike"
+      }
+    },
+    {
+      "name": "Finisher",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.25 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/finisher"
+      }
+    },
+    {
+      "name": "Frenzied Strikes",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.25 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/frenzied-strikes"
+      }
+    },
+    {
+      "name": "Open Wounds",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow", "effect": "blood" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/open-wounds"
+      }
+    },
+    {
+      "name": "Bone Breaker",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/bone-breaker"
+      }
+    },
+    {
+      "name": "Tackle",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "effect": "physical" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/tackle"
+      }
+    },
+    {
+      "name": "Momentum Strike",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ 1, "before" ],
+          "children": [
+            {
+              "name": "Cost",
+              "parameters": [ -3 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/momentum-strike"
+      }
+    },
+    {
+      "name": "Shield Breaker",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/shield-breaker"
+      }
+    },
+    {
+      "name": "Build Up",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Multi",
+          "parameters": [ 1 ],
+          "children": [
+            {
+              "name": "Might",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Power",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/build-up"
+      }
+    },
+    {
+      "name": "Skullsplitter",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "discard", "library", "random" ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/skullsplitter"
+      }
+    },
+    {
+      "name": "Brace Yourself",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "self", "library" ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/brace-yourself"
+      }
+    },
+    {
+      "name": "Thick Skin",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/thick-skin"
+      }
+    },
+    {
+      "name": "Shake it Off",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/shake-it-off"
+      }
+    },
+    {
+      "name": "Scar Tissue",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/scar-tissue"
+      }
+    },
+    {
+      "name": "Deflect",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/deflect"
+      }
+    },
+    {
+      "name": "War Cry",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/war-cry"
+      }
+    },
+    {
+      "name": "Howl",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -3 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/howl"
+      }
+    },
+    {
+      "name": "Battle Scars",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Vitality",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/battle-scars"
+      }
+    },
+    {
+      "name": "Rage",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -3 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/rage"
+      }
+    },
+    {
+      "name": "Feral Instinct",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/feral-instinct"
+      }
+    },
+    {
+      "name": "Whirlwind",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/whirlwind"
+      }
+    },
+    {
+      "name": "Ground Slam",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/ground-slam"
+      }
+    },
+    {
+      "name": "Hamstring",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 1, 5 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "effect": "physical" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/hamstring"
+      }
+    },
+    {
+      "name": "Death Wish",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "AdjustHealth",
+              "parameters": [ -3 ]
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 2.0 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/death-wish"
+      }
+    },
+    {
+      "name": "Shatter",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 2.0 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/shatter"
+      }
+    },
+    {
+      "name": "Preparation Strike",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ 1, "after" ],
+          "children": [
+            {
+              "name": "Cost",
+              "parameters": [ -3 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/preparation-strike"
+      }
+    },
+    {
+      "name": "Crush",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 3.0 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/crush"
+      }
+    },
+    {
+      "name": "Iron Will",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/iron-will"
+      }
+    },
+    {
+      "name": "Unbreakable",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Vitality",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/unbreakable"
+      }
+    },
+    {
+      "name": "Fearless",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/fearless"
+      }
+    },
+    {
+      "name": "Parry",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/parry"
+      }
+    },
+    {
+      "name": "Berserker's Bargain",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -5 ]
+        },
+        {
+          "name": "Invulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/berserkers-bargain"
+      }
+    },
+    {
+      "name": "Bloodlust",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 2, -2 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 2, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/bloodlust"
+      }
+    },
+    {
+      "name": "Second Wind",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/second-wind"
+      }
+    },
+    {
+      "name": "Savage Leap",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Speed",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/savage-leap"
+      }
+    },
+    {
+      "name": "Execute",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 2.0 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/execute"
+      }
+    },
+    {
+      "name": "Avalanche",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Multi",
+              "parameters": [ 1 ],
+              "children": [
+                {
+                  "name": "Might",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/avalanche"
+      }
+    },
+    {
+      "name": "Dominate",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "Multi",
+          "parameters": [ 1 ],
+          "children": [
+            {
+              "name": "Might",
+              "parameters": [ 0, 2 ]
+            },
+            {
+              "name": "Protection",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" },
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/dominate"
+      }
+    },
+    {
+      "name": "Fortress",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Might"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 1.5 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/fortress"
+      }
+    },
+    {
+      "name": "Blood for Blood",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/blood-for-blood"
+      }
+    },
+    {
+      "name": "Undying Fury",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ -1, 1 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "Might",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/undying-fury"
+      }
+    },
+    {
+      "name": "Primal Scream",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/primal-scream"
+      }
+    },
+    {
+      "name": "Ragnarok",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            },
+            {
+              "name": "Might",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Power",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Vulnerable",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Frailty",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/ragnarok"
+      }
+    },
+    {
+      "name": "Last Stand",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/last-stand"
+      }
+    },
+    {
+      "name": "Cataclysm",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Innate"
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, -1, "library" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Cost",
+              "parameters": [ -5 ]
+            },
+            {
+              "name": "Exhaust"
+            }
+          ]
+        }
+      ],
+      "imageData": {
+        "resourceName": "Texture/Cards/barbarian/cataclysm"
+      }
+    }
+  ]
+}

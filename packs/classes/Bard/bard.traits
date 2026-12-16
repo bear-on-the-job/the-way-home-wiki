@@ -1,0 +1,226 @@
+{
+  "name": "Bard Traits",
+  "description": "Songs of Power and Fortitude, ordered attacks that build on each other, counter-notes and a steady supply of cards.",
+  "traitGroups": [
+    {
+      "name": "Bard",
+      "description": "Focuses on the performance: refrains that answer each other, a steady note to rest on, and the songbook close at hand.",
+      "color": { "r": 0.640, "g": 0.360, "b": 0.620, "a": 1.0 },
+      "palette": { "primary": { "ground": "#c4527b", "lines": "#d97a9c" }, "dark": { "ground": "#2c0a11", "lines": "#4d1a25" }, "light": { "ground": "#efe3cc", "lines": "#d9c6a3" } },
+      "traits": [
+        {
+          "name": "Rising Tempo",
+          "icon": "Notes",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Trait"
+            },
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Multi",
+                  "children": []
+                },
+                {
+                  "name": "Power",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Mocking Verse",
+          "icon": "Shout",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Weakness"
+                },
+                {
+                  "name": "Vulnerable",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Cue the Chorus",
+          "icon": "WarHorn",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Vulnerable",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Charming Smile",
+          "icon": "Trumpet",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Weakness",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Steadying Song",
+          "icon": "Gust",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Held Refrain",
+          "icon": "Eye",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Carrying Voice",
+          "icon": "Quiver",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "ActionCost",
+                  "parameters": [ 0 ]
+                },
+                {
+                  "name": "AreaOfEffect",
+                  "parameters": [ 5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Keep the Beat",
+          "icon": "Horizon",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Opening Number",
+          "icon": "SpellBook",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "AddCard",
+              "parameters": [ 0, 2, "hand", "Merry Verse" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

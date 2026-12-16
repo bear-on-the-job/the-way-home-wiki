@@ -1,0 +1,1308 @@
+{
+  "name": "Wizard",
+  "description": "Prepared spells and a well-kept book: hold the right page until it is needed, call back what you have studied, and meet every blow with a ward.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Scholar's Strike",
+        "description": "",
+        "count": 2,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 0.75 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          },
+          {
+            "name": "DrawCards",
+            "parameters": [ 1, 1 ]
+          }
+        ]
+      },
+      {
+        "name": "Magic Missile",
+        "description": "",
+        "count": 2,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "Multi",
+            "children": [
+              {
+                "name": "Damage",
+                "parameters": [ 5 ]
+              }
+            ],
+            "parameters": [ 3 ]
+          },
+          {
+            "name": "Pierce",
+            "parameters": [ 5 ]
+          },
+          {
+            "name": "Ranged",
+            "parameters": [ 15, 0 ]
+          }
+        ]
+      },
+      {
+        "name": "Scholar's Guard",
+        "description": "",
+        "count": 2,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.5 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "MoveCard",
+            "parameters": [ 1, 1, "hand", "discard", "choose" ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Combust",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Burn",
+          "parameters": [ 0, 9 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Ray of Frost",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 5 ]
+            }
+          ],
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Arcane Blast",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.5 ]
+        },
+        {
+          "name": "WeaponRange"
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 2 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Acid Spray",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Poison",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 5 ]
+        }
+      ]
+    },
+    {
+      "name": "Superheat",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "WeaponRange"
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Burn"
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 15 ]
+            }
+          ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Shocking Grasp",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Stun",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15 ]
+        }
+      ]
+    },
+    {
+      "name": "Shield",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Mage Armor",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Exhaust"
+        }
+      ]
+    },
+    {
+      "name": "Force Bubble",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 3 ]
+        }
+      ]
+    },
+    {
+      "name": "Absorb",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Might",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Fire Ward",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Draining Ward",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Mobius Shield",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "self", "hand" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        }
+      ]
+    },
+    {
+      "name": "Prestidigitation",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "library", "choose" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Arcane Study",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, 1, "hand", "discard" ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, 1, "hand", "exhaust" ]
+        }
+      ]
+    },
+    {
+      "name": "Spell Focus",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Preserve",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Tutor",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "library", "hand", "choose" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Recall",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, 2, "discard", "hand", "choose" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Quiet Study",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Lightning Arc",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "WeaponRange"
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Stun",
+              "parameters": [ 0, 0 ]
+            },
+            {
+              "name": "WeaponDamage"
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 4 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Cone of Cold",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Slow",
+          "parameters": [ 2, 10 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Disintegrate",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Burn",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Mind Spike",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 25, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Empowered Blast",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponRange"
+        },
+        {
+          "name": "Multi",
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            },
+            {
+              "name": "Enhance",
+              "children": [
+                {
+                  "name": "Power",
+                  "parameters": [ 0, 0 ]
+                },
+                {
+                  "name": "WeaponDamage",
+                  "parameters": [ 0.75 ]
+                }
+              ]
+            }
+          ],
+          "parameters": [ -1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Counterspell",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Invulnerable",
+          "parameters": [ 0, 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Ritual Casting",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 2, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Purity Seal",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 3 ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Runic Ward",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Protection",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        }
+      ]
+    },
+    {
+      "name": "Circle of Warding",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Protection",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Spellbook",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, 3, "hand", "discard", "choose" ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 0, 3, "hand", "Magic Missile" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, -1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Cost",
+              "parameters": [ -1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        }
+      ]
+    },
+    {
+      "name": "Haste",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Speed",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Speed",
+          "parameters": [ 2, 5 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Mist Form",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, -1, "hand", "discard" ]
+        },
+        {
+          "name": "Speed",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Invulnerable",
+          "parameters": [ 0, 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Spell Slot",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, 1, "library", "hand", "choose" ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "hand" ],
+          "children": [
+            {
+              "name": "Modifier"
+            },
+            {
+              "name": "Retain",
+              "parameters": [ 0, 1, "self" ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        }
+      ]
+    },
+    {
+      "name": "Ancient Scroll",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, -1, "hand", "discard" ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Forked Lightning",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 2, "hand", "Forked Lightning" ]
+        },
+        {
+          "name": "Exhaust"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Arcane Lance",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 50 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponRange"
+        },
+        {
+          "name": "WeaponModifiers"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Elemental Blast",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 3 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Contingency",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "self", "library" ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Arcane Mastery",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Arcane Conversion",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Enhance",
+          "children": [
+            {
+              "name": "Burn",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Might",
+              "parameters": [ 0, 5 ]
+            }
+          ]
+        },
+        {
+          "name": "Enhance",
+          "children": [
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 0, 10 ]
+            }
+          ]
+        },
+        {
+          "name": "Enhance",
+          "children": [
+            {
+              "name": "Poison",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Cleanse",
+              "parameters": [ 0, -1 ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Archmage",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Time Stop",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Stun",
+          "parameters": [ 0, 20 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 20 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 20 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 20 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Exhaust"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Rewrite Reality",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ -1, 1 ]
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ -1, 1 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -1, 2 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ -1, 1 ],
+          "children": []
+        },
+        {
+          "name": "Exhaust"
+        }
+      ]
+    },
+    {
+      "name": "Wish",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, 1, "exhaust", "hand" ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, 1, "library", "hand" ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, 1, "discard", "hand" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Channel",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Multi",
+          "children": [
+            {
+              "name": "Power",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Might",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "MoveCard",
+              "parameters": [ 0, 1, "hand", "exhaust", "random" ]
+            }
+          ],
+          "parameters": [ -1 ]
+        }
+      ]
+    }
+  ]
+}

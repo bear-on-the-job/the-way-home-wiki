@@ -1,0 +1,240 @@
+{
+  "name": "Warlock Traits",
+  "description": "A pact paid in blood: spend your own health to poison, bleed and wither the foe, and let the curses finish what the first blow began.",
+  "traitGroups": [
+    {
+      "name": "Warlock",
+      "description": "Focuses on the bargain's terms: curses that pay out, a patron that covers the debt, and loopholes in the contract.",
+      "color": { "r": 0.560, "g": 0.240, "b": 0.420, "a": 1.0 },
+      "palette": { "primary": { "ground": "#8f3d6b", "lines": "#a56489" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Fine Print",
+          "icon": "Snake",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Innate"
+                },
+                {
+                  "name": "Poison",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Compound Interest",
+          "icon": "Heartbeat",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, -6 ],
+              "children": [
+                {
+                  "name": "Power",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Signed in Blood",
+          "icon": "VenomDagger",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ -1 ]
+                },
+                {
+                  "name": "Damage",
+                  "parameters": [ 4 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Patron's Collateral",
+          "icon": "HeatWall",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Curse Shelter",
+          "icon": "FlameShield",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Poison"
+                },
+                {
+                  "name": "Plating",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Debt Insurance",
+          "icon": "Scales",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, -10 ],
+              "children": [
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Loophole",
+          "icon": "Gust",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 4 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Patron's Attention",
+          "icon": "Eye",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Bleed"
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Terms of Service",
+          "icon": "Capacitor",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Energy",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

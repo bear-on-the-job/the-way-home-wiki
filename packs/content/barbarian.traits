@@ -1,0 +1,233 @@
+{
+  "name": "Barbarian Traits",
+  "description": "Rage, scars and heavy iron: pay in blood for blows that land harder, and stay standing to swing again.",
+  "traitGroups": [
+    {
+      "name": "Barbarian",
+      "description": "Focuses on raw strength and pain: might and power that build with every blow, HP spent for harder hits, and heavy cards that burn out in one great swing.",
+      "color": { "r": 0.675, "g": 0.267, "b": 0.267, "a": 1.0 },
+      "palette": { "primary": { "ground": "#9f2d27", "lines": "#bd5145" }, "dark": { "ground": "#2a201d", "lines": "#4b3d37" }, "light": { "ground": "#f2e7d0", "lines": "#d8c39b" } },
+      "traits": [
+        {
+          "name": "Red Horizon",
+          "icon": "Horizon",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Exhaust"
+                },
+                {
+                  "name": "Power",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Born for Battle",
+          "icon": "HornedHelm",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Might",
+              "parameters": [ 0, 20 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Apex Predator",
+          "icon": "Jaws",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Vulnerable"
+                },
+                {
+                  "name": "Exploit",
+                  "parameters": [ 0 ],
+                  "children": [
+                    {
+                      "name": "Vulnerable"
+                    },
+                    {
+                      "name": "WeaponDamage",
+                      "parameters": [ 0.25 ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Survival Instinct",
+          "icon": "Heartbeat",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "AdjustHealth",
+              "parameters": [ -1, 2 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Pain Tolerance",
+          "icon": "IronFist",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Fortitude",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Warforged",
+          "icon": "Anvil",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierGained",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Might"
+                },
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Unburdened",
+          "icon": "BrokenChain",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Speed",
+              "parameters": [ -1, 5 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Veteran",
+          "icon": "Medal",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                },
+                {
+                  "name": "Innate"
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Scavenger",
+          "icon": "Bones",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "MoveCard",
+              "parameters": [ -1, 1, "exhaust", "hand", "choose" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": {
+            "resourceName": null
+          },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

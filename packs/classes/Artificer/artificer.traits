@@ -1,0 +1,225 @@
+{
+  "name": "Artificer Traits",
+  "description": "Gadgets, spare parts and a bench that never stops humming: draw deep, pass parts from pile to pile, and feed every spark of energy back into the machine.",
+  "traitGroups": [
+    {
+      "name": "Artificer",
+      "description": "Focuses on the bench in motion: gadgets that hit harder the deeper you draw, plating bolted on with every spark of energy spent, and parts sorted back onto the shelf for another pass.",
+      "color": { "r": 0.700, "g": 0.560, "b": 0.300, "a": 1.0 },
+      "palette": { "primary": { "ground": "#b28f4c", "lines": "#c1a570" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Shrapnel Housing",
+          "icon": "Rivets",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardDrawn",
+              "parameters": [ -1, 5 ],
+              "children": [
+                {
+                  "name": "Improve",
+                  "parameters": [ 0, 1, "hand", "random" ],
+                  "children": [
+                    {
+                      "name": "Attack"
+                    },
+                    {
+                      "name": "Damage",
+                      "parameters": [ 3 ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Calibrated Barrel",
+          "icon": "QuickDraw",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "WeaponDamage",
+                  "parameters": [ 0.25 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Discharge Valve",
+          "icon": "Conduit",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnEnergyChanged",
+              "parameters": [ -1, -5 ],
+              "children": [
+                {
+                  "name": "Power",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Spare Plating",
+          "icon": "Buckler",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnEnergyChanged",
+              "parameters": [ -1, -3 ],
+              "children": [
+                {
+                  "name": "Plating",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Insulated Tools",
+          "icon": "Grounded",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Protection",
+              "parameters": [ 0, 3 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Emergency Bulkhead",
+          "icon": "Pillar",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "EquipmentBlock",
+                  "parameters": [ 0.25 ]
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Sorted Bins",
+          "icon": "Strata",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "MoveCard",
+              "parameters": [ -1, 1, "discard", "library", "choose" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Test Bench",
+          "icon": "Anvil",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Workshop License",
+          "icon": "Pennant",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Cost",
+                  "parameters": [ -1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

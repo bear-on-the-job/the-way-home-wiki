@@ -1,0 +1,236 @@
+{
+  "name": "Necromancer Traits",
+  "description": "Rot that spreads and graves that will not stay shut: poison the living, prey on every affliction they carry, and call back whatever was spent or buried.",
+  "traitGroups": [
+    {
+      "name": "Necromancer",
+      "description": "Focuses on the long rite: rot that pays out, guards that outlast the dead, and nothing spent staying gone.",
+      "color": { "r": 0.420, "g": 0.360, "b": 0.560, "a": 1.0 },
+      "palette": { "primary": { "ground": "#6b5c8f", "lines": "#897da5" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Festering Touch",
+          "icon": "VenomDagger",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Poison",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Prey on the Weak",
+          "icon": "Fangs",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Poison"
+                },
+                {
+                  "name": "Exploit",
+                  "parameters": [ 0 ],
+                  "children": [
+                    {
+                      "name": "Weakness"
+                    },
+                    {
+                      "name": "Damage",
+                      "parameters": [ 4 ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Grave Promotion",
+          "icon": "Medal",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardExhausted",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Might",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Ossuary",
+          "icon": "Bones",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardExhausted",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Plating",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Pallbearer's Mantle",
+          "icon": "Antidote",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Exploit",
+                  "parameters": [ 0 ],
+                  "children": [
+                    {
+                      "name": "Poison"
+                    },
+                    {
+                      "name": "Plating",
+                      "parameters": [ 0, 3 ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Death's Courtesy",
+          "icon": "Granite",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 4 ],
+              "children": [
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Name the Forgotten",
+          "icon": "Notes",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "MoveCard",
+              "parameters": [ -1, 1, "exhaust", "discard", "choose" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Grave Catalogue",
+          "icon": "SpellBook",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardDiscarded",
+              "parameters": [ -1, 4 ],
+              "children": [
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Funeral Rites",
+          "icon": "Bell",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Poison"
+                },
+                {
+                  "name": "Energy",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

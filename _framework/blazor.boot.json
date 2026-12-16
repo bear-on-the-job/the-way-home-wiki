@@ -1,0 +1,80 @@
+{
+  "mainAssemblyName": "CardEngine",
+  "resources": {
+    "hash": "sha256-fP1vVLQKJQDEaaePFmP2WLesBuVB/NWzemV9qKi3u4g=",
+    "jsModuleNative": {
+      "dotnet.native.js": "sha256-4g0GzvOXSwZvTLca4PrWJkoeltz+V9IF/hEFDcnVros="
+    },
+    "jsModuleRuntime": {
+      "dotnet.runtime.js": "sha256-ZDVyGEZEz4QOmKAwlgqf4qB6Psobwb9hIqMw9YpIo4I="
+    },
+    "wasmNative": {
+      "dotnet.native.wasm": "sha256-+2F3q3zurFW8sx65kwigUw2zFgwjOoFkS9UmsNBDsns="
+    },
+    "coreAssembly": {},
+    "assembly": {
+      "CardEngine.wasm": "sha256-5Np5b2HvQ5Bu8XbdKshX2VW2Wc04jUnjMiMVWab3N3o=",
+      "CardText.wasm": "sha256-W5bRG3os7Puiu8FbN6Ibnjh2bhMY6N2xGH0BCsTtJUQ=",
+      "Game.Core.wasm": "sha256-dtbk3pq64jvlMAlvLpCOfqOG5iXIvLVnsyKewUXxlWk=",
+      "Game.Presentation.wasm": "sha256-IHIUs4zMIid9c4zRY3mmnLlvGPi0q5OtvNf+5kMxUQ8=",
+      "Newtonsoft.Json.wasm": "sha256-XmI/69pdcu3j9MHvIvsQE0QDgNhAka8PqUZOrcPO1lw=",
+      "System.Collections.Concurrent.wasm": "sha256-PdugWmr0UtCcata1XcTkNJ9xBS5bLpunIQ/ooOt6hT4=",
+      "System.Collections.NonGeneric.wasm": "sha256-11T5KBnRf8BA9pYpUoKGA18E3U6bCA0gOHrF8EnTuoU=",
+      "System.Collections.Specialized.wasm": "sha256-A1W5Bj0u8mHIms1alDy1EB3pVhPtqqGhdRMkVWHkxjs=",
+      "System.Collections.wasm": "sha256-mc2+JnadDhFDuSoYByCZvtYjH0Zou5GQzYuFetRqU3w=",
+      "System.ComponentModel.Primitives.wasm": "sha256-o7WJS1yk+GVjDHeqSAFlwpWw8uBzBZxbwdPmh36JkYY=",
+      "System.ComponentModel.TypeConverter.wasm": "sha256-ctyx1dj4p5ickdR9YThSJOzT/m+nmPx7VvswwFCR6z8=",
+      "System.ComponentModel.wasm": "sha256-tIJE4pu+VmxRMXr/f/nvItjIOEvDnl5bC/fpEFv+Gpg=",
+      "System.Console.wasm": "sha256-H6lDPGCjrlj55OxIeWAP7ZM/QWpb4JJ1b3rHvoZZ5FY=",
+      "System.Data.Common.wasm": "sha256-83+2mNIdqUABq8rXjltO+RG4B4f+7doozSXAQmNNp8I=",
+      "System.Diagnostics.TraceSource.wasm": "sha256-7CIKESlwgIhDaTXr5nAFkcbcN4BVWGUKwP5JOsTRUwk=",
+      "System.Linq.Expressions.wasm": "sha256-Gx94rKr34uF5iOFDZ8JLbXiyG39I2QSKccKfwCchDGg=",
+      "System.Linq.wasm": "sha256-CfDCBnAujW9EMTHE99cmGhCqNGMBijLfkJ9NJIGPVeo=",
+      "System.ObjectModel.wasm": "sha256-hROZdjMaRn+CbUll0DpacN6RqJISoxrp4ysy11VxDjs=",
+      "System.Private.CoreLib.wasm": "sha256-w2zcPHQCfYaLTFR1iwoEt7dEkj7dD24oKRcKY3mMR2w=",
+      "System.Private.Uri.wasm": "sha256-Z7IircaTNlgfNvVT+vK9bOPZyzDOc9l5nUvrsUTiBK0=",
+      "System.Private.Xml.wasm": "sha256-oScVPT9e0A0SePTkHvEoxCDOf8t/KewQU3poPfaFfjU=",
+      "System.Runtime.InteropServices.JavaScript.wasm": "sha256-01T4ZrC5lUXu37SI5IDKOkK+aDA/XasZXPSJMKdg82o=",
+      "System.Runtime.Numerics.wasm": "sha256-lSGNI4tb8OCBb+QUqzKuxPuHlfTHpLw0WNFkKwJreqU=",
+      "System.Runtime.Serialization.Formatters.wasm": "sha256-cReqjCdo8RtRne1oP2Vs6vSGOhQ3EMzGJjnH3TZRV98=",
+      "System.Runtime.Serialization.Primitives.wasm": "sha256-CcwL/dbZ2ojENu1A5fU5QW9x4lVF0GSbR6OYZV2Z7xw=",
+      "System.Security.Cryptography.wasm": "sha256-MTrI4AucG7h4Ajz963WRiPSK5hkvj+RcCyQukOgwcPE=",
+      "System.Text.RegularExpressions.wasm": "sha256-klOzJ1EhQqRiSUbSzkigizsaKmRNA0T3IDhoAznPsdA=",
+      "System.wasm": "sha256-YSihFa+YInKtLQNBZCK8pNPmas5a97BeIhBK9Cl2Qx8="
+    }
+  },
+  "cacheBootResources": true,
+  "debugLevel": 0,
+  "linkerEnabled": true,
+  "globalizationMode": "invariant",
+  "runtimeConfig": {
+    "runtimeOptions": {
+      "configProperties": {
+        "Microsoft.Extensions.DependencyInjection.VerifyOpenGenericServiceTrimmability": true,
+        "System.ComponentModel.TypeConverter.EnableUnsafeBinaryFormatterInDesigntimeLicenseContextSerialization": false,
+        "System.Diagnostics.Debugger.IsSupported": false,
+        "System.Diagnostics.Metrics.Meter.IsSupported": false,
+        "System.Diagnostics.Tracing.EventSource.IsSupported": false,
+        "System.Globalization.Invariant": true,
+        "System.TimeZoneInfo.Invariant": false,
+        "System.Globalization.PredefinedCulturesOnly": true,
+        "System.Linq.Enumerable.IsSizeOptimized": true,
+        "System.Net.Http.EnableActivityPropagation": false,
+        "System.Net.Http.WasmEnableStreamingResponse": true,
+        "System.Net.SocketsHttpHandler.Http3Support": false,
+        "System.Reflection.Metadata.MetadataUpdater.IsSupported": false,
+        "System.Resources.ResourceManager.AllowCustomResourceTypes": false,
+        "System.Resources.UseSystemResourceKeys": true,
+        "System.Runtime.InteropServices.BuiltInComInterop.IsSupported": false,
+        "System.Runtime.InteropServices.EnableConsumingManagedCodeFromNativeHosting": false,
+        "System.Runtime.InteropServices.EnableCppCLIHostActivation": false,
+        "System.Runtime.InteropServices.Marshalling.EnableGeneratedComInterfaceComImportInterop": false,
+        "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false,
+        "System.StartupHookProvider.IsSupported": false,
+        "System.Text.Encoding.EnableUnsafeUTF7Encoding": false,
+        "System.Text.Json.JsonSerializer.IsReflectionEnabledByDefault": false,
+        "System.Threading.Thread.EnableAutoreleasePool": false
+      }
+    }
+  }
+}

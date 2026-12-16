@@ -1,0 +1,248 @@
+{
+  "name": "Assassin Traits",
+  "description": "Poison and blood that prepare the killing stroke: open the foe, let it bleed, and finish what the venom started, with speed and quick defences to make room.",
+  "traitGroups": [
+    {
+      "name": "Assassin",
+      "description": "Focuses on the prepared kill: poison and bleeding open the foe, a studied blade waits for its moment, and every burst of speed covers the way out.",
+      "color": { "r": 0.290, "g": 0.333, "b": 0.298, "a": 1.0 },
+      "palette": { "primary": { "ground": "#5b2d82", "lines": "#7c4fa6" }, "dark": { "ground": "#0e1017", "lines": "#2d3346" }, "light": { "ground": "#dcdfe6", "lines": "#b4bbca" } },
+      "traits": [
+        {
+          "name": "Exposed Throat",
+          "icon": "CrossedSwords",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Exploit",
+              "parameters": [ -1 ],
+              "children": [
+                {
+                  "name": "Vulnerable"
+                },
+                {
+                  "name": "OutgoingDamageCoefficient",
+                  "parameters": [ 0, 1.25 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Patient Venom",
+          "icon": "VenomEye",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Poison"
+                },
+                {
+                  "name": "Power",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Twist the Wound",
+          "icon": "Fangs",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Bleed"
+                },
+                {
+                  "name": "Exploit",
+                  "parameters": [ 0 ],
+                  "children": [
+                    {
+                      "name": "Bleed"
+                    },
+                    {
+                      "name": "WeaponDamage",
+                      "parameters": [ 0.25 ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Sapped Strength",
+          "icon": "Shield",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Exploit",
+              "parameters": [ -1 ],
+              "children": [
+                {
+                  "name": "Poison"
+                },
+                {
+                  "name": "Plating",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Weeping Cut",
+          "icon": "Snake",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Exploit",
+              "parameters": [ -1 ],
+              "children": [
+                {
+                  "name": "Bleed"
+                },
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Red Harvest",
+          "icon": "Footprints",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Bleed"
+                },
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Light on the Feet",
+          "icon": "Quiver",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Speed",
+                  "parameters": [ 1, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Read the Mark",
+          "icon": "QuickDraw",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Vulnerable"
+                },
+                {
+                  "name": "Energy",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Bide the Moment",
+          "icon": "SpellBook",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 3, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}
