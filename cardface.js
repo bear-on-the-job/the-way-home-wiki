@@ -56,7 +56,7 @@ const CSS = fonts => `
 .cf-card .cf-bar{position:absolute;left:0;right:0;top:271px;height:9px;z-index:3}
 .cf-card .cf-cost{position:absolute;left:10px;top:245px;width:60px;height:60px;z-index:5}
 .cf-card .cf-cost span{position:absolute;inset:0;display:grid;place-items:center;font-size:30px;font-weight:700;color:#f6efe3;line-height:1;padding-bottom:1px}
-.cf-card .cf-cost em{position:absolute;left:8px;right:8px;top:53px;text-align:center;font-style:normal;font-size:10.5px;font-weight:700;color:#f6efe3;background:#9f2d27;border-radius:3px;padding:1px 0;z-index:2}
+.cf-card .cf-cost em{position:absolute;left:8px;right:8px;top:53px;text-align:center;font-style:normal;font-size:13px;font-weight:700;color:#f6efe3;border-radius:3px;padding:1px 0;z-index:2}
 .cf-card .cf-badge{position:absolute;left:250px;top:257px;width:38px;height:38px;z-index:5}
 .cf-card .cf-badge .cf-sig{position:absolute;left:11px;top:11px;width:16px;height:16px;color:#e8e0d8}
 .cf-card .cf-name{position:absolute;left:82px;top:285px;right:16px;font-weight:700;white-space:nowrap;line-height:1.1;letter-spacing:.2px;overflow:hidden;text-overflow:ellipsis}
@@ -200,7 +200,7 @@ export function cardFaceHtml(face, { art = null, artUrl = null, badgeUrl = null 
   return `<div class="cf-card" aria-label="${esc(name)}, ${esc(face.type)}, cost ${esc(face.cost)}${face.costTag ? esc(face.costTag) : ''}, ${esc(face.rarity)}">
     <div class="cf-art"><img loading="lazy" alt="${artUrl || own ? 'Art for ' + esc(name) : 'Sigil backdrop'}" src="${esc(src)}"${backdrop && src !== backdrop ? ` data-backdrop="${esc(backdrop)}"` : ''}></div>
     <div class="cf-bar" style="background:${col}"></div>
-    <div class="cf-cost"><svg viewBox="0 0 60 60" width="60" height="60"><circle cx="30" cy="30" r="26" fill="${col}"/><circle cx="30" cy="30" r="21.5" fill="#141110"/></svg><span>${esc(face.cost)}</span>${face.costTag ? `<em>${esc(face.costTag)}</em>` : ''}</div>
+    <div class="cf-cost"><svg viewBox="0 0 60 60" width="60" height="60"><circle cx="30" cy="30" r="26" fill="${col}"/><circle cx="30" cy="30" r="21.5" fill="#141110"/></svg><span>${esc(face.cost)}</span>${face.costTag ? `<em style="background:${col};color:${face.type === 'Action' ? '#141110' : '#f6efe3'}">${esc(face.costTag)}</em>` : ''}</div>
     <div class="cf-badge"><svg viewBox="-19 -19 38 38" width="38" height="38"><rect x="-13" y="-13" width="26" height="26" rx="2" transform="rotate(45)" fill="${col}"/><rect x="-10" y="-10" width="20" height="20" rx="1" transform="rotate(45)" fill="#141110"/></svg>${badge}</div>
     <div class="cf-name" style="font-size:${Math.round((face.nameSize || 21) * 10) / 10}px">${esc(name)}</div>
     <div class="cf-hair" style="top:311px"></div>

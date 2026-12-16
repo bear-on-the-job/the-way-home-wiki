@@ -13,9 +13,14 @@ export function standardRequest(pack, cardsText, traitsText, packs, cardNames) {
     .filter(p => p.file.endsWith('.cards') && !(p.parked && p.file === pack + '.cards'))
     .map(p => ({ holder: (p.parked ? 'parked ' : '') + p.file, names: JSON.parse(cardNames(p.text)) }));
   // The loaded trait groups' names (#2774): no package of the equipment pack may take one.
+  // A .traits file may carry // and /* */ comments, which the C# loader ignores (#2911): strip them, outside strings.
+  // The loader also takes a trailing comma before ] or }: drop it, outside strings, once the comments are gone.
+  const stripComments = text => text
+    .replace(/("(?:[^"\\]|\\.)*")|\/\/[^\n]*|\/\*[\s\S]*?\*\//g, (m, str) => str ?? ' ')
+    .replace(/("(?:[^"\\]|\\.)*")|,(\s*[\]}])/g, (m, str, close) => str ?? close);
   const groups = packs
     .filter(p => p.file.endsWith('.traits') && !p.parked)
-    .flatMap(p => { try { return (JSON.parse(p.text).traitGroups || []).map(g => g?.name).filter(n => typeof n === 'string'); } catch { return []; } });
+    .flatMap(p => { try { return (JSON.parse(stripComments(p.text)).traitGroups || []).map(g => g?.name).filter(n => typeof n === 'string'); } catch { return []; } });
   return JSON.stringify({ pack, cards: cardsText ?? '', traits: traitsText ?? '', others, groups });
 }
 

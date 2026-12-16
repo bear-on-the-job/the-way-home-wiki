@@ -1,336 +1,2738 @@
 {
- "shipped": [
-  "packs/content/barbarian.cards",
-  "packs/content/barbarian.traits",
-  "packs/content/base.cards",
-  "packs/content/base.traits",
-  "packs/content/knight.cards",
-  "packs/content/knight.traits"
- ],
- "parked": [
-  "packs/classes/Alchemist/alchemist.cards",
-  "packs/classes/Alchemist/alchemist.traits",
-  "packs/classes/Artificer/artificer.cards",
-  "packs/classes/Artificer/artificer.traits",
-  "packs/classes/Assassin/assassin.cards",
-  "packs/classes/Assassin/assassin.traits",
-  "packs/classes/Bard/bard.cards",
-  "packs/classes/Bard/bard.traits",
-  "packs/classes/Cleric/cleric.cards",
-  "packs/classes/Cleric/cleric.traits",
-  "packs/classes/Druid/druid.cards",
-  "packs/classes/Druid/druid.traits",
-  "packs/classes/Equipment/equipment.cards",
-  "packs/classes/Fighter/fighter.cards",
-  "packs/classes/Fighter/fighter.traits",
-  "packs/classes/Illusionist/illusionist.cards",
-  "packs/classes/Illusionist/illusionist.traits",
-  "packs/classes/Monk/monk.cards",
-  "packs/classes/Monk/monk.traits",
-  "packs/classes/Necromancer/necromancer.cards",
-  "packs/classes/Necromancer/necromancer.traits",
-  "packs/classes/Paladin/paladin.cards",
-  "packs/classes/Paladin/paladin.traits",
-  "packs/classes/Ranger/ranger.cards",
-  "packs/classes/Ranger/ranger.traits",
-  "packs/classes/Rogue/rogue.cards",
-  "packs/classes/Rogue/rogue.traits",
-  "packs/classes/Shaman/shaman.cards",
-  "packs/classes/Shaman/shaman.traits",
-  "packs/classes/Sorcerer/sorcerer.cards",
-  "packs/classes/Sorcerer/sorcerer.traits",
-  "packs/classes/Spellblade/spellblade.cards",
-  "packs/classes/Spellblade/spellblade.traits",
-  "packs/classes/Warlock/warlock.cards",
-  "packs/classes/Warlock/warlock.traits",
-  "packs/classes/Wizard/wizard.cards",
-  "packs/classes/Wizard/wizard.traits"
- ],
- "art": [
-  "art/assassin/adrenaline.svg",
-  "art/assassin/assassins-patience.svg",
-  "art/assassin/backstab.svg",
-  "art/assassin/blade-flurry.svg",
-  "art/assassin/blend-in.svg",
-  "art/assassin/cut-the-lights.svg",
-  "art/assassin/dagger-dance.svg",
-  "art/assassin/death-mark.svg",
-  "art/assassin/decoy.svg",
-  "art/assassin/executioner.svg",
-  "art/assassin/expose.svg",
-  "art/assassin/garrote.svg",
-  "art/assassin/heartseeker.svg",
-  "art/assassin/hidden-blade.svg",
-  "art/assassin/killing-blow.svg",
-  "art/assassin/living-shadow.svg",
-  "art/assassin/master-assassin.svg",
-  "art/assassin/neck-chop.svg",
-  "art/assassin/nightblade.svg",
-  "art/assassin/one-cut.svg",
-  "art/assassin/quick-kill.svg",
-  "art/assassin/roll.svg",
-  "art/assassin/shadowmeld.svg",
-  "art/assassin/shiv-storm.svg",
-  "art/assassin/silent-step.svg",
-  "art/assassin/smoke-screen.svg",
-  "art/assassin/sprint.svg",
-  "art/assassin/throwing-knives.svg",
-  "art/assassin/vanishing-strike.svg",
-  "art/assassin/venom-strike.svg",
-  "art/barbarian/avalanche.svg",
-  "art/barbarian/battle-scars.svg",
-  "art/barbarian/berserkers-bargain.svg",
-  "art/barbarian/blood-for-blood.svg",
-  "art/barbarian/bloodlust.svg",
-  "art/barbarian/bone-breaker.svg",
-  "art/barbarian/brace-yourself.svg",
-  "art/barbarian/build-up.svg",
-  "art/barbarian/cataclysm.svg",
-  "art/barbarian/crush.svg",
-  "art/barbarian/death-wish.svg",
-  "art/barbarian/deflect.svg",
-  "art/barbarian/dominate.svg",
-  "art/barbarian/execute.svg",
-  "art/barbarian/fearless.svg",
-  "art/barbarian/feral-instinct.svg",
-  "art/barbarian/finisher.svg",
-  "art/barbarian/fortress.svg",
-  "art/barbarian/frenzied-strikes.svg",
-  "art/barbarian/fury-strike.svg",
-  "art/barbarian/ground-slam.svg",
-  "art/barbarian/guard.svg",
-  "art/barbarian/hamstring.svg",
-  "art/barbarian/howl.svg",
-  "art/barbarian/iron-will.svg",
-  "art/barbarian/last-stand.svg",
-  "art/barbarian/momentum-strike.svg",
-  "art/barbarian/open-wounds.svg",
-  "art/barbarian/parry.svg",
-  "art/barbarian/preparation-strike.svg",
-  "art/barbarian/primal-scream.svg",
-  "art/barbarian/rage.svg",
-  "art/barbarian/ragnarok.svg",
-  "art/barbarian/reckless-strike.svg",
-  "art/barbarian/savage-leap.svg",
-  "art/barbarian/scar-tissue.svg",
-  "art/barbarian/second-wind.svg",
-  "art/barbarian/shake-it-off.svg",
-  "art/barbarian/shatter.svg",
-  "art/barbarian/shield-breaker.svg",
-  "art/barbarian/shout.svg",
-  "art/barbarian/skullsplitter.svg",
-  "art/barbarian/tackle.svg",
-  "art/barbarian/thick-skin.svg",
-  "art/barbarian/unbreakable.svg",
-  "art/barbarian/undying-fury.svg",
-  "art/barbarian/war-cry.svg",
-  "art/barbarian/whirlwind.svg",
-  "art/bard/ballad-of-blades.svg",
-  "art/bard/bardic-inspiration.svg",
-  "art/bard/battle-anthem.svg",
-  "art/bard/chorus-of-the-fallen.svg",
-  "art/bard/chorus-strike.svg",
-  "art/bard/crescendo.svg",
-  "art/bard/discordant-blast.svg",
-  "art/bard/dissonance.svg",
-  "art/bard/drumbeat.svg",
-  "art/bard/encore.svg",
-  "art/bard/enthralling-melody.svg",
-  "art/bard/fanfare.svg",
-  "art/bard/grand-finale.svg",
-  "art/bard/harmony.svg",
-  "art/bard/hymn-of-renewal.svg",
-  "art/bard/lullaby.svg",
-  "art/bard/magnum-opus.svg",
-  "art/bard/merry-verse.svg",
-  "art/bard/quick-rhyme.svg",
-  "art/bard/requiem.svg",
-  "art/bard/rousing-chord.svg",
-  "art/bard/silence.svg",
-  "art/bard/song-of-rest.svg",
-  "art/bard/song-of-shields.svg",
-  "art/bard/standing-ovation.svg",
-  "art/bard/symphony.svg",
-  "art/bard/tale-of-heroes.svg",
-  "art/bard/thunderous-solo.svg",
-  "art/bard/transition-strike.svg",
-  "art/bard/virtuoso.svg"
- ],
- "icons": [
-  "Antidote",
-  "Anvil",
-  "Avalanche",
-  "Bandage",
-  "Banner",
-  "BannerEdge",
-  "BannerFill",
-  "BarbedArrow",
-  "BearTrap",
-  "Bell",
-  "Blaze",
-  "Blizzard",
-  "BoltShield",
-  "Bones",
-  "Bonfire",
-  "Boot",
-  "BrokenChain",
-  "Buckler",
-  "Capacitor",
-  "Cauterize",
-  "ChargedArmor",
-  "ClawMarks",
-  "Conduit",
-  "CrossedSwords",
-  "Drum",
-  "EmblemAttack",
-  "EmblemDefense",
-  "EmblemUtility",
-  "Eye",
-  "Fangs",
-  "Fireball",
-  "FlameShield",
-  "FlameSword",
-  "Footprints",
-  "FrostSword",
-  "Gauntlet",
-  "Granite",
-  "Grounded",
-  "Gust",
-  "Heartbeat",
-  "HeatWall",
-  "Hex",
-  "HexEdge",
-  "HexRim",
-  "Hibernation",
-  "Horizon",
-  "HornedHelm",
-  "IceBlock",
-  "IceShield",
-  "Icicles",
-  "IronFist",
-  "Jaws",
-  "Kindling",
-  "Lance",
-  "Leaves",
-  "LightningRod",
-  "Lock",
-  "Medal",
-  "Notes",
-  "Pennant",
-  "Pillar",
-  "QuickDraw",
-  "Quiver",
-  "Rage",
-  "Rivets",
-  "Roots",
-  "RuneStone",
-  "Scales",
-  "SerratedBlade",
-  "Shield",
-  "ShieldWall",
-  "Shout",
-  "Smolder",
-  "Snake",
-  "Snowdrift",
-  "SpellBook",
-  "Sprout",
-  "Spurs",
-  "Stake",
-  "Static",
-  "Strata",
-  "Surge",
-  "SwiftBolt",
-  "Target",
-  "Tower",
-  "Tremor",
-  "Trumpet",
-  "VenomDagger",
-  "VenomEye",
-  "Visor",
-  "WarHorn",
-  "Weight",
-  "WinterMoon",
-  "assassin/assassins-brief",
-  "assassin/count-the-knives",
-  "assassin/cut-the-pursuit",
-  "assassin/exit-wound",
-  "assassin/hidden-pockets",
-  "assassin/loose-thread",
-  "assassin/no-silhouette",
-  "assassin/patient-killer",
-  "assassin/unseen-entry",
-  "bard/breath-between-verses",
-  "bard/cutting-refrain",
-  "bard/graceful-transition",
-  "bard/hushed-audience",
-  "bard/opening-ovation",
-  "bard/passing-the-melody",
-  "bard/perfect-cadence",
-  "bard/sustained-note",
-  "bard/travelling-songbook",
-  "modifiers/Accuracy",
-  "modifiers/Action",
-  "modifiers/AddCard",
-  "modifiers/AdjustCost",
-  "modifiers/AdjustGold",
-  "modifiers/AdjustHealth",
-  "modifiers/Attack",
-  "modifiers/Bleed",
-  "modifiers/Block",
-  "modifiers/Burn",
-  "modifiers/Cleanse",
-  "modifiers/Damage",
-  "modifiers/Defense",
-  "modifiers/Disarm",
-  "modifiers/DrawCards",
-  "modifiers/Energy",
-  "modifiers/Enhance",
-  "modifiers/Exhaust",
-  "modifiers/Exploit",
-  "modifiers/Fatigue",
-  "modifiers/Fortitude",
-  "modifiers/Frailty",
-  "modifiers/Immobile",
-  "modifiers/Improve",
-  "modifiers/Innate",
-  "modifiers/Invulnerable",
-  "modifiers/Lethargy",
-  "modifiers/Melee",
-  "modifiers/Might",
-  "modifiers/MoveCard",
-  "modifiers/OnAttack",
-  "modifiers/OnBlock",
-  "modifiers/OnCardDiscarded",
-  "modifiers/OnCardDrawn",
-  "modifiers/OnCardExhausted",
-  "modifiers/OnCardPlayed",
-  "modifiers/OnDamageBlocked",
-  "modifiers/OnDamageDealt",
-  "modifiers/OnEnergyChanged",
-  "modifiers/OnHealthChanged",
-  "modifiers/OnModifierApplied",
-  "modifiers/OnModifierGained",
-  "modifiers/OnPotionUsed",
-  "modifiers/OutgoingDamageCoefficient",
-  "modifiers/Pierce",
-  "modifiers/Plating",
-  "modifiers/Poison",
-  "modifiers/PotionCapacity",
-  "modifiers/Power",
-  "modifiers/Preserve",
-  "modifiers/PreserveBlock",
-  "modifiers/Protection",
-  "modifiers/Rage",
-  "modifiers/Ranged",
-  "modifiers/Retain",
-  "modifiers/Slow",
-  "modifiers/Speed",
-  "modifiers/Stamina",
-  "modifiers/Stun",
-  "modifiers/Upgrade",
-  "modifiers/Vitality",
-  "modifiers/Vulnerable",
-  "modifiers/Weakness"
- ],
- "commit": "9f6cce6c9"
+ "commit": "3478a1bf0057c05c68952ec18f692ec69ed3770b",
+ "built": "2026-12-16T20:09:38Z",
+ "files": [
+  {
+   "path": "packs/content/barbarian.cards",
+   "source": "Assets/StreamingAssets/Content/barbarian.cards",
+   "sha256": "b890c3fc8e37d6bfc27db954ce1c707ae8eab254504e35de0f89f5ad04f9ba0a",
+   "bytes": 29879,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/barbarian.traits",
+   "source": "Assets/StreamingAssets/Content/barbarian.traits",
+   "sha256": "15f4be98567c91828262afdc744f9a31b07ce39f202254944a5cdb8867fbcf72",
+   "bytes": 5986,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/base.cards",
+   "source": "Assets/StreamingAssets/Content/base.cards",
+   "sha256": "d4166973107fac9c9a36fea0126bf02d7a29675b7734d6a1e5eaeaea23c4a030",
+   "bytes": 1374,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/base.traits",
+   "source": "Assets/StreamingAssets/Content/base.traits",
+   "sha256": "adda7f886ed88309f8093f81a888c3445fbc7d7352f2220239083d3738fe07ea",
+   "bytes": 55,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/knight.cards",
+   "source": "Assets/StreamingAssets/Content/knight.cards",
+   "sha256": "0be21bedd95d8db3beac803937e3416b1fc62a4368b7ebe136b0d13e739eac5f",
+   "bytes": 24722,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/knight.traits",
+   "source": "Assets/StreamingAssets/Content/knight.traits",
+   "sha256": "c462043bce2edf584699d23b0d6d20116efcac75ade72e5dc06105088249f9e1",
+   "bytes": 5717,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/classes/Alchemist/alchemist.cards",
+   "source": "Docs/Classes/Alchemist/alchemist.cards",
+   "sha256": "bf25f96d0ae3b00a8fe7bd7818b157fe0835c8267422b3e2f4b3e69a91bf4dd6",
+   "bytes": 28474,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Alchemist/alchemist.traits",
+   "source": "Docs/Classes/Alchemist/alchemist.traits",
+   "sha256": "6394886f7883a6543d27605cbf61c4296fb2067c2c2566285f28e08d04daed15",
+   "bytes": 6569,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Artificer/artificer.cards",
+   "source": "Docs/Classes/Artificer/artificer.cards",
+   "sha256": "ec5ddcd83ab9c8a0e260089eabdfef5d45b08dd26e87f7ecd89ba3c4181bdbef",
+   "bytes": 25121,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Artificer/artificer.traits",
+   "source": "Docs/Classes/Artificer/artificer.traits",
+   "sha256": "47017ed3e9d64494c7aee989e458c797d5fbea0415147ab2a21d2dab9013cf22",
+   "bytes": 6205,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Assassin/assassin.cards",
+   "source": "Docs/Classes/Assassin/assassin.cards",
+   "sha256": "b0bd51ab7a0ec0db927a5094eb5ce54b4aa5cd2bdc41a9c779f44647ae7a8474",
+   "bytes": 26015,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Assassin/assassin.traits",
+   "source": "Docs/Classes/Assassin/assassin.traits",
+   "sha256": "a171aa2b3bacdb1b6151be13856f2cbc058e6a181024dbd5f5a7852f22d95b74",
+   "bytes": 6701,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Bard/bard.cards",
+   "source": "Docs/Classes/Bard/bard.cards",
+   "sha256": "f4d79ebf9bec735148912d40084b7967dfd0aa83edbe0f7dcce4c589ad23cbaf",
+   "bytes": 25100,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Bard/bard.traits",
+   "source": "Docs/Classes/Bard/bard.traits",
+   "sha256": "3b150c633e142931e29ea5751ddaa92ed5b4f00881c2b23ccc30c0b54f6ffe5a",
+   "bytes": 6046,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Cleric/cleric.cards",
+   "source": "Docs/Classes/Cleric/cleric.cards",
+   "sha256": "288eb49eb4121348486016211a5aa6c3a14c0a067e314cb025923e526047fce1",
+   "bytes": 26357,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Cleric/cleric.traits",
+   "source": "Docs/Classes/Cleric/cleric.traits",
+   "sha256": "4af807aa930e9bcba27ba260d41f8a79d6aca9d17415dac6f008cbbb8503c950",
+   "bytes": 5963,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Druid/druid.cards",
+   "source": "Docs/Classes/Druid/druid.cards",
+   "sha256": "b7299b7a2bc5bec2d907bec3cba56790a58057a7dd180afd8233c64a9099b491",
+   "bytes": 26892,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Druid/druid.traits",
+   "source": "Docs/Classes/Druid/druid.traits",
+   "sha256": "7688f7658d292d803cbb416b0341f160f3a2eec41d8bbcfebcb1360bb783affc",
+   "bytes": 6031,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Equipment/equipment.cards",
+   "source": "Docs/Classes/Equipment/equipment.cards",
+   "sha256": "9778e66437f3d3a6f2aa714782de657444c6710e8c92562e57485f84e49ad344",
+   "bytes": 5821,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Fighter/fighter.cards",
+   "source": "Docs/Classes/Fighter/fighter.cards",
+   "sha256": "596a96a9fb6dbfdc7d91d5deb0ad27fea59206a9831436c9167a245b237d9cc5",
+   "bytes": 27907,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Fighter/fighter.traits",
+   "source": "Docs/Classes/Fighter/fighter.traits",
+   "sha256": "10bb48cd32bb4737b54ded6bf6006cc39c19406a6efbfae95ac1042040fc4078",
+   "bytes": 6529,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Illusionist/illusionist.cards",
+   "source": "Docs/Classes/Illusionist/illusionist.cards",
+   "sha256": "4c914ac91409871703d374a592365320c5eee614cacfd5fe6d7a05ad9fb060f2",
+   "bytes": 26750,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Illusionist/illusionist.traits",
+   "source": "Docs/Classes/Illusionist/illusionist.traits",
+   "sha256": "b3d1878c22c168b2a11fb9d668cb978517b7d1878e3920aeadc2df9772a90356",
+   "bytes": 6000,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Monk/monk.cards",
+   "source": "Docs/Classes/Monk/monk.cards",
+   "sha256": "4cc8be6b868a6a677012b67aba41df44a110457ed1b0038e6e47860e856039c9",
+   "bytes": 27713,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Monk/monk.traits",
+   "source": "Docs/Classes/Monk/monk.traits",
+   "sha256": "403fde5e2d0c1c7878f158626c4899144663cf57e381cc73eccc0ab0d54b4f78",
+   "bytes": 6093,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Necromancer/necromancer.cards",
+   "source": "Docs/Classes/Necromancer/necromancer.cards",
+   "sha256": "efb922fb5699e36f32be533c58f786dfdfbb2d396f0ae4ab5bdf0e99f73bd090",
+   "bytes": 29776,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Necromancer/necromancer.traits",
+   "source": "Docs/Classes/Necromancer/necromancer.traits",
+   "sha256": "770c4a68b84d96ce9d0e62eb498fa520728277fe76f3a272461f80518f3fcc44",
+   "bytes": 6414,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Paladin/paladin.cards",
+   "source": "Docs/Classes/Paladin/paladin.cards",
+   "sha256": "14cba5d289520971ee279695550e6576f2fb819e5a2331688483b9596e83e66e",
+   "bytes": 30228,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Paladin/paladin.traits",
+   "source": "Docs/Classes/Paladin/paladin.traits",
+   "sha256": "cf06ad049cb1899dccd744b99f7768b8762daaafcf8eaa0c2e3e46c6df44b5fb",
+   "bytes": 6960,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Ranger/ranger.cards",
+   "source": "Docs/Classes/Ranger/ranger.cards",
+   "sha256": "1460c24f8ea8fa0c984889bc84a4ccdaba54ed221cfe454523ac90f462fc26db",
+   "bytes": 27240,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Ranger/ranger.traits",
+   "source": "Docs/Classes/Ranger/ranger.traits",
+   "sha256": "c2a9852e044fd330a512c646a17b275fa1466457ee4ca591331e310780ae34f7",
+   "bytes": 5842,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Rogue/rogue.cards",
+   "source": "Docs/Classes/Rogue/rogue.cards",
+   "sha256": "aa6f00e7d49508333036cd15e3e5f58d389b0e3f1bc0f803a8188dc4b8e89a4b",
+   "bytes": 26693,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Rogue/rogue.traits",
+   "source": "Docs/Classes/Rogue/rogue.traits",
+   "sha256": "e8dfb7aa9a507f5814970080cf660f0af917c0d61fa02517a2af65cae4e9b3d4",
+   "bytes": 6136,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Shaman/shaman.cards",
+   "source": "Docs/Classes/Shaman/shaman.cards",
+   "sha256": "fadd621c746f4bdf72ccd6243a323b54ffb0a912317b802be31ec60f3cd3eb3d",
+   "bytes": 27186,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Shaman/shaman.traits",
+   "source": "Docs/Classes/Shaman/shaman.traits",
+   "sha256": "8259865667c9f68b479986e122bf9b36feb0eb4ba01c2433358ca884ac2b7e17",
+   "bytes": 6125,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Sorcerer/sorcerer.cards",
+   "source": "Docs/Classes/Sorcerer/sorcerer.cards",
+   "sha256": "47b5c257c85a0f723af487a1613b34b479f7497b00a900e852b0ab8382c44507",
+   "bytes": 27377,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Sorcerer/sorcerer.traits",
+   "source": "Docs/Classes/Sorcerer/sorcerer.traits",
+   "sha256": "00996616362a502bba9361c4f20a88276b84d1858902f5e99bfee3605980f81d",
+   "bytes": 6365,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Spellblade/spellblade.cards",
+   "source": "Docs/Classes/Spellblade/spellblade.cards",
+   "sha256": "1763fef6102d26f7805ea21d594dbfd3081f17c4ad43f23b6fa3e6b30b9bec91",
+   "bytes": 28059,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Spellblade/spellblade.traits",
+   "source": "Docs/Classes/Spellblade/spellblade.traits",
+   "sha256": "46a9ceb79861e23cfa569fc0118b4fe43ad37bf11851bfaad4f7357bc976da2f",
+   "bytes": 6934,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Warlock/warlock.cards",
+   "source": "Docs/Classes/Warlock/warlock.cards",
+   "sha256": "e2c7e52c23db3dd47afc1859e8eabfb40093ca694b306960cdcc148352b8b8ae",
+   "bytes": 27470,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Warlock/warlock.traits",
+   "source": "Docs/Classes/Warlock/warlock.traits",
+   "sha256": "b31e6bf452312c760954af6e0e0e31611f148133dcd72dbfffda780c11365a8c",
+   "bytes": 6412,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Wizard/wizard.cards",
+   "source": "Docs/Classes/Wizard/wizard.cards",
+   "sha256": "ec10dcce6c1077c112f97b5b685e85159025194355197a3ab28b3f4918fec4d1",
+   "bytes": 27023,
+   "role": "parked"
+  },
+  {
+   "path": "packs/classes/Wizard/wizard.traits",
+   "source": "Docs/Classes/Wizard/wizard.traits",
+   "sha256": "de178205d541e2d7f9409ea7d9b712ce1107b8f5dac0d1a3026eb52c68d54fe0",
+   "bytes": 6405,
+   "role": "parked"
+  },
+  {
+   "path": "index.html",
+   "source": "Wiki/index.html",
+   "sha256": "f0896f391fd8ff2870e609f3b8a7794da396654a199711928ff906b15e541a84",
+   "bytes": 30541,
+   "role": "page"
+  },
+  {
+   "path": "wiki-worker.js",
+   "source": "Wiki/wiki-worker.mjs",
+   "sha256": "7c83767aafa1ed061174ca9c412d9bc521678ec21cb963678a9eed4ac866b952",
+   "bytes": 2159,
+   "role": "page"
+  },
+  {
+   "path": "wiki.js",
+   "source": "Wiki/wiki.mjs",
+   "sha256": "1572be2e75fb5a5b2a03b4e2acecf955ca2debc80f674da7503250ffd1bfd526",
+   "bytes": 23822,
+   "role": "page"
+  },
+  {
+   "path": "engine.js",
+   "source": "Tools/CardEditor/engine.mjs",
+   "sha256": "cf8f5f394b694068214b07da1067fc305a95364706b5cb97b761c5fd70901ea6",
+   "bytes": 1551,
+   "role": "page"
+  },
+  {
+   "path": "cardface.js",
+   "source": "Tools/CardEditor/cardface.mjs",
+   "sha256": "272729ad6bc66c9182d91a3a8318aaac0e4b76fb177da0370feaa43191cbf1c2",
+   "bytes": 16893,
+   "role": "page"
+  },
+  {
+   "path": "standard.js",
+   "source": "Tools/CardEditor/standard.mjs",
+   "sha256": "c0d42a67fa848e6881e67a4928955b4f679028f0cc997e7557c788e53aa7ecd5",
+   "bytes": 2453,
+   "role": "page"
+  },
+  {
+   "path": "package.json",
+   "source": "Wiki/package.json",
+   "sha256": "5a065fe7d8eab2a582f428e11c2ea63aaf70607a54f69cfd5c711b5c53d91b32",
+   "bytes": 21,
+   "role": "page"
+  },
+  {
+   "path": ".nojekyll",
+   "source": "Wiki/.nojekyll",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "role": "page"
+  },
+  {
+   "path": "README.md",
+   "source": "Wiki/site-README.md",
+   "sha256": "fa86dca6fae2461e9db677dcb6c6d42593e8da098a9489f9dd8a68f4fceb09f1",
+   "bytes": 658,
+   "role": "page"
+  },
+  {
+   "path": ".gitattributes",
+   "source": "Wiki/site-gitattributes",
+   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+   "bytes": 8,
+   "role": "page"
+  },
+  {
+   "path": "fonts/Kreon-400.ttf",
+   "source": "Wiki/fonts/Kreon-400.ttf",
+   "sha256": "7315f9813eac1f25105abaadaf4241bdf5a271df1399074aab5750a47f24e9fe",
+   "bytes": 35452,
+   "role": "font"
+  },
+  {
+   "path": "fonts/Kreon-700.ttf",
+   "source": "Wiki/fonts/Kreon-700.ttf",
+   "sha256": "16be9da156f4392b02d3db22ebe41e19fb621c1d0924a3801dbb4db2ab39d19c",
+   "bytes": 34768,
+   "role": "font"
+  },
+  {
+   "path": "icons/Antidote.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Antidote.svg",
+   "sha256": "614abe998a70f0fb139cb93fcb94504ba301503217c2b47326fe5497b6c28fc2",
+   "bytes": 1597,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Anvil.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Anvil.svg",
+   "sha256": "0f132365216ab83089b9406af501ab8ef5683424d30ceeab12f037e81d6e08e6",
+   "bytes": 1725,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Avalanche.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Avalanche.svg",
+   "sha256": "a5452ea92dec67f4b8fd1f7aebe058fffef4d46c3d84fb00bc678170edd3a2e3",
+   "bytes": 3651,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Bandage.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Bandage.svg",
+   "sha256": "b8bfe92dc535a05c614b6f915d2bc6a0d4bee02873234f15a9f716d30b772257",
+   "bytes": 5304,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Banner.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Banner.svg",
+   "sha256": "4e2b2520116c671421890e093b33613d06867fa3a92e157e16d7e3607fa8e7bb",
+   "bytes": 1194,
+   "role": "icon"
+  },
+  {
+   "path": "icons/BannerEdge.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/BannerEdge.svg",
+   "sha256": "3799c5cb3c04befe1e14061fa573942c727a3eddcce1fc99b07dc8f404906bb4",
+   "bytes": 1158,
+   "role": "icon"
+  },
+  {
+   "path": "icons/BannerFill.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/BannerFill.svg",
+   "sha256": "c669a9b5a7cb753b5f25f8438ee5727f191d2c46245eea8d1567479883cc8031",
+   "bytes": 1053,
+   "role": "icon"
+  },
+  {
+   "path": "icons/BarbedArrow.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/BarbedArrow.svg",
+   "sha256": "313b7d1de21e805c35838ad72db06bd59a0908de3b472e307ec1201cec1533db",
+   "bytes": 957,
+   "role": "icon"
+  },
+  {
+   "path": "icons/BearTrap.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/BearTrap.svg",
+   "sha256": "166065c7b7fdd71607aa5e248ce750e3e8aba9b7c7a6aef35973fb7400bb4a7b",
+   "bytes": 2339,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Bell.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Bell.svg",
+   "sha256": "71d67a79f0e5bc58d4053eb0033d0c2295eb32e57b329f64c2226a506abf8b86",
+   "bytes": 3696,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Blaze.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Blaze.svg",
+   "sha256": "77fa504365369ebd51dd8fbe5042298d94e1c51839d9816eb1f66c25aad40e90",
+   "bytes": 3590,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Blizzard.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Blizzard.svg",
+   "sha256": "99cbc5396da9511ed2e86eccc458ab33608bb4ab69e11515dd36aa62339407c4",
+   "bytes": 2937,
+   "role": "icon"
+  },
+  {
+   "path": "icons/BoltShield.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/BoltShield.svg",
+   "sha256": "694fe8439a2fbb4881108fc133d238f113ccfc02261eb9022cbc0476d1171a3d",
+   "bytes": 855,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Bones.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Bones.svg",
+   "sha256": "1e2a20b3770a68d4d1336595a9f55cabdee809263ced9c091162031d00a7e3da",
+   "bytes": 7850,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Bonfire.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Bonfire.svg",
+   "sha256": "781b9ca4e57451660c2d04075041a5e4122808ae07b8364ed83915df40c22831",
+   "bytes": 4932,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Boot.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Boot.svg",
+   "sha256": "5c9ac460b4b8e2fd2d8d4867117efc1c21afb248cdd8b5a8a075162e08c6ae46",
+   "bytes": 1080,
+   "role": "icon"
+  },
+  {
+   "path": "icons/BrokenChain.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/BrokenChain.svg",
+   "sha256": "15ccd565fddcf1388ec317feef3af5677c60b50e67e120a660ba9c138dedc9b5",
+   "bytes": 3147,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Buckler.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Buckler.svg",
+   "sha256": "2ef35e0847dc965a9367147dbd6a1ebd2011d33fdd256dd1b454f607bfc0db02",
+   "bytes": 5980,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Capacitor.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Capacitor.svg",
+   "sha256": "3eb971707b0ad5a636c115d7dea952c6394edbd94881f33253964a7ffad98d10",
+   "bytes": 1512,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Cauterize.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Cauterize.svg",
+   "sha256": "6753d6e933bc6b957d500b3918fe3af21ded3c64375c88aeb4cac165c702d1cb",
+   "bytes": 4278,
+   "role": "icon"
+  },
+  {
+   "path": "icons/ChargedArmor.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/ChargedArmor.svg",
+   "sha256": "a8a941c40a661a4386141810eb06c0640c904c58b8cf0bb32ac8c888667a95f3",
+   "bytes": 1083,
+   "role": "icon"
+  },
+  {
+   "path": "icons/ClawMarks.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/ClawMarks.svg",
+   "sha256": "364d96e195e2babab2ba78b02efd0b48982014480ce0b1aab39e4c3fc89cc286",
+   "bytes": 2080,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Conduit.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Conduit.svg",
+   "sha256": "1af111caec2df846be269eb265a9ad61d48a1d6b41e923388421ec3dd803397b",
+   "bytes": 2928,
+   "role": "icon"
+  },
+  {
+   "path": "icons/CrossedSwords.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/CrossedSwords.svg",
+   "sha256": "bb68ababc80be371aaece49f48087954f830b07f089e5992ef8ae366398309ea",
+   "bytes": 3501,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Drum.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Drum.svg",
+   "sha256": "441af2ee23a4ca6f91bbc08e7aba3fa906f92fdcf75b67ed3de0f8f834a472af",
+   "bytes": 3771,
+   "role": "icon"
+  },
+  {
+   "path": "icons/EmblemAttack.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/EmblemAttack.svg",
+   "sha256": "699103f0e3b9859b139cb5817e2e5842a62e7a58df8908f453959c773d51bad2",
+   "bytes": 10289,
+   "role": "icon"
+  },
+  {
+   "path": "icons/EmblemDefense.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/EmblemDefense.svg",
+   "sha256": "0d0a6199782e5361be50a5cebade461c6e1fc52ab3b341de1cb78ddb11480cfe",
+   "bytes": 8423,
+   "role": "icon"
+  },
+  {
+   "path": "icons/EmblemUtility.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/EmblemUtility.svg",
+   "sha256": "7ca85aca593b08f692d98cbb70d5bc0fb97a002192a51b62c3060e837a87816f",
+   "bytes": 8859,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Eye.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Eye.svg",
+   "sha256": "06b85ece0c6e8923d3a4e7c06234362e77196febe1d3c5d0a8caf922be42b3ac",
+   "bytes": 3215,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Fangs.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Fangs.svg",
+   "sha256": "388f56077bf558373e0c06b8e2deade30eb191dba684ec2dc994ac0d3a555344",
+   "bytes": 2304,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Fireball.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Fireball.svg",
+   "sha256": "3af6c4a056835292150612a6356c291e590f1ad90b1280c577cb9137e3086ef5",
+   "bytes": 3447,
+   "role": "icon"
+  },
+  {
+   "path": "icons/FlameShield.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/FlameShield.svg",
+   "sha256": "2aed53392d0d834821732648e62ebcef369c76666b8cec33eaf53bca3cee77d1",
+   "bytes": 3609,
+   "role": "icon"
+  },
+  {
+   "path": "icons/FlameSword.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/FlameSword.svg",
+   "sha256": "4f1306706991f4c363a8a60595087f9e175210a456978d099fa12c127805c0e6",
+   "bytes": 5132,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Footprints.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Footprints.svg",
+   "sha256": "ab202357eff0824f791715ab4af31f331353a2695ac65d5f286f16017ada718c",
+   "bytes": 7040,
+   "role": "icon"
+  },
+  {
+   "path": "icons/FrostSword.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/FrostSword.svg",
+   "sha256": "973fcaa8066a945c7989395325a04c42964543ba92a298fd0bbbf267358b9ced",
+   "bytes": 3822,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Gauntlet.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Gauntlet.svg",
+   "sha256": "95928bb9f4b74cd51f219028448f82462ab8ec6fcaccd71196caf31a71f78620",
+   "bytes": 4629,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Granite.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Granite.svg",
+   "sha256": "21a7da1958fb6c7bfd83e155591b1419ae5ead19e72d7f3af8c87eb34f0265f9",
+   "bytes": 869,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Grounded.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Grounded.svg",
+   "sha256": "6403098b3f7c6829f3f610de51cfbdf04389d60919f71a9c081ed68a14fc8f93",
+   "bytes": 1591,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Gust.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Gust.svg",
+   "sha256": "29e9d295754501d535bf7eafe0fbdb764e77af8b2c42b8f9fb2a447da48613b7",
+   "bytes": 3075,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Heartbeat.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Heartbeat.svg",
+   "sha256": "0752da8a7c14702ecb1f6305180ce8b92d939b8b8c8a9036a7779aab4ca29433",
+   "bytes": 1450,
+   "role": "icon"
+  },
+  {
+   "path": "icons/HeatWall.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/HeatWall.svg",
+   "sha256": "4661dcaf811b970ba5cdc214afa2555255cc8e24afa7d01e22046c6c0012c53a",
+   "bytes": 2877,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Hex.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Hex.svg",
+   "sha256": "25d4a184e76b1e8f0f4235979446c25832a259f048ab6f7d4a8f44c8dd341fd9",
+   "bytes": 449,
+   "role": "icon"
+  },
+  {
+   "path": "icons/HexEdge.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/HexEdge.svg",
+   "sha256": "6ebc9575887f7e4410d5bbd26cd6fd07b53f1c76f27e1b0a3509372823a48e18",
+   "bytes": 524,
+   "role": "icon"
+  },
+  {
+   "path": "icons/HexRim.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/HexRim.svg",
+   "sha256": "52554949ac24b2290b2d2e91b5d587745b02de957baf0ad96df312019d823d7d",
+   "bytes": 519,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Hibernation.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Hibernation.svg",
+   "sha256": "fb996250891ba0b3bbfb7c5682295c8d6b7fb96a86db37901777efbbf014a64e",
+   "bytes": 1392,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Horizon.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Horizon.svg",
+   "sha256": "6d44efb2666df1d6e52aa1a8896b20e6cdd710dfa44da736ee5ba5dc85d566cb",
+   "bytes": 2193,
+   "role": "icon"
+  },
+  {
+   "path": "icons/HornedHelm.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/HornedHelm.svg",
+   "sha256": "8b8a79af6435cad2a068347760c684e5be4265f414ee812d5c0ec22694930c50",
+   "bytes": 2433,
+   "role": "icon"
+  },
+  {
+   "path": "icons/IceBlock.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/IceBlock.svg",
+   "sha256": "78078a5632f629c06b4508764c47c4c2779045fffc87244f66b8333d394ba443",
+   "bytes": 830,
+   "role": "icon"
+  },
+  {
+   "path": "icons/IceShield.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/IceShield.svg",
+   "sha256": "dfb80474b487fda06e1966b5ce6c49a4525a59c6f580aedbd9868c41ace17909",
+   "bytes": 2327,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Icicles.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Icicles.svg",
+   "sha256": "17848d3d3fe0b3dc11e1e3b96638b452ec14d04a7db17f7b9a9fd2f3eb52b186",
+   "bytes": 1002,
+   "role": "icon"
+  },
+  {
+   "path": "icons/IronFist.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/IronFist.svg",
+   "sha256": "4331bead25174d2916f457f64d617802b408249f8e58b6fa6478c95115ebd3a5",
+   "bytes": 4349,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Jaws.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Jaws.svg",
+   "sha256": "293308b90b66f114ac5b26fdf981375b31adb12661a91bfe191d27186c43af46",
+   "bytes": 1753,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Kindling.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Kindling.svg",
+   "sha256": "9c934601e4ab6fe635167f40fbaeeb2c4d0860ae421552f6ffca0ab2eb64e907",
+   "bytes": 4998,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Lance.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Lance.svg",
+   "sha256": "60ce8861638412c29a2ac099ad6bced46e70e10c3f670cd65ad67d031ee8a108",
+   "bytes": 957,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Leaves.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Leaves.svg",
+   "sha256": "0034817efe0008d3b45eb8217f87699b307fb76869c7cf7f2869482d60e39d20",
+   "bytes": 1751,
+   "role": "icon"
+  },
+  {
+   "path": "icons/LightningRod.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/LightningRod.svg",
+   "sha256": "7dd44d861914af38735a3038073b78516ea693a6c7366560029263574157c5e0",
+   "bytes": 1427,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Lock.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Lock.svg",
+   "sha256": "270650eb83557f94e83af8a0ddf29edc8f4fe6ff3b8f1185c82592554bb0c105",
+   "bytes": 2047,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Medal.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Medal.svg",
+   "sha256": "881f9ec9068b5c80b66b78edb056cd9efb62414f219828468a8c00518565e88c",
+   "bytes": 3202,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Notes.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Notes.svg",
+   "sha256": "6437de60ba725f031652f1184a90897f78482568f5c607c39ac2ef84d3db7a50",
+   "bytes": 1868,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Pennant.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Pennant.svg",
+   "sha256": "3ccbdc49ac63e3563afcbfc8603fab20ef833d0da80fee26a3d21ef08e129897",
+   "bytes": 1454,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Pillar.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Pillar.svg",
+   "sha256": "7307ec65426a01a9d45f6f797ab3c3c26cf30d06d7a70fb1d81cf9d58bd021bd",
+   "bytes": 1447,
+   "role": "icon"
+  },
+  {
+   "path": "icons/QuickDraw.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/QuickDraw.svg",
+   "sha256": "7809c149c10202cafb69d1e231989eee790ecc47b02f3746fc02d7fdf13e1597",
+   "bytes": 3610,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Quiver.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Quiver.svg",
+   "sha256": "616cd2d819adeba08018cf6d421ff77026fa1fc723d9b3a430136352c5737b16",
+   "bytes": 1258,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Rage.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Rage.svg",
+   "sha256": "b7140f609bbeadd222af38cf1997bec606a28bbd5c28bd781043287f9a1a4a31",
+   "bytes": 1240,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Rivets.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Rivets.svg",
+   "sha256": "5801f1c098eec7ae4c880d535e83a659a87ee82794354f9ad1df00bd4d89dd43",
+   "bytes": 10239,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Roots.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Roots.svg",
+   "sha256": "2fe7c35d3ed969960e15cc356d1c4211abb56757991562e26a7a774ae7137187",
+   "bytes": 1237,
+   "role": "icon"
+  },
+  {
+   "path": "icons/RuneStone.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/RuneStone.svg",
+   "sha256": "e63b46fda6029fb00676c8cab9204d2cfa2ae0231410fea8dfed721b3c2d8aa3",
+   "bytes": 2171,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Scales.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Scales.svg",
+   "sha256": "3b03deb9a37ff93199c0d551c0f6dd1b8175aa34fbb59334fc44627221befdc5",
+   "bytes": 14388,
+   "role": "icon"
+  },
+  {
+   "path": "icons/SerratedBlade.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/SerratedBlade.svg",
+   "sha256": "c2ff28f1c5373a3cb874efc401785aeaf9869688df75dd56e87e5291f3e544ea",
+   "bytes": 1761,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Shield.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Shield.svg",
+   "sha256": "70f050230faee0890adbcfc3dcf8546de0f9381b99530c4d4a141886b1b2855a",
+   "bytes": 1582,
+   "role": "icon"
+  },
+  {
+   "path": "icons/ShieldWall.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/ShieldWall.svg",
+   "sha256": "8d70f3ae6e99e4902c205d6369dea5e08a90090e8524828348e6b1c0ab68ae25",
+   "bytes": 2978,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Shout.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Shout.svg",
+   "sha256": "b4b7eb8d321327cd1712c7ed36d5bc44a3798770bdc4b742a3336e5294d59211",
+   "bytes": 2467,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Smolder.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Smolder.svg",
+   "sha256": "473c7f5ad21aeb8ac0207cf86fe2cf946e591c98d7a2ac822c060a193c802337",
+   "bytes": 1942,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Snake.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Snake.svg",
+   "sha256": "28d128c25e7f809e1d47b766a057e5a17b1bc356c5c5b25734cfbff8ca557bf0",
+   "bytes": 2813,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Snowdrift.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Snowdrift.svg",
+   "sha256": "384892dfd528e76a30f8635a0043f09746f1a6f5512bd4745e9b6ef3e16dd7bc",
+   "bytes": 6288,
+   "role": "icon"
+  },
+  {
+   "path": "icons/SpellBook.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/SpellBook.svg",
+   "sha256": "a65e7ff7bf538d6962d1b6b999046eaa3b0a60e915ed0375fdf02999690b8a2c",
+   "bytes": 1802,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Sprout.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Sprout.svg",
+   "sha256": "b63ab959114018d64a32dbc7adb4f001126a9ef5aa64df99b26d29eb532c8901",
+   "bytes": 1614,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Spurs.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Spurs.svg",
+   "sha256": "c36e9af0a6c44e1292460a9f02d9e687620913c43d51c0ea17c810ae7e699c93",
+   "bytes": 2316,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Stake.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Stake.svg",
+   "sha256": "83cbdeb081bed00a96003ee8396d68f8751160084ecbd552ef37fc29d615edaa",
+   "bytes": 1077,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Static.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Static.svg",
+   "sha256": "ec1373cacbffa93e04787d2fd3e36055833204a29a1c9d503a5778619532cb9d",
+   "bytes": 2912,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Strata.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Strata.svg",
+   "sha256": "50df20189aba09567b4b4da717839d6ea55663ea35b31308078b8c6822254a10",
+   "bytes": 4899,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Surge.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Surge.svg",
+   "sha256": "451d76ffd27a34f4da82c798ad365f4c5d74959dcf1173a9562be0445df3c5b5",
+   "bytes": 827,
+   "role": "icon"
+  },
+  {
+   "path": "icons/SwiftBolt.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/SwiftBolt.svg",
+   "sha256": "9d35896efeb9252f14ab6f8445dcf0c126c1c338d7441b3ca3ff107e2debbfc8",
+   "bytes": 1465,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Target.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Target.svg",
+   "sha256": "368a67fd55cccc22bc22e11406b41433e5e93a112b9d90df1ffdb70bac286c87",
+   "bytes": 4109,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Tower.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Tower.svg",
+   "sha256": "d385290c010886da713e895fd173dca62faa03468b33a6fe88fa44e0fce4c8db",
+   "bytes": 869,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Tremor.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Tremor.svg",
+   "sha256": "09c3f03fb61896b2fe73a73e2df67faccb0d2b53697c022bc3887b6422e2fa02",
+   "bytes": 3218,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Trumpet.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Trumpet.svg",
+   "sha256": "edd5442449ddc00355ac02d45bd05995f20c544ee5b0f6e62f213d730a5510c4",
+   "bytes": 1327,
+   "role": "icon"
+  },
+  {
+   "path": "icons/VenomDagger.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/VenomDagger.svg",
+   "sha256": "f831f20c1cc08c041758b7d931065fbeea654b373ab21097e9c1bd8a254eff9b",
+   "bytes": 3684,
+   "role": "icon"
+  },
+  {
+   "path": "icons/VenomEye.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/VenomEye.svg",
+   "sha256": "d11de4c879a40ea076518b04e40ac6211061e3520522c25aed42544d9f2b8560",
+   "bytes": 2118,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Visor.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Visor.svg",
+   "sha256": "1c4381fc73577ab30d4f203cda53beef140a50bd1e98a0515755d1d97f8a0ba9",
+   "bytes": 4684,
+   "role": "icon"
+  },
+  {
+   "path": "icons/WarHorn.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/WarHorn.svg",
+   "sha256": "a371319fe4eba99d4239549406693ded0ebda1f993d476015e7021b2d29e585a",
+   "bytes": 3331,
+   "role": "icon"
+  },
+  {
+   "path": "icons/Weight.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/Weight.svg",
+   "sha256": "b42cc6c25d78d0b6a9d23c0e0ac6fc5ffbe2321d1436eea5d0b993577357e2cf",
+   "bytes": 1509,
+   "role": "icon"
+  },
+  {
+   "path": "icons/WinterMoon.svg",
+   "source": "Assets/Textures/UI/Traits/Source~/WinterMoon.svg",
+   "sha256": "3d832f54b223d7453635fb4e594b7a1a0b285a23bf0eb1c014b1aeb9469e6a4e",
+   "bytes": 4767,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/assassins-brief.svg",
+   "source": "Art/Cards/trait-icons/assassin/assassins-brief.svg",
+   "sha256": "282657d6c6ec71d7080fd5a3b2e7ce4562fbc36eb9e89bb56baedf7ebd7c11cb",
+   "bytes": 801,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/count-the-knives.svg",
+   "source": "Art/Cards/trait-icons/assassin/count-the-knives.svg",
+   "sha256": "efc2568553a90515b774e9ebf643aeeab3be520e9fea2594b7014d16e22256b9",
+   "bytes": 1387,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/cut-the-pursuit.svg",
+   "source": "Art/Cards/trait-icons/assassin/cut-the-pursuit.svg",
+   "sha256": "a5cc0b4da263bae90d4ea790d19d34cc284c325d0b3b8c52b406c04424ea8998",
+   "bytes": 876,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/exit-wound.svg",
+   "source": "Art/Cards/trait-icons/assassin/exit-wound.svg",
+   "sha256": "cf4574255333449b5847190ab75e29c6123a5c6d71b0f6d10df46d04ea4c3a5e",
+   "bytes": 958,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/hidden-pockets.svg",
+   "source": "Art/Cards/trait-icons/assassin/hidden-pockets.svg",
+   "sha256": "a190794ba99df3e469d7cd7751be06451989af4229c22464b1fa1cc042ab0e20",
+   "bytes": 850,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/loose-thread.svg",
+   "source": "Art/Cards/trait-icons/assassin/loose-thread.svg",
+   "sha256": "7e83fd82990d3cc4bb11b48bfbed2c88725182b1571fccfdab5e4cdbadaf6b42",
+   "bytes": 598,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/no-silhouette.svg",
+   "source": "Art/Cards/trait-icons/assassin/no-silhouette.svg",
+   "sha256": "11f8f177e591a4b8da3dcc5078aadd29b5129cbfa7c8b9425ac9feaa5d64d4c4",
+   "bytes": 382,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/patient-killer.svg",
+   "source": "Art/Cards/trait-icons/assassin/patient-killer.svg",
+   "sha256": "9680bcfa962313125d9c5055f1a1a96310f1a437bd01bfd7dabc8c8c3b3622e6",
+   "bytes": 699,
+   "role": "icon"
+  },
+  {
+   "path": "icons/assassin/unseen-entry.svg",
+   "source": "Art/Cards/trait-icons/assassin/unseen-entry.svg",
+   "sha256": "08ae30b36b3bfed724360b89d725ad478dc916a0d22bcf679d878f449ed11cb3",
+   "bytes": 746,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/breath-between-verses.svg",
+   "source": "Art/Cards/trait-icons/bard/breath-between-verses.svg",
+   "sha256": "f6ed900bc32cf74eadf5b611d7039769f17e35bd0f31ef71938c728c5c0de611",
+   "bytes": 863,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/cutting-refrain.svg",
+   "source": "Art/Cards/trait-icons/bard/cutting-refrain.svg",
+   "sha256": "2f040a1b3213bd84b3e7dc74a5888814b19998d465ebf293a2eb8c90346c9b04",
+   "bytes": 528,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/graceful-transition.svg",
+   "source": "Art/Cards/trait-icons/bard/graceful-transition.svg",
+   "sha256": "5dbcd6759caf4aa1ec6294f64ac8898fb3c5568b24b0de4c67d1c64d53b6f598",
+   "bytes": 1016,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/hushed-audience.svg",
+   "source": "Art/Cards/trait-icons/bard/hushed-audience.svg",
+   "sha256": "3aefb3d4fe54f3bd91b64edb1ed7c16e2a888b67d93c628e7210df24f4f3e7ec",
+   "bytes": 556,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/opening-ovation.svg",
+   "source": "Art/Cards/trait-icons/bard/opening-ovation.svg",
+   "sha256": "86690f6c7302e47630ead14ff9c021a1efd5cd9d0a27f40f1418e7e7be12a2b6",
+   "bytes": 596,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/passing-the-melody.svg",
+   "source": "Art/Cards/trait-icons/bard/passing-the-melody.svg",
+   "sha256": "e8e992a9e83843811b21780e1d2928c4b3900e9d2045bf5dedd8df75ed55e9af",
+   "bytes": 797,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/perfect-cadence.svg",
+   "source": "Art/Cards/trait-icons/bard/perfect-cadence.svg",
+   "sha256": "a4b4fe19708102ad2073ae53c81423651d14d6250cf7f6ed174779e614050e0a",
+   "bytes": 539,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/sustained-note.svg",
+   "source": "Art/Cards/trait-icons/bard/sustained-note.svg",
+   "sha256": "686c2634fb6b0e0b9fa6477f5c0d4e9ad767484bcdb4bc24be1e2a7ace708855",
+   "bytes": 524,
+   "role": "icon"
+  },
+  {
+   "path": "icons/bard/travelling-songbook.svg",
+   "source": "Art/Cards/trait-icons/bard/travelling-songbook.svg",
+   "sha256": "a105700e27315f325332541d1b2b5f81114c6ba071635335702424adb144359d",
+   "bytes": 887,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Accuracy.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Accuracy.svg",
+   "sha256": "deb9a9b844fdf938ea2306061cdc4ded562664c130a6e427875b6098c2f28465",
+   "bytes": 2359,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Action.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Action.svg",
+   "sha256": "f3a5e3337032a76ef0da5a4464b3db7155b97a9b368f2bea97b9be91322633c4",
+   "bytes": 1421,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/AddCard.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/AddCard.svg",
+   "sha256": "4ee690af4f1f9bb2ef6916c490f72778d74a3fe62b35a049ac55063a6d9f1cfa",
+   "bytes": 804,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/AdjustCost.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/AdjustCost.svg",
+   "sha256": "e5a7bed152f341a34c70fef741956c0dc38321681859923a1814f5f4785679b4",
+   "bytes": 818,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/AdjustGold.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/AdjustGold.svg",
+   "sha256": "188c20be37633d038390ae6512e6503bbbf0dc7be1e8bfbe2d2a3a4784ef4fc8",
+   "bytes": 2187,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/AdjustHealth.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/AdjustHealth.svg",
+   "sha256": "d0dc7ad828617df3600a418bf74c90ef65e09afc0d6e10a441396b025f82db2c",
+   "bytes": 2435,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Attack.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Attack.svg",
+   "sha256": "fd2f433004a57eae094c4a2b1b16f4972ac99010428f36339e0430feac71053c",
+   "bytes": 3122,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Bleed.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Bleed.svg",
+   "sha256": "576fb25befc3cfcd5e7294680aeab04294c2314615a044954760d4aad342517f",
+   "bytes": 4885,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Block.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Block.svg",
+   "sha256": "e4926395c5e57cedee7772c4a27d6dd28550515038a67a4505a94d6aef38e24f",
+   "bytes": 6207,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Burn.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Burn.svg",
+   "sha256": "3fc83f397bedc2a7ceb3527c1e2a8fc2910404cb44e4923950376acada437c93",
+   "bytes": 3208,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Cleanse.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Cleanse.svg",
+   "sha256": "d6605d52f2b63eb4f6ca85cf2332bbe4af5cfe1a6921a1a47a5ee94524480a40",
+   "bytes": 650,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Damage.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Damage.svg",
+   "sha256": "d1ac778f2cebff9f619f1bfd254c0f1446b633b5c245aaee88a87cec4d7c09ba",
+   "bytes": 3122,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Defense.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Defense.svg",
+   "sha256": "2f696de7dfd2c261a400cab30c26abfa6143c2c33c4017d992eb08c17aa39cce",
+   "bytes": 6209,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Disarm.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Disarm.svg",
+   "sha256": "09edfce06aa4d54a46e9d4447080e0c28a4bb93fd3b5430176e9a1fb9f43a3f6",
+   "bytes": 1847,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/DrawCards.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/DrawCards.svg",
+   "sha256": "a14402d62c6eb9072212fa3f20911494bcc0bc42e30cd2b103fd2921e3a9a9da",
+   "bytes": 1527,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Energy.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Energy.svg",
+   "sha256": "29ce847f9f6e315ef536ab48cbeeb8969e321f7c7d2874e546543a0c1664b80d",
+   "bytes": 454,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Enhance.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Enhance.svg",
+   "sha256": "eccac5d0c794f54738bec68b194297b7de0cb4a6af1b86edeaa3cabb8074a047",
+   "bytes": 555,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Exhaust.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Exhaust.svg",
+   "sha256": "d92e5b8a675311c03b1e6c165fdfe63694d0c530af08ac0d4e09e88815b9f482",
+   "bytes": 3582,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Exploit.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Exploit.svg",
+   "sha256": "509d9db967044737bd10404d71dc648b5c11097aafb20da066c2673dec0aa27f",
+   "bytes": 6844,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Fatigue.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Fatigue.svg",
+   "sha256": "1135b805afcae5fc1d8988fa61ed3649576754d11cf9277bd9058425a4a2a413",
+   "bytes": 631,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Fortitude.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Fortitude.svg",
+   "sha256": "3d482ea42d8723a479c7190cc1d28ffb5b70a844b5b5bd1744bb484646f3467c",
+   "bytes": 6340,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Frailty.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Frailty.svg",
+   "sha256": "2d616da39eb22a5bc98f1c4dcd6d84f297220785fda48802e24431b8958d5565",
+   "bytes": 6338,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Immobile.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Immobile.svg",
+   "sha256": "4e132068b3c4b8689644264587e3eb7209edc61c196029a324cbbf7e1b80c1a4",
+   "bytes": 5833,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Improve.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Improve.svg",
+   "sha256": "d77cf20b9de37c873f569b1e596e7fd18e6ca77d52fb65512434651f16c034e8",
+   "bytes": 830,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Innate.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Innate.svg",
+   "sha256": "d6b68fa67546d3080c670e87348e36a125a7d9edf8f9f90359cb45af80d0acc6",
+   "bytes": 1689,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Invulnerable.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Invulnerable.svg",
+   "sha256": "2e95f6de9eab35139ca49dec2739b56c49d4339c838e81d0c3710e2b09907455",
+   "bytes": 6862,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Lethargy.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Lethargy.svg",
+   "sha256": "97ecd37cfff0565d98bf7d240e801ee8e9cc8de0e2a368dc0b22279cc2540cbf",
+   "bytes": 696,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Melee.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Melee.svg",
+   "sha256": "53ccc8e32015d9798f4242130c1492730e9210727ee053c4a49878dd6039ff78",
+   "bytes": 1669,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Might.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Might.svg",
+   "sha256": "8744c2d70733ac99fbbb664e73b269d04acb8e0ec97a65d7b9f4612399cd8a3a",
+   "bytes": 1580,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/MoveCard.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/MoveCard.svg",
+   "sha256": "400683c79a66860bc51a67db25ac081e84e88290c6583e0fc12c748de8c6000f",
+   "bytes": 808,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnAttack.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnAttack.svg",
+   "sha256": "596d7a25561283e2b8a4e8e7b8de2aaee6b9a10d2dcf12429849a9f5f3f5d542",
+   "bytes": 3339,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnBlock.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnBlock.svg",
+   "sha256": "c31c7f7ba71642ee79c5077199065d98be3dee684eba5ad87e8de49f3c7a21d8",
+   "bytes": 6424,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnCardDiscarded.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnCardDiscarded.svg",
+   "sha256": "b7a366a63669728b418cc1803588ab0426eca8b5f84c97b0ef7fe879d7e4f825",
+   "bytes": 1059,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnCardDrawn.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnCardDrawn.svg",
+   "sha256": "7d98e98e0d95382689727c59fd95a067bf9fda1761d63271f44a8ec5d839bd15",
+   "bytes": 1744,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnCardExhausted.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnCardExhausted.svg",
+   "sha256": "56c92421c7cc308092562efc397a19ac899e7f456bcc186c4e5c0fec3733676f",
+   "bytes": 3823,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnCardPlayed.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnCardPlayed.svg",
+   "sha256": "9df12327d5be1e0caf6338848eb8d8a320eb2e19dcd227fdda2c3e257e807fde",
+   "bytes": 1006,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnDamageBlocked.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnDamageBlocked.svg",
+   "sha256": "177464397a0159425e227aef65b086de8df71f56576a3387caa3a5e0c73ac831",
+   "bytes": 6410,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnDamageDealt.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnDamageDealt.svg",
+   "sha256": "d3d16ca3acad21529fc709016f79a9740d4089c28c7961e02d60ed12bb1be395",
+   "bytes": 1803,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnEnergyChanged.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnEnergyChanged.svg",
+   "sha256": "9e6c9b675ec4f846e037fa31053dbc485843d6fbbf23a0f934d814b200af774d",
+   "bytes": 678,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnHealthChanged.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnHealthChanged.svg",
+   "sha256": "db9e037ce10dce5e721f47a2a3a461fabc71c6fbf8acbcfd205d178b7f284919",
+   "bytes": 2653,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnModifierApplied.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnModifierApplied.svg",
+   "sha256": "9ea5108f50fa5cea453f9f774e82a4bdac29e65ebb407a013632f2e35f081b9b",
+   "bytes": 576,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnModifierGained.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnModifierGained.svg",
+   "sha256": "cab5d6c516ad1c2fa5c628ee237d23e04cc0016a5978e07920059bce615759f9",
+   "bytes": 577,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OnPotionUsed.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OnPotionUsed.svg",
+   "sha256": "bab3d27e86836fc274d4f5cc4bd28423ff8f5f299178d251031d484b3165aa85",
+   "bytes": 1676,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/OutgoingDamageCoefficient.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/OutgoingDamageCoefficient.svg",
+   "sha256": "139dc9f0858d1c267ed2cad640959a355c5bc1d3c2a8000e3fa86e421b40f49e",
+   "bytes": 4357,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Pierce.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Pierce.svg",
+   "sha256": "2936c13e9b1e47dec54588fed8e83b43516876da2f276dc0e7ae27a72fd74f20",
+   "bytes": 488,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Plating.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Plating.svg",
+   "sha256": "d71769a135706f07d0776aa79eedcae1093091bf6afb91ffa2cfed44399120c7",
+   "bytes": 3876,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Poison.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Poison.svg",
+   "sha256": "a33b10cf8d770e829741b2f75b0e7d28c3e5df8b28f35e5f1ff285fa547efeb5",
+   "bytes": 8181,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/PotionCapacity.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/PotionCapacity.svg",
+   "sha256": "7beb74846a3f326d65296d4a566b1ac2f65c8c59eb9927694040a6d21168ad3b",
+   "bytes": 1463,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Power.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Power.svg",
+   "sha256": "d3711a321ffe66980aa10fbd03fcec4235a964632eeb33df7e46d26fcae504c8",
+   "bytes": 6224,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Preserve.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Preserve.svg",
+   "sha256": "8a505256bcc9d311c812b3cda8113788b616b7bc5144ef82744320ecf8a1e7be",
+   "bytes": 1221,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/PreserveBlock.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/PreserveBlock.svg",
+   "sha256": "efe603bb0881862ffa5a89255fa1323030057d6e0832b7d5bfd2c3023c563070",
+   "bytes": 1485,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Protection.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Protection.svg",
+   "sha256": "b2cc3d311d4ffbb97f7880f551097d1c1b12cc52215988f7589f1bfa91c5db5a",
+   "bytes": 6346,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Rage.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Rage.svg",
+   "sha256": "9a3610c23ff03b82c35e3ba762762413c0aabb6ddae5ebbd94311db9f9ca431d",
+   "bytes": 1204,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Ranged.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Ranged.svg",
+   "sha256": "a127b33c8330dc967b588176b603d31a85de1b7b16159c5219739ed24b9ed6aa",
+   "bytes": 3816,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Retain.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Retain.svg",
+   "sha256": "d6b01e74aa21224a491edc838f339ada9290c8a81ffcb0398b93834f676768ed",
+   "bytes": 2572,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Slow.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Slow.svg",
+   "sha256": "8a14d25434a8dc7df4f100badd0e561ec866f06d695bf656bcaae498c0d294c5",
+   "bytes": 6107,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Speed.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Speed.svg",
+   "sha256": "d91f4c21431fc1fa1cf63fbf0f992bbf53db95a75f0aff11b2294e82ef1f666d",
+   "bytes": 528,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Stamina.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Stamina.svg",
+   "sha256": "ef2c6f50d7bc99d6ffb2f100b700738201eb9857237cff15ef5adefb19274041",
+   "bytes": 1689,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Stun.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Stun.svg",
+   "sha256": "2c3e50e908fba95e471d50f90d7cb00a5684f5b3b4445a309e91ef15281ae455",
+   "bytes": 4479,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Upgrade.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Upgrade.svg",
+   "sha256": "e9a1125fb8d1c48d2915f3e65be951f87aa9df0c78933859500c79a6490eb4a0",
+   "bytes": 799,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Vitality.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Vitality.svg",
+   "sha256": "ff7c4c04962940b8a55460ba63ccc827f40703d029acd98aa1c56eb68b3ffa75",
+   "bytes": 2565,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Vulnerable.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Vulnerable.svg",
+   "sha256": "361b41b82a6c5b7579d090b7f65329c4d33d6714f63861ca1476eb7fce1ee7d2",
+   "bytes": 904,
+   "role": "icon"
+  },
+  {
+   "path": "icons/modifiers/Weakness.svg",
+   "source": "Assets/Textures/UI/Modifiers/Source~/Weakness.svg",
+   "sha256": "0645e8b89a5b478fa1313d69abdaf67c65c6277b19e24ece8b33c58ab1ce2a72",
+   "bytes": 2053,
+   "role": "icon"
+  },
+  {
+   "path": "badges/Field.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/Field.svg",
+   "sha256": "bb79f32e3c96fe9775fe144962654a2a54d9eced0a5cb42ad36a129bb432a79d",
+   "bytes": 3745,
+   "role": "badge"
+  },
+  {
+   "path": "badges/alchemist.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/alchemist.svg",
+   "sha256": "be3e2d47bca2bf43f976d853df8bbf64074eb5eeeafb7c4eddb088015765764b",
+   "bytes": 11485,
+   "role": "badge"
+  },
+  {
+   "path": "badges/artificer.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/artificer.svg",
+   "sha256": "87ad10bdac7baaa2a8f4694a3ff18702206bd672bcf427a9b5e69d67ffbc0d74",
+   "bytes": 10179,
+   "role": "badge"
+  },
+  {
+   "path": "badges/assassin.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/assassin.svg",
+   "sha256": "a5c30a69d5eb41ef8e81dd92155b715aeb1e31d0318a01e777089024cfadd6a2",
+   "bytes": 9547,
+   "role": "badge"
+  },
+  {
+   "path": "badges/barbarian.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/barbarian.svg",
+   "sha256": "e8a98d334373a53939a51bbe8a6fb975165802c93f400857d92ff1428c0b65c9",
+   "bytes": 9461,
+   "role": "badge"
+  },
+  {
+   "path": "badges/bard.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/bard.svg",
+   "sha256": "97b7781c1cee012c410a23f0a766209d586c88000fc45924698a4507dc3a823d",
+   "bytes": 11222,
+   "role": "badge"
+  },
+  {
+   "path": "badges/cleric.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/cleric.svg",
+   "sha256": "38ad2e16f704090ab49426f4acf6a6586af059deb729da92d7585c1fd0b11eea",
+   "bytes": 8976,
+   "role": "badge"
+  },
+  {
+   "path": "badges/druid.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/druid.svg",
+   "sha256": "cbc2957667bd35237656f34be40e10739e22b124ed3c59cc02d08d743b543611",
+   "bytes": 9169,
+   "role": "badge"
+  },
+  {
+   "path": "badges/fighter.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/fighter.svg",
+   "sha256": "7825e5db6c73fc33bcc1f383ef2ef9fb59746ac160afe15ada3585593137da03",
+   "bytes": 10878,
+   "role": "badge"
+  },
+  {
+   "path": "badges/illusionist.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/illusionist.svg",
+   "sha256": "bf595fdb690af27332aaf382d62661701d8a74d8f5111cd82ff8679993859330",
+   "bytes": 10232,
+   "role": "badge"
+  },
+  {
+   "path": "badges/knight.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/knight.svg",
+   "sha256": "1c64326161cc8be10ec40ca4b8156b0c33f4fbea77613815712fc218f0009adc",
+   "bytes": 11176,
+   "role": "badge"
+  },
+  {
+   "path": "badges/monk.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/monk.svg",
+   "sha256": "ba1f3e4d8b10b01d925a87d2f68122789b2856ecd8f5d5da5410fe726ddb1981",
+   "bytes": 11396,
+   "role": "badge"
+  },
+  {
+   "path": "badges/necromancer.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/necromancer.svg",
+   "sha256": "c33177d93b63836f038470b32bed597e8003d0211479bc52af249dea4e6c0260",
+   "bytes": 10467,
+   "role": "badge"
+  },
+  {
+   "path": "badges/paladin.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/paladin.svg",
+   "sha256": "e705e3e64e7d57e9602731bf115cb8764d2a940a549990b1f225946eab671327",
+   "bytes": 9191,
+   "role": "badge"
+  },
+  {
+   "path": "badges/ranger.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/ranger.svg",
+   "sha256": "4a2a5abcc8310e99b18cdf5a2fa7f9e44d72e68c408922642c03b8589255fa7a",
+   "bytes": 9201,
+   "role": "badge"
+  },
+  {
+   "path": "badges/rogue.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/rogue.svg",
+   "sha256": "679dd6747532e82f88ddf2d8eadb2cd01d09b7dd732fa257a078e5c90e1ae92f",
+   "bytes": 10863,
+   "role": "badge"
+  },
+  {
+   "path": "badges/shaman.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/shaman.svg",
+   "sha256": "484afebd8dd2c368f8dbc039a6e642a0519b551a3709bac9d0950ab580bf8fff",
+   "bytes": 9918,
+   "role": "badge"
+  },
+  {
+   "path": "badges/sorcerer.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/sorcerer.svg",
+   "sha256": "c911236d7cabc10e349f6118965a3e2a91844008fcd6119235b40344b9541589",
+   "bytes": 10914,
+   "role": "badge"
+  },
+  {
+   "path": "badges/spellblade.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/spellblade.svg",
+   "sha256": "2d7a111b803ebba0ea43684e63eaab8c6c25089748830e6903b00af2c8288690",
+   "bytes": 9667,
+   "role": "badge"
+  },
+  {
+   "path": "badges/stoneward.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/stoneward.svg",
+   "sha256": "43de5f1e81a4e122c9beb82aeb1e5dc0b8073b1d786ced9850a9c243ec13cef6",
+   "bytes": 8346,
+   "role": "badge"
+  },
+  {
+   "path": "badges/venom.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/venom.svg",
+   "sha256": "1ae054965438154dee900afb43b53dafe0385d2a493eddd7e9857685f92bc128",
+   "bytes": 11378,
+   "role": "badge"
+  },
+  {
+   "path": "badges/war-chant.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/war-chant.svg",
+   "sha256": "bdf6c8663eba2ab5a69f010b149febbf1284d2e8bca073b273ca7f3baa7ae87e",
+   "bytes": 10867,
+   "role": "badge"
+  },
+  {
+   "path": "badges/warlock.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/warlock.svg",
+   "sha256": "3f33d8fd422c9bf79a42f2697846be39fa93fc0f0c5162fe8ee7cf4e6e7bc714",
+   "bytes": 11113,
+   "role": "badge"
+  },
+  {
+   "path": "badges/wild-hunt.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/wild-hunt.svg",
+   "sha256": "6571793bf927aac8421d10b461ee84a7bf757546b692efd96d8a8e88e9b4e59d",
+   "bytes": 11947,
+   "role": "badge"
+  },
+  {
+   "path": "badges/wizard.svg",
+   "source": "Assets/Textures/UI/TraitGroups/Source~/wizard.svg",
+   "sha256": "630c038aa23ad456ec5b9f03a1c9485d632cca80e98ac954ff66e26d261b0b92",
+   "bytes": 11671,
+   "role": "badge"
+  },
+  {
+   "path": "art/assassin/adrenaline.svg",
+   "source": "Art/Cards/scenes/assassin/adrenaline.svg",
+   "sha256": "f342ebd457bd1cdb239ce9e25d790225c17e35d7b08823a1466fe39f320bd323",
+   "bytes": 9497,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/assassins-patience.svg",
+   "source": "Art/Cards/scenes/assassin/assassins-patience.svg",
+   "sha256": "1f9b5fe3474ce1c74daa1442bc7f5a65d5a9b5ce647cbfc535117d1c96e0e15b",
+   "bytes": 10441,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/backstab.svg",
+   "source": "Art/Cards/scenes/assassin/backstab.svg",
+   "sha256": "4beb268b0d0aeb7759609dae81e77190a1a93d0a54f6324019465decfe89afb0",
+   "bytes": 11910,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/blade-flurry.svg",
+   "source": "Art/Cards/scenes/assassin/blade-flurry.svg",
+   "sha256": "9df3d50f36e9ee0a12bd8c21a6c7111483aa874943cbcff96d5c6b71a686dc13",
+   "bytes": 19549,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/blend-in.svg",
+   "source": "Art/Cards/scenes/assassin/blend-in.svg",
+   "sha256": "7893cb56affc77c1b55c2ec45d156360b85de77ea45f2654c95038e3842ea903",
+   "bytes": 10140,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/cut-the-lights.svg",
+   "source": "Art/Cards/scenes/assassin/cut-the-lights.svg",
+   "sha256": "6d6a4b7c4aa1955f2abd98211365de37c6fc9c005544d14f597f07f31c1a6c6c",
+   "bytes": 9785,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/dagger-dance.svg",
+   "source": "Art/Cards/scenes/assassin/dagger-dance.svg",
+   "sha256": "11aacc22908f54e4a994774e811d535310a515e8c1c89fa1463c1de62bb86b14",
+   "bytes": 16899,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/death-mark.svg",
+   "source": "Art/Cards/scenes/assassin/death-mark.svg",
+   "sha256": "23578edb0c9fad24f829d14c7049de0b1e7d59c9b685d90bd0cac10b82d8bea1",
+   "bytes": 15422,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/decoy.svg",
+   "source": "Art/Cards/scenes/assassin/decoy.svg",
+   "sha256": "6ae82d132c02f20152f9b7fe8c7199cc82e941471bf2013f0d67be9c13c0a0be",
+   "bytes": 11107,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/executioner.svg",
+   "source": "Art/Cards/scenes/assassin/executioner.svg",
+   "sha256": "d3692f0afd38f0f947a8e3e91544140a0aa857d39a9a7231cdc955b3ccaed7b3",
+   "bytes": 12618,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/expose.svg",
+   "source": "Art/Cards/scenes/assassin/expose.svg",
+   "sha256": "3c9dd3d2cec5800e58c5f905671165a54b195dfbe258a3999ba15a058f98ef18",
+   "bytes": 10833,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/garrote.svg",
+   "source": "Art/Cards/scenes/assassin/garrote.svg",
+   "sha256": "b80220bd7e2751f75c5f3dd5caa234a2ded8cd3e312ea35ae8efc36a16fe24d9",
+   "bytes": 13149,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/heartseeker.svg",
+   "source": "Art/Cards/scenes/assassin/heartseeker.svg",
+   "sha256": "c1b1b5ac7c2bd0c4391fcbdabdfef020d1e5da247f84930653cd2a153050e807",
+   "bytes": 13418,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/hidden-blade.svg",
+   "source": "Art/Cards/scenes/assassin/hidden-blade.svg",
+   "sha256": "fb1815d386cdd26dedd7529731d1aadd2e50e90ffdfaa82e045f8054000a350d",
+   "bytes": 10514,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/killing-blow.svg",
+   "source": "Art/Cards/scenes/assassin/killing-blow.svg",
+   "sha256": "18786c35afd326dda9a1c960bd2b27c6c85d5c5f588155ea94d183ae27251adf",
+   "bytes": 14394,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/living-shadow.svg",
+   "source": "Art/Cards/scenes/assassin/living-shadow.svg",
+   "sha256": "0a9cfe01550a46d6ecf8ddc4d752d8a2d1d7868af1853692fef5dd8df9a77af3",
+   "bytes": 11115,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/master-assassin.svg",
+   "source": "Art/Cards/scenes/assassin/master-assassin.svg",
+   "sha256": "188262ddc3d3f99394fe8c07819da8d88436dfd3f0c0a0608adba73f37274877",
+   "bytes": 16417,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/neck-chop.svg",
+   "source": "Art/Cards/scenes/assassin/neck-chop.svg",
+   "sha256": "dd208f86f1b066c10685bee9cf6111a6472f770cfc63275403f79e8d3d43077e",
+   "bytes": 12761,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/nightblade.svg",
+   "source": "Art/Cards/scenes/assassin/nightblade.svg",
+   "sha256": "0ef251f2199b471ed78a52f031c71f6255a3c20c19e2038b2ada5f5c26961b88",
+   "bytes": 15087,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/one-cut.svg",
+   "source": "Art/Cards/scenes/assassin/one-cut.svg",
+   "sha256": "27a052aa89253d339e46caa9cfda33195e646fd7f4bcf2e126171101e6255411",
+   "bytes": 10429,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/quick-kill.svg",
+   "source": "Art/Cards/scenes/assassin/quick-kill.svg",
+   "sha256": "b380f73431c6946eb3da0352bd68af03786be77f4b961fe1321e32bd8de79eb0",
+   "bytes": 14092,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/roll.svg",
+   "source": "Art/Cards/scenes/assassin/roll.svg",
+   "sha256": "32510d88c2aad7d5ff1d0de4423213d6588f1932b745e5d54c941cb82376ede5",
+   "bytes": 11176,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/shadowmeld.svg",
+   "source": "Art/Cards/scenes/assassin/shadowmeld.svg",
+   "sha256": "802a6059d6940ecf3aca2310ab6f3b2cb8753afbafa1d343615bc3ffc123953d",
+   "bytes": 13692,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/shiv-storm.svg",
+   "source": "Art/Cards/scenes/assassin/shiv-storm.svg",
+   "sha256": "43aa61bff6ea0f7959a8334cab215a42fc8ee29d777a3a5aacf4f7fdb7b24b7b",
+   "bytes": 21717,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/silent-step.svg",
+   "source": "Art/Cards/scenes/assassin/silent-step.svg",
+   "sha256": "797c3879f98143358d45af169ae954e0ea472b6c03c6124eebb4c6e48d44def2",
+   "bytes": 12288,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/smoke-screen.svg",
+   "source": "Art/Cards/scenes/assassin/smoke-screen.svg",
+   "sha256": "676cfe56db325bc02af376ee1e5f00544dc132be2d1f5eda8871d62717c11bd8",
+   "bytes": 11349,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/sprint.svg",
+   "source": "Art/Cards/scenes/assassin/sprint.svg",
+   "sha256": "8dfd20643b74720f18ed93fc30e95c973fb59c28c37c8eda1b34b5f6565849c1",
+   "bytes": 18078,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/throwing-knives.svg",
+   "source": "Art/Cards/scenes/assassin/throwing-knives.svg",
+   "sha256": "2e06f12c05d15aca5822129a9635f771f7ae8dc0a61175856e5db359a2b61042",
+   "bytes": 13567,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/vanishing-strike.svg",
+   "source": "Art/Cards/scenes/assassin/vanishing-strike.svg",
+   "sha256": "a24bd55e0ed8a587e3b774d369adc79ab5ffd5aa08e93e24c293a7dffdf51c40",
+   "bytes": 12625,
+   "role": "art"
+  },
+  {
+   "path": "art/assassin/venom-strike.svg",
+   "source": "Art/Cards/scenes/assassin/venom-strike.svg",
+   "sha256": "e022d0d1ea0d696ee815d1e6cb60844c4537a1fb3d2770142b146f0170772586",
+   "bytes": 14534,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/avalanche.svg",
+   "source": "Art/Cards/scenes/barbarian/avalanche.svg",
+   "sha256": "3f52b5771f79fbb9eb2fa966591aee64e22e42ec9be60e7fea8f1e0aef400907",
+   "bytes": 14331,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/battle-scars.svg",
+   "source": "Art/Cards/scenes/barbarian/battle-scars.svg",
+   "sha256": "d0a264dab718b25c1fc930d267ca625541f87a8e51f0b7e901ec940ca1e99a2f",
+   "bytes": 14329,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/berserkers-bargain.svg",
+   "source": "Art/Cards/scenes/barbarian/berserkers-bargain.svg",
+   "sha256": "2805476e82a9406af10c28efddf332f4fbec5939b00526638a279e0bf8ab1858",
+   "bytes": 12841,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/blood-for-blood.svg",
+   "source": "Art/Cards/scenes/barbarian/blood-for-blood.svg",
+   "sha256": "f60e8d099e5541b288c137e312759391bc8cb9fcb88a978a9a0edc6b0318242a",
+   "bytes": 11212,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/bloodlust.svg",
+   "source": "Art/Cards/scenes/barbarian/bloodlust.svg",
+   "sha256": "61e35d06616b4c1de0000a10abf941f02f3045c79dd4ade045d1bb432ed6af20",
+   "bytes": 9561,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/bone-breaker.svg",
+   "source": "Art/Cards/scenes/barbarian/bone-breaker.svg",
+   "sha256": "16d952ce6c584887a19371320a38b027488dde79cc60ae23eaee3ae3d32684fb",
+   "bytes": 14334,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/brace-yourself.svg",
+   "source": "Art/Cards/scenes/barbarian/brace-yourself.svg",
+   "sha256": "54a41005e3b26c98289a204acb2e6a52f56057269b8f5aacd138a14ec490721e",
+   "bytes": 10031,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/build-up.svg",
+   "source": "Art/Cards/scenes/barbarian/build-up.svg",
+   "sha256": "7601aa870e0ba7f48ca1799f2e8d870dff4af2ec1024f0016ce708a5f3e0800e",
+   "bytes": 11155,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/cataclysm.svg",
+   "source": "Art/Cards/scenes/barbarian/cataclysm.svg",
+   "sha256": "05a9d987f1128fb5b2234d6b224f29e8336d47d17dd18d7d245f8729a40b8cbb",
+   "bytes": 15456,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/crush.svg",
+   "source": "Art/Cards/scenes/barbarian/crush.svg",
+   "sha256": "79649f05c4035ada6007f0433e3ec52b91141af52742e430c695e7f772e44efa",
+   "bytes": 10292,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/death-wish.svg",
+   "source": "Art/Cards/scenes/barbarian/death-wish.svg",
+   "sha256": "df88013943490a43f2241d87e201e2b6f483abad620db9c80f533e246c6cc781",
+   "bytes": 14712,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/deflect.svg",
+   "source": "Art/Cards/scenes/barbarian/deflect.svg",
+   "sha256": "c5e75bdd8485d422e2003fa231c54d62ce80f8c952921139a1d2f144dbc6d694",
+   "bytes": 13039,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/dominate.svg",
+   "source": "Art/Cards/scenes/barbarian/dominate.svg",
+   "sha256": "d1499a1fe0e6203253504014ab6d29cf60d551129a1e8fa7476bc841776fa985",
+   "bytes": 10395,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/execute.svg",
+   "source": "Art/Cards/scenes/barbarian/execute.svg",
+   "sha256": "76f5d574d5ed8b60fec1ed13900dd255b3df21a9b4e7403544e532dad093e20c",
+   "bytes": 12064,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/fearless.svg",
+   "source": "Art/Cards/scenes/barbarian/fearless.svg",
+   "sha256": "5754ea13ef011c10ded3eec7689a66d40e20bb46307fc0a764f0e4fd99df38a8",
+   "bytes": 10925,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/feral-instinct.svg",
+   "source": "Art/Cards/scenes/barbarian/feral-instinct.svg",
+   "sha256": "f111a22c4c616fa8ec7dca932c13a5ccb10bfb0fed7e13b9b2fea67e5630afd3",
+   "bytes": 10766,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/finisher.svg",
+   "source": "Art/Cards/scenes/barbarian/finisher.svg",
+   "sha256": "e82f2b1e6b63bd6159b18987e0e670f8098c93571b4834be6106027b5ef92f43",
+   "bytes": 12800,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/fortress.svg",
+   "source": "Art/Cards/scenes/barbarian/fortress.svg",
+   "sha256": "e9c2ef98ca17845d25ee853ffdd76537992dfd5026d31f571611a5e8169c7bd9",
+   "bytes": 12160,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/frenzied-strikes.svg",
+   "source": "Art/Cards/scenes/barbarian/frenzied-strikes.svg",
+   "sha256": "d5c346ab250ec4879e6c6f7df4b75509b0ceea029772df886522dbf070f0ee62",
+   "bytes": 14153,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/fury-strike.svg",
+   "source": "Art/Cards/scenes/barbarian/fury-strike.svg",
+   "sha256": "0703be78bb735f93aeb158f20cb8af6e860dcafd17437d0ed8d1725795d3e0f9",
+   "bytes": 13028,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/ground-slam.svg",
+   "source": "Art/Cards/scenes/barbarian/ground-slam.svg",
+   "sha256": "906a7f782dad4c9b111e84f5c5947ead061fcbca9c1a6f9b0219fc5c4548b55a",
+   "bytes": 14323,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/guard.svg",
+   "source": "Art/Cards/scenes/barbarian/guard.svg",
+   "sha256": "907512e4ef941cb082a16e0c0d4f6f88795f2236bc2edc32c4876a140ea4a09c",
+   "bytes": 11387,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/hamstring.svg",
+   "source": "Art/Cards/scenes/barbarian/hamstring.svg",
+   "sha256": "1057f3b585b794283e050a6f09db3180a151a82cfdaae4b83cad1f61a987fa90",
+   "bytes": 11951,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/howl.svg",
+   "source": "Art/Cards/scenes/barbarian/howl.svg",
+   "sha256": "f565250ea36dd84595ca75a9bb46ff2a10af27da8c2f664d4167e65816f06236",
+   "bytes": 14136,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/iron-will.svg",
+   "source": "Art/Cards/scenes/barbarian/iron-will.svg",
+   "sha256": "ffa742b884ad6e621fee5575af231d449f205d53142b4b49337928a281babea9",
+   "bytes": 11751,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/last-stand.svg",
+   "source": "Art/Cards/scenes/barbarian/last-stand.svg",
+   "sha256": "18be076428d932f8a8d38fe25d5d0d3c4ed3db15cd1474830368c2cadbbf85ed",
+   "bytes": 11452,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/momentum-strike.svg",
+   "source": "Art/Cards/scenes/barbarian/momentum-strike.svg",
+   "sha256": "0d4accf3a1c86eb38081b049c09d00fb4f8beb1a640a85f25711e99b1055278f",
+   "bytes": 10517,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/open-wounds.svg",
+   "source": "Art/Cards/scenes/barbarian/open-wounds.svg",
+   "sha256": "74bd11115b06b30cf804862673c434c82c72018899ff02b858132678fe1026b4",
+   "bytes": 15488,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/parry.svg",
+   "source": "Art/Cards/scenes/barbarian/parry.svg",
+   "sha256": "b70bd9505822ba0eef1dccd53b148d359b9fbfb175124a70bc065447272320b7",
+   "bytes": 14182,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/preparation-strike.svg",
+   "source": "Art/Cards/scenes/barbarian/preparation-strike.svg",
+   "sha256": "f76b5345b5e2f280a9b0ea8f4280e2494318d61b9a5a40b9ebde11ab3e0ad90e",
+   "bytes": 10260,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/primal-scream.svg",
+   "source": "Art/Cards/scenes/barbarian/primal-scream.svg",
+   "sha256": "ff7f62ed63792d952558ae69f67d7674d2684526cda9fdb4540327dca4098990",
+   "bytes": 12235,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/rage.svg",
+   "source": "Art/Cards/scenes/barbarian/rage.svg",
+   "sha256": "a7585fed8277c9ce2ebe6e2f1e06359c7e14d724c5c40c60975fb2436036c9b8",
+   "bytes": 11796,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/ragnarok.svg",
+   "source": "Art/Cards/scenes/barbarian/ragnarok.svg",
+   "sha256": "37211915df5898e541a65c09476bf1ac1f9cd144c74833de81753b412a66f3e5",
+   "bytes": 15520,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/reckless-strike.svg",
+   "source": "Art/Cards/scenes/barbarian/reckless-strike.svg",
+   "sha256": "df7dde9f3cabed448c0a0ffdcad51665bc434fd5c73969c0e022e5324e9035a5",
+   "bytes": 12427,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/savage-leap.svg",
+   "source": "Art/Cards/scenes/barbarian/savage-leap.svg",
+   "sha256": "8a0ac3af1d77f65fe919072af11aeb0ac0171e724ea565ad34cf3a519c52e55b",
+   "bytes": 11153,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/scar-tissue.svg",
+   "source": "Art/Cards/scenes/barbarian/scar-tissue.svg",
+   "sha256": "e6e3c05d62f4ede7d8487c2f212fb8f2d13e4bc550bafc183ce4cd497428c7c4",
+   "bytes": 13028,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/second-wind.svg",
+   "source": "Art/Cards/scenes/barbarian/second-wind.svg",
+   "sha256": "78c10e1f632fdefbee5e87f1c4b5b6be8c1bf340823019037f09e54980001677",
+   "bytes": 9888,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/shake-it-off.svg",
+   "source": "Art/Cards/scenes/barbarian/shake-it-off.svg",
+   "sha256": "707ef750f778de5aaa4f62ce8141569107c6bc8cd5afab9eef35c55426d7a182",
+   "bytes": 14424,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/shatter.svg",
+   "source": "Art/Cards/scenes/barbarian/shatter.svg",
+   "sha256": "687ed26070c421f65c1485923e180480f1c0c4e6d7351c4dd231f543098d4bd1",
+   "bytes": 13884,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/shield-breaker.svg",
+   "source": "Art/Cards/scenes/barbarian/shield-breaker.svg",
+   "sha256": "9db1fe6c53be50c91149704e03b543f661a6d2eb6e09dc32f28b955670aa8cc4",
+   "bytes": 12001,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/shout.svg",
+   "source": "Art/Cards/scenes/barbarian/shout.svg",
+   "sha256": "3d6f87906a1767fe4a0e07d045ae19450d1a81f5065f4e18f4b889843599c21a",
+   "bytes": 13297,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/skullsplitter.svg",
+   "source": "Art/Cards/scenes/barbarian/skullsplitter.svg",
+   "sha256": "cf7b2b168cb59bda350732c9ac614104de81a833edc369525542ba1abc7ecf9a",
+   "bytes": 12655,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/tackle.svg",
+   "source": "Art/Cards/scenes/barbarian/tackle.svg",
+   "sha256": "89038d59e06218aef8b4cc6c66f408c6113a8ed0b0caa6c744f0eb1fb533c21b",
+   "bytes": 14353,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/thick-skin.svg",
+   "source": "Art/Cards/scenes/barbarian/thick-skin.svg",
+   "sha256": "c246f3621eaf4e4209ac5e48cd5595455798a08c66e63064e3dc5907f760f89e",
+   "bytes": 31752,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/unbreakable.svg",
+   "source": "Art/Cards/scenes/barbarian/unbreakable.svg",
+   "sha256": "5fee43c6eb5236a8f06242f86b56ac8d4a8f378c62d2b82ed6f8bdc1fd1e5cbe",
+   "bytes": 10013,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/undying-fury.svg",
+   "source": "Art/Cards/scenes/barbarian/undying-fury.svg",
+   "sha256": "629d1ca202e664449eecc6daa5b21e7c455e8636930d0aee8145d6b6f7cb829a",
+   "bytes": 10184,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/war-cry.svg",
+   "source": "Art/Cards/scenes/barbarian/war-cry.svg",
+   "sha256": "fea0a203df0422dd04a1e5436d6366b92861ab4e5c0be7a643572e784605ac24",
+   "bytes": 29475,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/whirlwind.svg",
+   "source": "Art/Cards/scenes/barbarian/whirlwind.svg",
+   "sha256": "bf3d953acb4e799841aa951015e59b1bb1afa99de0e36bc80c06e5a6f471c72a",
+   "bytes": 14956,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/ballad-of-blades.svg",
+   "source": "Art/Cards/scenes/bard/ballad-of-blades.svg",
+   "sha256": "dafb1778c6fbe8a837a70567f1c09bf3c584fc4be544e98df51b8a583d2846d6",
+   "bytes": 18128,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/bardic-inspiration.svg",
+   "source": "Art/Cards/scenes/bard/bardic-inspiration.svg",
+   "sha256": "468a63215fe86880ffa511dbfbbfd3c0e3df2066da745454b38349f7d729ea61",
+   "bytes": 14720,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/battle-anthem.svg",
+   "source": "Art/Cards/scenes/bard/battle-anthem.svg",
+   "sha256": "f68ef582725ed8ac60bfd44e5ce8d4b8c33946d735cea54ac5fc956c8cd64749",
+   "bytes": 9750,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/chorus-of-the-fallen.svg",
+   "source": "Art/Cards/scenes/bard/chorus-of-the-fallen.svg",
+   "sha256": "6bd9101ab7a39bc5dfa8537d98bb6ef640d1675294f10a9b63689ae5570da023",
+   "bytes": 17172,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/chorus-strike.svg",
+   "source": "Art/Cards/scenes/bard/chorus-strike.svg",
+   "sha256": "ddae3fc0ac619d0fceabac35012ee870d8a575b5619b97ee83e5211b2b76ca1c",
+   "bytes": 14920,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/crescendo.svg",
+   "source": "Art/Cards/scenes/bard/crescendo.svg",
+   "sha256": "eb00039ed905cdd1c5f9249365608a6f90bdb4992e0a7ec0cd2ac814e08d4fbd",
+   "bytes": 12161,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/discordant-blast.svg",
+   "source": "Art/Cards/scenes/bard/discordant-blast.svg",
+   "sha256": "abd3673369edd3b52a7873fa3f1d510579071642c6e4288e809d67a3ae613342",
+   "bytes": 12273,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/dissonance.svg",
+   "source": "Art/Cards/scenes/bard/dissonance.svg",
+   "sha256": "e6866ff297998c393e4aaa40664391affcc233de79b78d075ecfdba93e5c20d7",
+   "bytes": 10417,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/drumbeat.svg",
+   "source": "Art/Cards/scenes/bard/drumbeat.svg",
+   "sha256": "53cc34aa19fd6fa5169420be34b25a7520b30e73ab7f0eeb6a8c4d92980d2c5b",
+   "bytes": 13830,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/encore.svg",
+   "source": "Art/Cards/scenes/bard/encore.svg",
+   "sha256": "98dade2d49f44779524718a16ede26f9c398dc9db26e37b2f1382bf9bc4ce829",
+   "bytes": 12033,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/enthralling-melody.svg",
+   "source": "Art/Cards/scenes/bard/enthralling-melody.svg",
+   "sha256": "8c6e36e1bcb306026f0615b0c092e254ccf90c8d0b02edbd9eebaad141eed9fe",
+   "bytes": 14385,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/fanfare.svg",
+   "source": "Art/Cards/scenes/bard/fanfare.svg",
+   "sha256": "a0b614d1c415abb617e06cc27d15f905f6c0a551d8f6282cea17bb68b577acb2",
+   "bytes": 11014,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/grand-finale.svg",
+   "source": "Art/Cards/scenes/bard/grand-finale.svg",
+   "sha256": "fa0c7aa71f5f229f43ab329c8d327f802df0816b26256e4b1a73050ed7241613",
+   "bytes": 12864,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/harmony.svg",
+   "source": "Art/Cards/scenes/bard/harmony.svg",
+   "sha256": "d888c81032f03bcd296a5c649596512918b0e46897ec66abdf03eac9af68bea2",
+   "bytes": 13474,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/hymn-of-renewal.svg",
+   "source": "Art/Cards/scenes/bard/hymn-of-renewal.svg",
+   "sha256": "060485ce18b40df6176a1cb6695ee169c0bf096097dc025d472caf6939e68ad0",
+   "bytes": 18082,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/lullaby.svg",
+   "source": "Art/Cards/scenes/bard/lullaby.svg",
+   "sha256": "946788fb2eef3adf4bc262bd434f1fa42633816cbfb49d7c84603c4356824e50",
+   "bytes": 14263,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/magnum-opus.svg",
+   "source": "Art/Cards/scenes/bard/magnum-opus.svg",
+   "sha256": "3d398ef6774fbea0afb07de0ec151e4fd22c2b0808702c757c267f6ee5dd7306",
+   "bytes": 17278,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/merry-verse.svg",
+   "source": "Art/Cards/scenes/bard/merry-verse.svg",
+   "sha256": "0b4ee5bd71bd3b0abaaefd40db08b95df254d4bf34e1e3f8f5ab0db41e6166ab",
+   "bytes": 14288,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/quick-rhyme.svg",
+   "source": "Art/Cards/scenes/bard/quick-rhyme.svg",
+   "sha256": "53ff0990030c4be7edf545ee679ed82d10067db5e06e88bffd72fa0d199b5390",
+   "bytes": 11868,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/requiem.svg",
+   "source": "Art/Cards/scenes/bard/requiem.svg",
+   "sha256": "e065a7a1268813870e61d660066a749f612d50562458c2b4fe95f24df71aee27",
+   "bytes": 13734,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/rousing-chord.svg",
+   "source": "Art/Cards/scenes/bard/rousing-chord.svg",
+   "sha256": "530fa63a8700488c5dcea958c349501f67a4e2eb7215eb8a0fcc26f551a1e01f",
+   "bytes": 16715,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/silence.svg",
+   "source": "Art/Cards/scenes/bard/silence.svg",
+   "sha256": "baadd8ee959d6ad1a74d03e155a83e3e1d46707cb7c303c43737cba34837c975",
+   "bytes": 10194,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/song-of-rest.svg",
+   "source": "Art/Cards/scenes/bard/song-of-rest.svg",
+   "sha256": "a1ada7fc9bf9f06b4179a58428812d438ef3daeadaa655d0e49ca95d9f45afba",
+   "bytes": 11483,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/song-of-shields.svg",
+   "source": "Art/Cards/scenes/bard/song-of-shields.svg",
+   "sha256": "e5da7fe30d8c06cf4be57bd313dc3563a5f644f878c2883aa83fcd0998eed509",
+   "bytes": 12252,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/standing-ovation.svg",
+   "source": "Art/Cards/scenes/bard/standing-ovation.svg",
+   "sha256": "a86db62eb199604eb2c2422bfa41ce7e099b91911b4ef38763d99657b00712c9",
+   "bytes": 15963,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/symphony.svg",
+   "source": "Art/Cards/scenes/bard/symphony.svg",
+   "sha256": "fd7820903e6f934d250a56cfff3ea9dfb2f0910a42ba75aa860d991056bddbbf",
+   "bytes": 13526,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/tale-of-heroes.svg",
+   "source": "Art/Cards/scenes/bard/tale-of-heroes.svg",
+   "sha256": "578113d55b5bde76bd8b834d5364f0e02c1fd94d4c0d29f68b8b971e12a85918",
+   "bytes": 18671,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/thunderous-solo.svg",
+   "source": "Art/Cards/scenes/bard/thunderous-solo.svg",
+   "sha256": "399acdafdc51697b5d86d05c4fe28a224d1ce25c1ae06efffb14436daf64fb9e",
+   "bytes": 13792,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/transition-strike.svg",
+   "source": "Art/Cards/scenes/bard/transition-strike.svg",
+   "sha256": "47cab413edaca6d66206e21e0ca72d86979384e885f2e87f429d8efecbc48dca",
+   "bytes": 14064,
+   "role": "art"
+  },
+  {
+   "path": "art/bard/virtuoso.svg",
+   "source": "Art/Cards/scenes/bard/virtuoso.svg",
+   "sha256": "5cc77718ec561ca691acd0e5c8d57f85ffc9b2342f12814f9d0f666c6828854a",
+   "bytes": 10760,
+   "role": "art"
+  },
+  {
+   "path": "_framework/blazor.boot.json",
+   "sha256": "1b416e3345dadcd7c96adfc23ef07155e694da3bea20a79dbfd9d2d0ffa609f5",
+   "bytes": 5089,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/CardEngine.wasm",
+   "sha256": "17a87ec509b4e655cd22bb0e8981b871290437aefd601cff995555370e59c00c",
+   "bytes": 7957,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/CardText.wasm",
+   "sha256": "693b1305f11515acab8ecda67119f829800e717baa7cef7c53dd12f69c79ed9d",
+   "bytes": 148245,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/dotnet.js",
+   "sha256": "0ba17d4e56af30de0ab76c048f49104f496380e67bc3efc01bc4c0ce0fd45962",
+   "bytes": 35803,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/dotnet.native.js",
+   "sha256": "e20d06cef3974b066f4cb71ae0fad6264a1e96dcfe57d205fe11050dc9d5ae8b",
+   "bytes": 160089,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/dotnet.native.wasm",
+   "sha256": "fb6177ab7ceeac55bcb31eb99308a0530db3160c233a81644bd526b0d043b27b",
+   "bytes": 2919939,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/dotnet.runtime.js",
+   "sha256": "643572184644cf840e98a030960a9fe2a07a3eca1bc1bf6122a330f58a48a382",
+   "bytes": 223202,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/Game.Core.wasm",
+   "sha256": "dd5537261f70769b083c82279f5b3a62cc18095ba6501340ecc9e299476fe4c7",
+   "bytes": 1131797,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/Game.Presentation.wasm",
+   "sha256": "060cc5213e87a7e415617ef8c63dc8d0355e3c8ac6479a2e536283b967894700",
+   "bytes": 37653,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/Newtonsoft.Json.wasm",
+   "sha256": "3fef0b2c4ef86109e4c4ae6057994a8f6f0770d723207a1f4d4d158b4f9d59b8",
+   "bytes": 339221,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Collections.Concurrent.wasm",
+   "sha256": "3ddba05a6af452d09c6ad6b55dc4e4349f71052e5b2e9ba7210fe8a0eb7a853e",
+   "bytes": 22293,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Collections.NonGeneric.wasm",
+   "sha256": "d754f92819d17fc040f69629528286035f04dd4e9b080d20387ac5f049d3ba85",
+   "bytes": 5397,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Collections.Specialized.wasm",
+   "sha256": "0355b9063d2ef261c89acd5a943cb5101de95613edaaa1a17513245561e4c63b",
+   "bytes": 11029,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Collections.wasm",
+   "sha256": "beee0086a95c92686e8e5f2462316fe28420241c0122a69cc7c5007b8103269b",
+   "bytes": 30997,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.ComponentModel.Primitives.wasm",
+   "sha256": "a3b5894b5ca4f865630c77aa480165c295b0f2e073059c5bc1d3e6877e899186",
+   "bytes": 7957,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.ComponentModel.TypeConverter.wasm",
+   "sha256": "72dcb1d5d8f8a7989c91d47d61385224ecd3fe6fa798fc7b56fb30c05091eb3f",
+   "bytes": 86805,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.ComponentModel.wasm",
+   "sha256": "b48244e29bbe566c51317aff7ff9ef22d8c8384bc39e5e5b0bf7e9105bfe1a98",
+   "bytes": 4885,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Console.wasm",
+   "sha256": "1fa9433c60a3ae58f9e4ec4879600fed933f416a5be092756f7ac7be8659e456",
+   "bytes": 15125,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Data.Common.wasm",
+   "sha256": "f37fb698d21da94001abcad78e5b4ef911b80787feedda28cd25c042634da7c2",
+   "bytes": 11541,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Diagnostics.TraceSource.wasm",
+   "sha256": "ec220a1129708088436935ebe6700591c6dc37805558650ac0fe493ac4d15309",
+   "bytes": 4885,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Linq.Expressions.wasm",
+   "sha256": "1b1f78acaaf7e2e17988e14367c24b6d78b21b7f48d9048a71c29fc027210c68",
+   "bytes": 378645,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Linq.wasm",
+   "sha256": "31192694e3e44be5fc957f23de6e78bd178b421b0f517b607936a221f8154e36",
+   "bytes": 65301,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.ObjectModel.wasm",
+   "sha256": "85139976331a467f826d4965d03a5a70de91a89212a31ae9e32b32d755710e3b",
+   "bytes": 14101,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Private.CoreLib.wasm",
+   "sha256": "1a3047defa6437f9b9a32c119acc755429b6590cf2412231766499ad773b2637",
+   "bytes": 1548565,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Private.Uri.wasm",
+   "sha256": "67b222adc69336581f36f553faf2bd6ce3d9cb30ce73d9799d4bebb144e204ad",
+   "bytes": 66837,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Private.Xml.wasm",
+   "sha256": "a127153d3f5ed00d1278f4e41ef128c420ce7fcb7f29ec10537a683df6857e35",
+   "bytes": 73493,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Runtime.InteropServices.JavaScript.wasm",
+   "sha256": "d354f866b0b99545eedfb488e480ca3a42be68303f5dab195cf48930a760f36a",
+   "bytes": 33045,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Runtime.Numerics.wasm",
+   "sha256": "95218d238b5bf0e0816fe414ab32aec4fb8795f4c7a4bc3458d1642b026b7aa5",
+   "bytes": 76053,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Runtime.Serialization.Formatters.wasm",
+   "sha256": "7117aa8c2768f11b519ded683f656ceaf4863a143710ccc62639c7dd365157df",
+   "bytes": 5909,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Runtime.Serialization.Primitives.wasm",
+   "sha256": "09cc0bfdd6d9da88c436ed40e5f539416f71e25545d0649b47a398655d99ef1c",
+   "bytes": 5909,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Security.Cryptography.wasm",
+   "sha256": "313ac8e00b9c1bb878023cfdeb759188f48ae6192f8fe45c0b242e90e83070f1",
+   "bytes": 19733,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.Text.RegularExpressions.wasm",
+   "sha256": "9253b327512142a4624946d2ce48a08b3b1a2a644d0344f72038680339cfb1d0",
+   "bytes": 251669,
+   "role": "generated"
+  },
+  {
+   "path": "_framework/System.wasm",
+   "sha256": "6128a115af982272ad2d03416422bca4d3e66ace5af7b05e22104af42976431f",
+   "bytes": 4885,
+   "role": "generated"
+  }
+ ]
 }

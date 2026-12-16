@@ -4,10 +4,16 @@
 // out (Headless/CardText/CardEngineApi.cs says what each answers):
 //   Learn(shippedPacksJson)  Catalogue()  ParsePack(file, text)  CardText(cardJson, starting, packCardsJson)
 //   TraitText(traitJson, packCardsJson)  PackText(file, text, packCardsJson)  CardNames(cardsText)
-export async function loadEngine(frameworkUrl) {
+// `version` (the wiki, #3236 slice 1: its manifest's commit) puts `?v=<version>` on dotnet.js and on every file the
+// runtime fetches (dotnet.withResourceLoader), so a publish's engine never pairs with a cached older one; a browser
+// only (under node the runtime reads files, which a query would break).
+export async function loadEngine(frameworkUrl, version) {
   const base = frameworkUrl.endsWith('/') ? frameworkUrl : frameworkUrl + '/';
-  const { dotnet } = await import(base + 'dotnet.js');
-  const runtime = await dotnet.create();
+  const v = version ? `?v=${encodeURIComponent(version)}` : '';
+  const { dotnet } = await import(base + 'dotnet.js' + v);
+  const builder = v && typeof dotnet.withResourceLoader === 'function'
+    ? dotnet.withResourceLoader((type, name, url) => url + (url.includes('?') ? '&' : '?') + v.slice(1)) : dotnet;
+  const runtime = await builder.create();
   const exports = await runtime.getAssemblyExports('CardEngine.dll');
   return exports.Game.CardEngine.Engine;
 }
