@@ -17,11 +17,20 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 // Single-quoted and with ' escaped: it goes inside a double-quoted style attribute.
 const svgUrl = svg => `url('data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg).replace(/'/g, '%27')}')`;
 
+// A URL as a CSS url() inside a double-quoted style attribute: ' is percent-encoded on the URL itself (an entity is
+// decoded back to ' before the CSS is parsed, so esc alone would not keep it inside the string), then the rest escaped.
+const cssUrl = url => `url('${esc(String(url).replace(/'/g, '%27'))}')`;
+// A mask's declarations for a style attribute. The drawings are the game's sources: white is kept and black cuts away
+// (ModifierIconArt, TraitIconArt), so the mask reads luminance. The mask shorthand resets mask-mode to match-source,
+// which is alpha for an image, and then a black cutting piece (the arrow in Fortitude's shield, #3241) is kept as if it
+// were white; so the longhands come after it.
+const MASK_LUMINANCE = 'mask-mode:luminance;-webkit-mask-source-type:luminance';
+export const maskStyle = u => `-webkit-mask:${u} center/contain no-repeat;mask:${u} center/contain no-repeat;${MASK_LUMINANCE}`;
+
 /** An SVG drawn in the current colour through a CSS mask, as the wiki's mask() draws its icons. */
 function mask(svg, cls) {
   if (!svg) return '';
-  const u = svgUrl(svg);
-  return `<span class="${cls}" style="-webkit-mask:${u} center/contain no-repeat;mask:${u} center/contain no-repeat;background:currentColor;display:block"></span>`;
+  return `<span class="${cls}" style="${maskStyle(svgUrl(svg))};background:currentColor;display:block"></span>`;
 }
 
 /** The rarity pips in the diamond layouts of the game's face (the wiki's pipsSvg). */
@@ -155,7 +164,7 @@ export function setModifierIconUrl(url) { modifierIconUrl = typeof url === 'func
 /** A modifier panel's title as the game's modifier tooltip draws it: its icon beside it, both in its keyword colour. */
 function modifierTitle(p) {
   const url = p.icon ? modifierIconUrl(p.icon) : null;
-  const icon = url ? `<span class="cf-micon" aria-hidden="true" style="-webkit-mask:url('${esc(url)}') center/contain no-repeat;mask:url('${esc(url)}') center/contain no-repeat"></span>` : '';
+  const icon = url ? `<span class="cf-micon" aria-hidden="true" style="${maskStyle(cssUrl(url))}"></span>` : '';
   const style = p.colour ? ` style="color:${esc(p.colour)}"` : '';
   return icon || style ? `<h3 class="cf-mod"${style}>${icon}<span>${esc(p.title)}</span></h3>` : `<h3>${esc(p.title)}</h3>`;
 }
@@ -187,7 +196,7 @@ export function cardFaceHtml(face, { art = null, artUrl = null, badgeUrl = null 
   const backdrop = face.backdrop ? `data:image/svg+xml;charset=utf-8,${encodeURIComponent(face.backdrop)}` : '';
   const src = artUrl || own || backdrop;
   const badge = face.badge ? mask(face.badge, 'cf-sig')
-    : badgeUrl ? `<span class="cf-sig" style="-webkit-mask:url('${esc(badgeUrl)}') center/contain no-repeat;mask:url('${esc(badgeUrl)}') center/contain no-repeat;background:currentColor;display:block"></span>` : '';
+    : badgeUrl ? `<span class="cf-sig" style="${maskStyle(cssUrl(badgeUrl))};background:currentColor;display:block"></span>` : '';
   return `<div class="cf-card" aria-label="${esc(name)}, ${esc(face.type)}, cost ${esc(face.cost)}${face.costTag ? esc(face.costTag) : ''}, ${esc(face.rarity)}">
     <div class="cf-art"><img loading="lazy" alt="${artUrl || own ? 'Art for ' + esc(name) : 'Sigil backdrop'}" src="${esc(src)}"${backdrop && src !== backdrop ? ` data-backdrop="${esc(backdrop)}"` : ''}></div>
     <div class="cf-bar" style="background:${col}"></div>

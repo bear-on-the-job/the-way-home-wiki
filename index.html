@@ -308,6 +308,9 @@ window.addEventListener("scroll", hideTip, {passive: true});
 // class's own, and a click puts the clicked class's jobs first. A drawn unit stays drawn.
 const queue = [];                   // { key, kind } still to run, the next first
 let worker = null, engine = null, ready = false, busy = null;
+// start() sets started once every pack text is in and the jobs are queued: an engine ready sooner waits for it, or
+// pump() would find the queue empty and finish with nothing drawn (#3241 review M1).
+let started = false, fallback = null, engineDown = null;
 const memo = new Map();
 const idle = f => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 200 }) : setTimeout(f, 0));
 function first(key) {
@@ -317,7 +320,7 @@ function first(key) {
   queue.unshift(...mine.sort((a, b) => (a.kind === "draw" ? 0 : 1) - (b.kind === "draw" ? 0 : 1)));
 }
 function pump() {
-  if (busy || !ready) return;
+  if (busy || !ready || !started) return;
   const job = queue.shift();
   if (!job) return finish();
   busy = job;
@@ -403,6 +406,24 @@ function finish() {
   document.documentElement.dataset.ready = "1";
 }
 
+/** The engine could not load at all (the worker's fallback failed too): every class not yet drawn says so (#3241 review M2). */
+function engineFailed(e) {
+  if (!engineDown) console.error("card engine:", e);
+  engineDown = e;
+  const why = String(e?.message || e);
+  for (const g of GROUPS) if (g.pending) { g.pending = false; g.failed = `the card engine did not load (${why})`; }
+  queue.length = 0; busy = null;
+  renderTiles();
+  if (current) select(current.id, false);
+  $("#status").classList.add("error");
+  $("#status").textContent = `The card engine could not load: ${why}`;
+  window.wikiLoad = { ...timing, groups: GROUPS.length, errors: ERRORS.length + 1, engineError: why, worker: false };
+  document.documentElement.dataset.ready = "1";
+}
+
+/** The page's own engine, once: the worker's init error and its onerror may both ask for it. */
+function toPage(framework, version) { return fallback ??= pageEngine(framework, version).catch(engineFailed); }
+
 async function pageEngine(framework, version) {
   // no worker: the page's own engine (as before #3241), each unit drawn in an idle slot
   worker = null;
@@ -417,13 +438,13 @@ async function pageEngine(framework, version) {
 function startEngine(framework, version) {
   try {
     worker = new Worker(asset("wiki-worker.js"), { type: "module" });
-  } catch { return pageEngine(framework, version); }
+  } catch { return toPage(framework, version); }
   worker.onmessage = ({ data }) => {
     if (data?.ready) { BACKDROPS = JSON.parse(data.backdrops); ready = true; timing.engine = ms(); pump(); }
-    else if (data?.initError != null) { console.warn("engine worker:", data.initError); pageEngine(framework, version); }
+    else if (data?.initError != null) { console.warn("engine worker:", data.initError); toPage(framework, version); }
     else answered(data);
   };
-  worker.onerror = e => { e?.preventDefault?.(); console.warn("engine worker failed; the page draws instead"); try { worker.terminate(); } catch {} pageEngine(framework, version); };
+  worker.onerror = e => { e?.preventDefault?.(); console.warn("engine worker failed; the page draws instead"); try { worker.terminate(); } catch {} toPage(framework, version); };
   worker.postMessage({ init: { framework, version } });
 }
 
@@ -461,6 +482,8 @@ async function start() {
     if (!current || hid !== current.id || (htab && htab !== tab)) fromHash();
   });
   fromHash();          // the current class's unit first
+  started = true;
+  if (engineDown) return engineFailed(engineDown);   // it failed while the packs were fetched: the list is in now
   pump();
 }
 start().catch(e => {
