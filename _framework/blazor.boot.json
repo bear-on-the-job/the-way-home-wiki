@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "CardEngine",
   "resources": {
-    "hash": "sha256-NMgtH7a4PZcDQWgecIk08bPOe8rjvEgkVz5m10hZoMk=",
+    "hash": "sha256-jM+Ou45ZIiZQM1T6mgJc9y2uvRXk11g4NYoyr7y4utw=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-4g0GzvOXSwZvTLca4PrWJkoeltz+V9IF/hEFDcnVros="
     },
@@ -13,10 +13,10 @@
     },
     "coreAssembly": {},
     "assembly": {
-      "CardEngine.wasm": "sha256-RV6mv1dzzy444bjFe3jwI+QMcGFmY8tMmTWQWE6yysQ=",
-      "CardText.wasm": "sha256-cDYLHPnhBc3vIlamd4/jN3cuvXlfuerb8z0yDVHadlY=",
-      "Game.Core.wasm": "sha256-MzqyXH07qzOPCKx/JIff5eKWCQQ5Y7E5uhF1F3IOJmQ=",
-      "Game.Presentation.wasm": "sha256-nBwNmk+sbjH5U6tpJKFiTlAvWbnRt2S+pchuACyYN5g=",
+      "CardEngine.wasm": "sha256-SEpfo/WSlthsugxuzyoOjUU2GtuC8A9Tr3PM43P+6AY=",
+      "CardText.wasm": "sha256-g2C1DA4DWV6PLneoo7sfY8Pm2m8n3sTmCXAEvSRYu5U=",
+      "Game.Core.wasm": "sha256-Q7xW7DFvC44bPS7WeJ8s/eh3Qbwhdytzi6bS27Duy6M=",
+      "Game.Presentation.wasm": "sha256-KeP3bYZvpa5vQNb3yWGoesKHmrChJ4hsEpLOvnMxiCE=",
       "Newtonsoft.Json.wasm": "sha256-XmI/69pdcu3j9MHvIvsQE0QDgNhAka8PqUZOrcPO1lw=",
       "System.Collections.Concurrent.wasm": "sha256-PdugWmr0UtCcata1XcTkNJ9xBS5bLpunIQ/ooOt6hT4=",
       "System.Collections.NonGeneric.wasm": "sha256-11T5KBnRf8BA9pYpUoKGA18E3U6bCA0gOHrF8EnTuoU=",

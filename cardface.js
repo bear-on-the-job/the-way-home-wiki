@@ -67,6 +67,8 @@ const CSS = fonts => `
 .cf-tip h3{margin:0 0 4px;font-size:18px;font-weight:700;line-height:1.15}
 .cf-tip .cf-rulehair{height:1px;background:#4a3f3c;margin:0 0 8px}
 .cf-tip .cf-line{font-size:14px;margin:0;color:#e8e0d8;white-space:pre-line}
+.cf-tip h3.cf-mod{display:flex;align-items:center;gap:7px}
+.cf-micon{flex:none;width:18px;height:18px;background:currentColor}
 .cf-icon{display:inline-block;width:22px;height:22px;color:#d8ccbe;vertical-align:middle}
 `;
 
@@ -142,12 +144,31 @@ export function faceLines(face) {
   return faceRules(face).filter(r => !r.break).map(r => unescape(r.html.replace(/<[^>]*>/g, '')).trim()).filter(Boolean);
 }
 
-/** The tooltip panels as the game lays them out: the card's own (name, rule, its text), then one per explained modifier. */
+let modifierIconUrl = () => null;
+/**
+ * Where a modifier icon's drawing is (#3241): `url(icon)` answers the URL of the drawing named `icon` (a panel's `icon`,
+ * ModifierIconArt's name: Bleed, Block, ...), or null when the page has none. The wiki points it at its copies of the
+ * drawings, the Class Editor at the engine's ModifierIcon; unset, a title shows no icon.
+ */
+export function setModifierIconUrl(url) { modifierIconUrl = typeof url === 'function' ? url : () => null; }
+
+/** A modifier panel's title as the game's modifier tooltip draws it: its icon beside it, both in its keyword colour. */
+function modifierTitle(p) {
+  const url = p.icon ? modifierIconUrl(p.icon) : null;
+  const icon = url ? `<span class="cf-micon" aria-hidden="true" style="-webkit-mask:url('${esc(url)}') center/contain no-repeat;mask:url('${esc(url)}') center/contain no-repeat"></span>` : '';
+  const style = p.colour ? ` style="color:${esc(p.colour)}"` : '';
+  return icon || style ? `<h3 class="cf-mod"${style}>${icon}<span>${esc(p.title)}</span></h3>` : `<h3>${esc(p.title)}</h3>`;
+}
+
+/**
+ * The tooltip panels as the game lays them out: the card's own (name, rule, its text), then one per explained modifier,
+ * its title in the modifier's keyword colour beside its icon (#3241, as the Gear Roll's modifier tooltips and the game's).
+ */
 export function tooltipHtml(tooltip) {
   if (!tooltip) return '';
   const own = `<div class="cf-tip"><h3>${esc(tooltip.title)}</h3>${tooltip.text ? `<div class="cf-rulehair"></div><div class="cf-line">${tooltip.text}</div>` : ''}</div>`;
   const panels = (tooltip.panels || []).map(p =>
-    `<div class="cf-tip"><h3>${esc(p.title)}</h3><div class="cf-rulehair"></div><div class="cf-line">${p.text || ''}</div></div>`).join('');
+    `<div class="cf-tip">${modifierTitle(p)}<div class="cf-rulehair"></div><div class="cf-line">${p.text || ''}</div></div>`).join('');
   return own + panels;
 }
 

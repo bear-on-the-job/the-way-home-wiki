@@ -12,7 +12,7 @@
 // or the group's sigil backdrop), the icons, the trait hexes, the tooltips' notes, float noise in a trait's lines
 // (60.000004%) shown rounded.
 
-import { cardFaceHtml, tooltipHtml } from './cardface.js';
+import { cardFaceHtml, tooltipHtml, setModifierIconUrl } from './cardface.js';
 
 export const RARITIES = ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'];
 export const TYPE_COLOR = { Attack: '#b8382f', Defense: '#3f70ad', Action: '#d6a531', Base: '#8f8278' };
@@ -71,6 +71,8 @@ export function placeholder(backdrops, costType, palette, name) {
 export function buildGroups(shipped, parked, backdrops, manifest) {
   const lists = manifestLists(manifest);
   const art = new Set(lists.art || []), icons = new Set(lists.icons || []);
+  // #3241: a card tooltip's modifier titles show the modifier's icon, the site's copy of its drawing (icons/modifiers/).
+  setModifierIconUrl(icon => icons.has(`modifiers/${icon}`) ? asset(`icons/modifiers/${icon}.svg`) : null);
   const ids = new Set(shipped.groups.map(g => g.id));
   const page = [...shipped.groups.map(g => [g, 'game']), ...parked.groups.filter(g => !ids.has(g.id)).map(g => [g, 'parked'])];
   return page.map(([g, source]) => {
