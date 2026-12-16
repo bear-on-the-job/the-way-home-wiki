@@ -3,5 +3,5 @@
        (Assets/Scripts/Editor/UI/ModifierIconGenerator.cs, from ModifierIconArt): do not edit by hand.
        White is kept; black cuts away what is under it. -->
   <path fill="#fff" fill-rule="evenodd" d="M32,3 L61,32 L32,61 L3,32 Z"/>
-  <path fill="#000" fill-rule="evenodd" d="M32,19.12 L43.96,31.54 L36.6,31.54 L36.6,44.88 L27.4,44.88 L27.4,31.54 L20.04,31.54 Z"/>
+  <path fill="#000" fill-rule="evenodd" d="M32,18.2 L44.88,32 L38.44,32 L38.44,45.8 L25.56,45.8 L25.56,32 L19.12,32 Z"/>
 </svg>
