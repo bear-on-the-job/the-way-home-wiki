@@ -120,6 +120,8 @@ footer{margin-top:44px;color:var(--faint);font-size:13px;border-top:1px solid va
 .tooltip:has(.cf-stack){background:none;padding:0;clip-path:none}.tooltip:has(.cf-stack)::before{display:none}
 .cf-stack{display:flex;flex-direction:column;gap:6px}.cf-stack .cf-note{padding:7px 15px}.cf-stack .cf-note .note{margin:0}
 .status{color:var(--muted);font-size:14px;margin:4px 2px}
+.drawing{color:var(--muted);font-size:14px;margin:14px 2px}
+.tile.pending .badge-box{opacity:.55}
 .warnings{border:1px solid #c9a227;border-radius:6px;margin:10px 0;padding:6px 10px;color:#e0c35a;font-size:13px}.warnings summary{cursor:pointer;font-weight:600}.warnings ul{margin:6px 0 2px 18px;padding:0}
 .cf-card.placeholder{width:300px;height:450px;box-sizing:border-box;border:2px dashed #c9a227;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px;background:#2a2621;color:#e8dcc8}.ph-name{font-weight:700;font-size:20px}.ph-warning{font-size:13px;color:#e0c35a;white-space:pre-wrap}.status.error{color:#d77a6a;white-space:pre-wrap}
 
@@ -128,14 +130,14 @@ footer{margin-top:44px;color:var(--faint);font-size:13px;border-top:1px solid va
 </head>
 <body>
 <main>
-<div class="masthead"><strong>THE WAY HOME</strong><span>WIKI · TRAIT GROUPS, TRAITS AND CARDS</span></div>
-<h1>Trait groups. <em>Traits and cards.</em></h1>
-<p class="lead">What the game knows about each trait group, read from its content and code: the traits of its three columns and every card it deals, with the same tooltips the game shows. Pick a group as the Traits tab does.</p>
+<div class="masthead"><strong>THE WAY HOME</strong><span>WIKI · CLASSES, TRAITS AND CARDS</span></div>
+<h1>Classes. <em>Traits and cards.</em></h1>
+<p class="lead">What the game knows about each class, read from its content and code: the traits of its three columns and every card it deals, with the same tooltips the game shows. Pick a class as the Traits tab does.</p>
 
-<section class="picker" aria-label="Choose a trait group">
-  <h2>Choose a trait group</h2>
+<section class="picker" aria-label="Classes">
+  <h2>Classes</h2>
   <div class="tiles" id="tiles"></div>
-  <p class="status" id="status">Loading the cards and traits from the game's pack files…</p>
+  <p class="status" id="status">Loading the classes from the game's pack files…</p>
 </section>
 
 <section id="group" hidden>
@@ -156,30 +158,45 @@ footer{margin-top:44px;color:var(--faint);font-size:13px;border-top:1px solid va
 
 <div class="tooltip" id="tooltip" aria-hidden="true"></div>
 
-<footer>Rendered live from the game's own pack files (<code>Assets/StreamingAssets/Content</code>) and the parked class packs (<code>Docs/Classes</code>), with the text the game's own code writes, run in the browser as WebAssembly. Groups marked NOT IN GAME are parked classes, not in the game yet; every other group is what the game loads. Card art without a drawn scene shows its type's sigil in the group's palette. <span id="stamp"></span></footer>
+<footer>Rendered live from the game's own pack files (<code>Assets/StreamingAssets/Content</code>) and the parked class packs (<code>Docs/Classes</code>), with the text the game's own code writes, run in the browser as WebAssembly. Classes marked NOT IN GAME are parked, not in the game yet; every other class is what the game loads. Card art without a drawn scene shows its type's sigil in the class's palette. <span id="stamp"></span></footer>
 </main>
 
 <script type="module">
-import { loadEngine } from './engine.js';
-import { esc, mask, mix, traitsHtml, traitTip, cardsHtml, cardTip, PARKED_NOTE, EQUIPMENT_NOTE, loadRoot, buildGroups, standardOf, warningsHtml } from './wiki.js';
+import { esc, mask, mix, traitsHtml, traitTip, cardsPlan, cardTip, PARKED_NOTE, EQUIPMENT_NOTE, buildGroups, warningsHtml, manifestLists, setVersion, asset, packUnits, listGroups, unitFiles, drawUnit, unitStandard } from './wiki.js';
 import { standardRequest } from './standard.js';
 import { installCardFaceStyle } from './cardface.js';
 installCardFaceStyle({ fonts: 'fonts/' });
 
 const $ = (s, r = document) => r.querySelector(s);
-let DATA = null, current = null, tab = "traits", wanted = null;
+const T0 = performance.now(), ms = () => Math.round(performance.now() - T0);
+// GROUPS: the class list, first as the packs' own metadata names it (wiki.mjs listGroups, before any engine), each entry
+// replaced by the engine's group once its unit is drawn. A unit is the game's content root, or one parked class's folder.
+let GROUPS = [], MANIFEST = null, UNITS = [], BACKDROPS = null, current = null, tab = "traits", wanted = null;
+const TEXTS = new Map();            // pack path -> its text, fetched once
+const STANDARD = new Map();         // group id -> the pack standard's findings (drawn with its unit)
+const DRAWN = new Map();            // group id -> { traits, cards } elements: a revisit shows them at once
+const ERRORS = [];
+const timing = {};
 
 // ---------------------------------------------------------------- picker
-function renderTiles() {
-  $("#tiles").innerHTML = DATA.groups.map(g => `
-    <button class="tile" data-id="${g.id}" style="--group:${g.color}" title="${esc(g.name)}">
+const tileColour = g => g.color || "#b08a6c";
+function tileHtml(g) {
+  return `<button class="tile${g.pending ? " pending" : ""}" data-id="${g.id}" style="--group:${tileColour(g)}" title="${esc(g.name)}">
       <div class="badge-box">
         <svg class="mark" viewBox="-48 -48 96 96"><rect class="ring" x="-27" y="-27" width="54" height="54" rx="6" transform="rotate(45)"/><rect class="trim" x="-31.5" y="-31.5" width="63" height="63" rx="7" transform="rotate(45)"/></svg>
-        ${mask("badges/Field.svg", "field")}${mask(`badges/${g.id}.svg`, "badge")}
+        ${mask(asset("badges/Field.svg"), "field")}${g.equipment ? "" : mask(asset(`badges/${g.id}.svg`), "badge")}
       </div>
       <div class="name">${esc(g.name)}</div>
       ${g.source === "parked" ? '<div class="tag">NOT IN GAME</div>' : ""}
-    </button>`).join("");
+    </button>`;
+}
+function renderTiles() {
+  const tiles = [...document.querySelectorAll(".tile")];
+  if (tiles.length === GROUPS.length && tiles.every((t, i) => t.dataset.id === GROUPS[i].id)) {
+    // the same classes in the same order: each tile kept (no flicker, the hover kept), its colour and name brought up to date
+    tiles.forEach((t, i) => { const g = GROUPS[i];
+      t.style.setProperty("--group", tileColour(g)); t.classList.toggle("pending", !!g.pending); t.title = g.name; $(".name", t).textContent = g.name; });
+  } else $("#tiles").innerHTML = GROUPS.map(tileHtml).join("");
   if (current) document.querySelectorAll(".tile").forEach(t => t.classList.toggle("selected", t.dataset.id === current.id));
 }
 $("#tiles").addEventListener("click", e => {
@@ -189,22 +206,25 @@ $("#tiles").addEventListener("click", e => {
 });
 
 function select(id, push) {
-  const g = DATA.groups.find(x => x.id === id); if (!g) return;
+  const g = GROUPS.find(x => x.id === id); if (!g) return;
   current = g;
   document.querySelectorAll(".tile").forEach(t => t.classList.toggle("selected", t.dataset.id === id));
-  document.documentElement.style.setProperty("--group", g.color);
-  document.documentElement.style.setProperty("--banner", mix("#362e2f", g.color, 0.2));
-  $("#hfield").style.maskImage = $("#hfield").style.webkitMaskImage = "url('badges/Field.svg')";
-  $("#hbadge").style.maskImage = $("#hbadge").style.webkitMaskImage = `url('badges/${g.id}.svg')`;
+  document.documentElement.style.setProperty("--group", tileColour(g));
+  document.documentElement.style.setProperty("--banner", mix("#362e2f", tileColour(g), 0.2));
+  $("#hfield").style.maskImage = $("#hfield").style.webkitMaskImage = `url('${asset("badges/Field.svg")}')`;
+  // #2913: the Equipment group has no badge drawing (badges/ holds the trait groups'), so no mask rather than a 404.
+  $("#hbadge").style.maskImage = $("#hbadge").style.webkitMaskImage = g.equipment ? "none" : `url('${asset(`badges/${g.id}.svg`)}')`;
+  $("#hbadge").style.display = g.equipment ? "none" : "";
   $("#hname").textContent = g.name;
   $("#hdesc").textContent = g.description;
   $("#hnote").hidden = g.source !== "parked";
   $("#hnote").textContent = g.equipment ? EQUIPMENT_NOTE : PARKED_NOTE;
   $("#group").hidden = false;
-  renderTraits(g); renderCards(g);
+  showBody(g);
   showTab(tab);
   if (push) history.replaceState(null, "", `#${g.id}/${tab}`);
   hideTip();
+  first(g.unit);     // #3241: a click on a class still to be drawn (or its standard still to come) puts its unit next
 }
 
 function showTab(name) {
@@ -217,32 +237,47 @@ function showTab(name) {
 }
 document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
 
-// ---------------------------------------------------------------- traits and cards (wiki.mjs writes the HTML)
-function renderTraits(g) {
-  $("#traits").innerHTML = traitsHtml(g);
-  $("#traits").querySelectorAll(".hex").forEach(h => {
-    const t = g.traits[+h.dataset.i];
-    bindTip(h, () => traitTip(g, t));
-  });
+// ---------------------------------------------------------------- traits and cards (wiki.mjs writes the HTML), drawn once per class and kept
+function showBody(g) {
+  if (g.pending || g.failed) {
+    const line = `<p class="drawing${g.failed ? " status error" : ""}">${g.failed ? `${esc(g.name)} could not be drawn: ${esc(g.failed)}` : `Drawing ${esc(g.name)}…`}</p>`;
+    $("#traits").innerHTML = line; $("#cards").innerHTML = line;
+    return;
+  }
+  if (!DRAWN.has(g.id)) {
+    const traits = document.createElement("div");
+    traits.innerHTML = traitsHtml(g);
+    traits.querySelectorAll(".hex").forEach(h => { const t = g.traits[+h.dataset.i]; bindTip(h, () => traitTip(g, t)); });
+    const cards = document.createElement("div");
+    DRAWN.set(g.id, { traits, cards });
+    drawCards(g, cards);
+  }
+  const d = DRAWN.get(g.id);
+  $("#traits").replaceChildren(d.traits); $("#cards").replaceChildren(d.cards);
 }
 
-// #2744: a parked class's warnings (what could not be drawn, and the pack standard's findings), above its cards.
-const STANDARD = new Map();
-let ENGINE = null, ROOTS = [];
-function warningsOf(g) {
-  if (!STANDARD.has(g.id)) {
-    try { STANDARD.set(g.id, ENGINE && ROOTS.length ? standardOf(ENGINE, g, ROOTS, standardRequest) : []); }
-    catch (e) { STANDARD.set(g.id, ['The standard did not run: ' + e.message]); }
+// #3241: the next task, so the page paints and answers input between two cards (no 4 ms clamp, unlike a nested setTimeout).
+const yieldToPage = () => globalThis.scheduler?.yield ? globalThis.scheduler.yield()
+  : new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = () => r(); c.port2.postMessage(0); });
+
+/** The Cards tab a card at a time (#3241): the warnings and the legend, then each section's cards appended as each is drawn. */
+async function drawCards(g, host) {
+  const plan = cardsPlan(g);
+  // #2744: a parked class's warnings (what could not be drawn, and the pack standard's findings), above its cards.
+  host.innerHTML = warningsHtml(g, STANDARD.get(g.id) || []) + plan.head;
+  for (const s of plan.sections) {
+    host.insertAdjacentHTML("beforeend", `${s.heading}<div class="grid"></div>`);
+    const grid = host.lastElementChild;
+    for (const t of s.tiles) {
+      grid.insertAdjacentHTML("beforeend", t.html());
+      const c = plan.cards[t.key];
+      bindTip(grid.lastElementChild.querySelector(".cf-card"), () => cardTip(g, c));
+      if (g === current && timing.firstCard == null) timing.firstCard = ms();
+      await yieldToPage();
+    }
   }
-  return warningsHtml(g, STANDARD.get(g.id));
-}
-function renderCards(g) {
-  const { html, cards } = cardsHtml(g);
-  $("#cards").innerHTML = warningsOf(g) + html;
-  $("#cards").querySelectorAll(".ctile").forEach(el => {
-    const c = cards[+el.dataset.key];
-    bindTip(el.querySelector(".cf-card"), () => cardTip(g, c));
-  });
+  if (plan.tail) host.insertAdjacentHTML("beforeend", plan.tail);
+  if (g === current && timing.allCards == null) timing.allCards = ms();
 }
 
 // ---------------------------------------------------------------- tooltip: beside what is hovered, tops level, flipped when it would leave the window
@@ -266,56 +301,167 @@ function showTip(el, html) {
 function hideTip() { tip.classList.remove("show"); tip.setAttribute("aria-hidden", "true"); }
 window.addEventListener("scroll", hideTip, {passive: true});
 
-// ---------------------------------------------------------------- start: the manifest, the engine, the raw pack files; then #<group-id>/<tab>
+// ---------------------------------------------------------------- the engine: one job at a time, the current class first, the rest preloaded (#3241)
+// The engine runs in a module worker (wiki-worker.js), so neither the drawing nor the preload holds the page's thread.
+// With no worker the page's own engine runs each job in an idle slot instead. A job is a unit's drawing, or later its pack
+// standard (the warnings above a parked class's cards): every drawing goes before every standard, but the current
+// class's own, and a click puts the clicked class's jobs first. A drawn unit stays drawn.
+const queue = [];                   // { key, kind } still to run, the next first
+let worker = null, engine = null, ready = false, busy = null;
+const memo = new Map();
+const idle = f => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 200 }) : setTimeout(f, 0));
+function first(key) {
+  const mine = queue.filter(j => j.key === key);
+  if (!mine.length) return;
+  for (const j of mine) queue.splice(queue.indexOf(j), 1);
+  queue.unshift(...mine.sort((a, b) => (a.kind === "draw" ? 0 : 1) - (b.kind === "draw" ? 0 : 1)));
+}
+function pump() {
+  if (busy || !ready) return;
+  const job = queue.shift();
+  if (!job) return finish();
+  busy = job;
+  const files = unitFiles(UNITS.find(u => u.key === job.key), TEXTS);
+  if (worker) { worker.postMessage({ ...job, files }); return; }
+  idle(() => {
+    const t0 = performance.now();
+    try {
+      let answer;
+      if (job.kind === "draw") answer = drawUnit(engine, files);
+      else answer = unitStandard(engine, GROUPS.filter(g => g.unit === job.key && !g.pending), files, allFiles(), standardRequest, memo);
+      answered({ ...job, answer, ms: Math.round(performance.now() - t0) });
+    } catch (e) { answered({ ...job, error: String(e?.message || e) }); }
+  });
+}
+const allFiles = () => UNITS.flatMap(u => unitFiles(u, TEXTS));
+
+function answered(msg) {
+  busy = null;
+  (timing.units ??= {})[`${msg.key.split("/").pop()} ${msg.kind}`] = msg.ms ?? null;
+  if (msg.kind === "standard") standardIn(msg); else drawn(msg);
+  const left = new Set(queue.filter(j => j.kind === "draw").map(j => j.key)).size;
+  if (queue.length) $("#status").textContent = left ? `${GROUPS.length} classes; ${UNITS.length - left} of ${UNITS.length} drawn, the others load in the background…`
+    : `${GROUPS.length} classes drawn; checking the parked classes' packs…`;
+  pump();
+}
+
+/** A unit's pack standard: its findings join the warnings above each of its classes' cards (#2744). */
+function standardIn({ key, answer, error }) {
+  for (const g of GROUPS.filter(x => x.unit === key && !x.pending)) {
+    STANDARD.set(g.id, error ? ["The standard did not run: " + error] : answer[g.id] || []);
+    const host = DRAWN.get(g.id)?.cards;
+    if (!host) continue;
+    host.querySelector(":scope > details.warnings")?.remove();
+    host.insertAdjacentHTML("afterbegin", warningsHtml(g, STANDARD.get(g.id)));
+  }
+}
+
+/** A unit's drawing: its groups replace the list's entries of that unit (in place), and the current class is drawn if it is one of them. */
+function drawn({ key, answer, error }) {
+  const unit = UNITS.find(u => u.key === key);
+  if (error) {
+    ERRORS.push(`${key}: ${error}`);
+    for (const g of GROUPS) if (g.unit === key) { g.pending = false; g.failed = error; }
+  } else {
+    ERRORS.push(...answer.errors);
+    const shipped = new Set(GROUPS.filter(g => g.source === "game").map(g => g.id));
+    const built = (unit.parked ? buildGroups({ groups: [] }, answer, BACKDROPS, MANIFEST) : buildGroups(answer, { groups: [] }, BACKDROPS, MANIFEST))
+      .filter(g => !unit.parked || !shipped.has(g.id)).map(g => ({ ...g, unit: key }));
+    const next = []; let placed = false;
+    for (const g of GROUPS) {
+      if (g.unit !== key) { next.push(g); continue; }
+      if (!placed) { next.push(...built); placed = true; }
+    }
+    if (!placed) next.push(...built);
+    // the game's own class is shown once: a parked copy listed before the content root was drawn goes
+    GROUPS = unit.parked ? next : next.filter(g => g.unit === key || g.source !== "parked" || !built.some(b => b.id === g.id));
+    if (unit.parked && built.length) queue[current && current.unit === key ? "unshift" : "push"]({ key, kind: "standard" });
+  }
+  renderTiles();
+  if (current) {
+    const now = GROUPS.find(g => g.id === current.id);
+    if (!now) select(GROUPS[0].id, false);
+    else if (now !== current && now.unit === key) select(now.id, false);
+  }
+  if (wanted && GROUPS.some(g => g.id === wanted && !g.pending)) { select(wanted, false); wanted = null; }
+}
+
+function finish() {
+  for (const e of ERRORS) console.warn("card engine:", e);
+  wanted = null;
+  // The status line keeps the engine's error count (#2729 W2 L3): every error is a card or trait the game's code could
+  // not load or write, and the wiki's check refuses a publish with any.
+  const cards = GROUPS.reduce((n, g) => n + (g.startingCards?.length || 0) + (g.cards?.length || 0), 0);
+  $("#status").textContent = `${GROUPS.length} classes, ${cards} cards; engine errors ${ERRORS.length}` +
+    (ERRORS.length ? ` (the browser console lists them)` : "");
+  $("#status").classList.toggle("error", ERRORS.length > 0);
+  timing.complete = ms();
+  window.wikiLoad = { ...timing, groups: GROUPS.length, errors: ERRORS.length, worker: !!worker };
+  // ?tip=hex:N or ?tip=card:N shows that tooltip at once (a screenshot check; nothing else reads it).
+  const tipAt = new URLSearchParams(location.search).get("tip");
+  if (tipAt) { const [kind, n] = tipAt.split(":"); const el = document.querySelectorAll(kind === "card" ? "#cards .cf-card" : "#traits .hex")[+n || 0]; if (el) el.dispatchEvent(new Event("mouseenter")); }
+  document.documentElement.dataset.ready = "1";
+}
+
+async function pageEngine(framework, version) {
+  // no worker: the page's own engine (as before #3241), each unit drawn in an idle slot
+  worker = null;
+  const { loadEngine } = await import("./engine.js");
+  engine = await loadEngine(framework, version);
+  BACKDROPS = JSON.parse(engine.Backdrops());
+  ready = true;
+  if (busy) { queue.unshift(busy); busy = null; }
+  pump();
+}
+
+function startEngine(framework, version) {
+  try {
+    worker = new Worker(asset("wiki-worker.js"), { type: "module" });
+  } catch { return pageEngine(framework, version); }
+  worker.onmessage = ({ data }) => {
+    if (data?.ready) { BACKDROPS = JSON.parse(data.backdrops); ready = true; timing.engine = ms(); pump(); }
+    else if (data?.initError != null) { console.warn("engine worker:", data.initError); pageEngine(framework, version); }
+    else answered(data);
+  };
+  worker.onerror = e => { e?.preventDefault?.(); console.warn("engine worker failed; the page draws instead"); try { worker.terminate(); } catch {} pageEngine(framework, version); };
+  worker.postMessage({ init: { framework, version } });
+}
+
+// ---------------------------------------------------------------- start: the manifest, the pack texts, the list; then #<group-id>/<tab>
 function fromHash() {
   const [hid, htab] = location.hash.replace(/^#/, "").split("/");
   if (htab === "cards" || htab === "traits") tab = htab;
-  const known = hid && DATA.groups.some(g => g.id === hid);
-  wanted = hid && !known && !DATA.complete ? hid : null;     // a parked group named before the parked packs are in
-  select(known ? hid : DATA.groups[0].id, false);
+  const known = hid && GROUPS.some(g => g.id === hid);
+  wanted = hid && !known ? hid : null;     // a class the packs' metadata did not name (the engine's list may)
+  select(known ? hid : GROUPS[0].id, false);
 }
 
 async function start() {
-  const t0 = performance.now();
-  const fetchText = async path => { const r = await fetch(path); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.text(); };
-  const manifest = JSON.parse(await fetchText("manifest.json"));
-  const engine = await loadEngine(new URL("_framework/", location.href).href);
-  const t1 = performance.now();
-  // The shipped groups first, shown at once; then the parked classes, added to the picker.
-  const backdrops = JSON.parse(engine.Backdrops());
-  const shipped = await loadRoot(engine, fetchText, manifest.shipped);
-  const t2 = performance.now();
-  DATA = { groups: buildGroups(shipped, { groups: [] }, backdrops, manifest), complete: false };
-  $("#status").textContent = "Loading the parked classes…";
-  $("#stamp").textContent = manifest.commit ? `Packs of ${manifest.commit}.` : "";
+  // The cache rules (#3236 slice 1): the manifest always fresh (Pages sends max-age=600), then every file it names at
+  // ?v=<its commit>, the engine's included, so one publish's files load together.
+  const r0 = await fetch("manifest.json", { cache: "no-cache" });
+  if (!r0.ok) throw new Error(`manifest.json: ${r0.status}`);
+  MANIFEST = manifestLists(await r0.json());
+  setVersion(MANIFEST.commit);
+  startEngine(new URL("_framework/", location.href).href, MANIFEST.commit);   // the engine loads while the packs are fetched
+  UNITS = packUnits(MANIFEST);
+  const fetchText = async path => { const r = await fetch(asset(path)); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.text(); };
+  await Promise.all(UNITS.flatMap(u => u.paths).map(async p => TEXTS.set(p, await fetchText(p))));
+  // #3241: every class at once, from the packs' own metadata; the engine draws each in turn.
+  GROUPS = listGroups(UNITS, TEXTS);
+  if (!GROUPS.length) throw new Error("the manifest names no class");
+  $("#stamp").textContent = MANIFEST.commit ? `Packs of ${MANIFEST.commit.slice(0, 9)}.` : "";
+  $("#status").textContent = `${GROUPS.length} classes; drawing…`;
   renderTiles();
+  timing.list = ms();
+  if (worker) worker.postMessage({ all: allFiles() });
+  queue.push(...UNITS.map(u => ({ key: u.key, kind: "draw" })));
   window.addEventListener("hashchange", () => {
     const [hid, htab] = location.hash.replace(/^#/, "").split("/");
     if (!current || hid !== current.id || (htab && htab !== tab)) fromHash();
   });
-  fromHash();
-  await new Promise(r => setTimeout(r, 0));      // let the shipped groups paint
-  const parked = await loadRoot(engine, fetchText, manifest.parked, true);
-  ENGINE = engine; ROOTS = [shipped, parked];
-  const t3 = performance.now();
-  DATA = { groups: buildGroups(shipped, parked, backdrops, manifest), complete: true };
-  const errors = [...shipped.errors, ...parked.errors];
-  for (const e of errors) console.warn("card engine:", e);
-  renderTiles();
-  if (wanted && DATA.groups.some(g => g.id === wanted)) select(wanted, false);
-  wanted = null;
-  // The status line keeps the engine's error count (#2729 W2 L3): every error is a card or trait the game's code could
-  // not load or write, and the wiki's check refuses a publish with any.
-  const cards = DATA.groups.reduce((n, g) => n + g.startingCards.length + g.cards.length, 0);
-  $("#status").textContent = `${DATA.groups.length} groups, ${cards} cards; engine errors ${errors.length}` +
-    (errors.length ? ` (the browser console lists them)` : "");
-  $("#status").classList.toggle("error", errors.length > 0);
-  window.wikiLoad = { engine: Math.round(t1 - t0), shipped: Math.round(t2 - t1), firstPaint: Math.round(t2 - t0),
-    parked: Math.round(t3 - t2), total: Math.round(t3 - t0), groups: DATA.groups.length, errors: errors.length };
-  // ?tip=hex:N or ?tip=card:N shows that tooltip at once (a screenshot check; nothing else reads it).
-  const tipAt = new URLSearchParams(location.search).get("tip");
-  if (tipAt) { const [kind, n] = tipAt.split(":"); const el = document.querySelectorAll(kind === "card" ? ".cf-card" : ".hex")[+n || 0]; if (el) el.dispatchEvent(new Event("mouseenter")); }
-  document.documentElement.dataset.ready = "1";
+  fromHash();          // the current class's unit first
+  pump();
 }
 start().catch(e => {
   console.error(e);

@@ -28,6 +28,23 @@ export const mix = (a, b, t) => {
   return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join('');
 };
 
+// ---------------------------------------------------------------- the manifest and the cache rules (#3236 slice 1, 12.2.1 section 1)
+/**
+ * The page's lists from the manifest's files (Wiki/build.py: every file with its path, source, sha256, bytes and role):
+ * the shipped and parked pack paths in the manifest's order, the drawn scenes' paths and the icons' names
+ * (`CrossedSwords`, `cleric/<slug>`). A manifest with no `files` (an older build) is answered as it is.
+ */
+export function manifestLists(m) {
+  if (!m.files) return m;
+  const of = role => m.files.filter(f => f.role === role).map(f => f.path);
+  return { ...m, shipped: of('shipped'), parked: of('parked'), art: of('art'), icons: of('icon').map(p => p.slice('icons/'.length, -'.svg'.length)) };
+}
+let VERSION = '';
+/** The page sets the manifest's commit once (setVersion); every file it names then loads as `<path>?v=<commit>`, so one
+ *  publish's files load together whatever Pages' cache (max-age 600) still holds. Unset (the parity check), a plain path. */
+export function setVersion(v) { VERSION = v || ''; }
+export const asset = path => VERSION ? `${path}?v=${VERSION}` : path;
+
 // ---------------------------------------------------------------- presentation of the game's text (from build.py)
 const FLOAT = /(\d+\.\d{4,})/g;
 /** A number printed with float noise (60.000004%) shown to two decimals, trailing zeros dropped. */
@@ -52,7 +69,8 @@ export function placeholder(backdrops, costType, palette, name) {
  * the art against the manifest, and keeps the text as the engine wrote it, presented as above.
  */
 export function buildGroups(shipped, parked, backdrops, manifest) {
-  const art = new Set(manifest.art || []), icons = new Set(manifest.icons || []);
+  const lists = manifestLists(manifest);
+  const art = new Set(lists.art || []), icons = new Set(lists.icons || []);
   const ids = new Set(shipped.groups.map(g => g.id));
   const page = [...shipped.groups.map(g => [g, 'game']), ...parked.groups.filter(g => !ids.has(g.id)).map(g => [g, 'parked'])];
   return page.map(([g, source]) => {
@@ -68,7 +86,7 @@ export function buildGroups(shipped, parked, backdrops, manifest) {
     const card = (c, starting) => ({
       name: c.name, slug: c.slug, rarity: c.rarity, costType: c.costType, cost: c.cost, range: c.range,
       count: starting ? c.count : null, face: face(c.cardFace), placeholder: !!c.placeholder, warning: c.warning || null,
-      art: c.placeholder ? null : art.has(`art/${g.id}/${c.slug}.svg`) ? `art/${g.id}/${c.slug}.svg`
+      art: c.placeholder ? null : art.has(`art/${g.id}/${c.slug}.svg`) ? asset(`art/${g.id}/${c.slug}.svg`)
         : placeholder(backdrops, c.costType, g.palette, c.name),
     });
     const trait = t => {
@@ -117,16 +135,130 @@ export function warningsHtml(g, standard = []) {
     `<ul>${all.map(w => `<li>${esc(w)}</li>`).join('')}</ul></details>`;
 }
 
+// ---------------------------------------------------------------- the load units and the list before the engine (#3241)
 /**
- * Loads the wiki: the manifest's shipped and parked pack files, each root through the engine, the groups built.
- * Answers { groups, errors, timings }. The parity check calls it; the page calls loadRoot itself, to show the shipped
- * groups before the parked ones are loaded.
+ * The pack files in the units the engine draws, in the manifest's order (#3241): the game's content root as one unit
+ * (`content`), then each parked class's folder as one (`packs/classes/<Class>`). Drawing a class's own files alone gives
+ * the same groups as the whole parked root (each class's .cards and .traits name only their own group); the WIKI check
+ * holds the page's groups, drawn unit by unit through loadWiki, to the .NET oracle. Answers [{ key, parked, paths }].
+ */
+export function packUnits(lists) {
+  const units = [];
+  if ((lists.shipped || []).length) units.push({ key: 'content', parked: false, paths: [...lists.shipped] });
+  const byFolder = new Map();
+  for (const p of lists.parked || []) {
+    const key = p.split('/').slice(0, -1).join('/');
+    if (!byFolder.has(key)) { byFolder.set(key, { key, parked: true, paths: [] }); units.push(byFolder.get(key)); }
+    byFolder.get(key).paths.push(p);
+  }
+  return units;
+}
+
+/** TraitGroupIconArt.Id: lower case, each run of anything but letters and digits one hyphen, none at either end. */
+export function groupId(name) {
+  const runs = String(name ?? '').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  return runs.length ? runs.join('-') : null;
+}
+
+/** WikiText.Hex of a pack colour ({ r, g, b, a } in 0..1): "#rrggbb", null for a colour left at zero. */
+export function packColour(c) {
+  if (!c || (!(c.a > 0) && !(c.r > 0) && !(c.g > 0) && !(c.b > 0))) return null;
+  const even = x => { const f = Math.floor(x), d = x - f; return d > 0.5 || (d === 0.5 && f % 2) ? f + 1 : f; };  // Math.Round: half to even
+  const ch = v => Math.min(255, Math.max(0, even(Math.fround(Math.fround(+v || 0) * 255)))).toString(16).padStart(2, '0');
+  return `#${ch(c.r)}${ch(c.g)}${ch(c.b)}`;
+}
+
+/** A pack text read as the game's loader reads it: line and block comments and a trailing comma before ] or } allowed. */
+export function packJson(text) {
+  try { return JSON.parse(text); } catch { /* the loader's leniencies, below */ }
+  try {
+    return JSON.parse(String(text).replace(/^\uFEFF/, '')
+      .replace(/("(?:[^"\\]|\\.)*")|\/\/[^\n]*|\/\*[\s\S]*?\*\//g, (m, str) => str ?? ' ')
+      .replace(/("(?:[^"\\]|\\.)*")|,(\s*[\]}])/g, (m, str, close) => str ?? close));
+  } catch { return null; }
+}
+
+/**
+ * The class list before the engine has drawn anything (#3241: "Should be instant"): each unit's trait groups as its
+ * .traits files name them (name, id, colour, description), then the equipment pack (a .cards file named Equipment) after
+ * them (a parked root's after every parked class, where the whole root's call puts it); a parked class the game ships
+ * is shown once, as the game's. `texts`: Map(path -> text). Each entry is
+ * { id, name, color, description, source, equipment, unit, pending: true }; the engine's group replaces it when its unit
+ * is drawn (the page keeps the engine's word for everything it shows).
+ */
+export function listGroups(units, texts) {
+  const list = [], shipped = new Set(), last = [];
+  for (const unit of units) {
+    const own = [], equipment = [];
+    for (const path of unit.paths) {
+      const json = packJson(texts.get(path) ?? '');
+      if (!json) continue;
+      if (path.endsWith('.traits')) {
+        for (const g of json.traitGroups || []) {
+          const id = groupId(g?.name);
+          if (id) own.push({ id, name: g.name, color: packColour(g.color), description: g.description || '' });
+        }
+      } else if (path.endsWith('.cards') && json.name === 'Equipment') {
+        equipment.push({ id: 'equipment', name: 'Equipment', color: null, description: '', equipment: true });
+      }
+    }
+    for (const g of [...own, ...equipment]) {
+      if (unit.parked && shipped.has(g.id)) continue;
+      if (!unit.parked) shipped.add(g.id);
+      if (list.some(x => x.id === g.id) || last.some(x => x.id === g.id)) continue;
+      (unit.parked && g.equipment ? last : list).push({ ...g, equipment: !!g.equipment, source: unit.parked ? 'parked' : 'game', unit: unit.key, pending: true });
+    }
+  }
+  return [...list, ...last];
+}
+
+/** One unit's files ({ file, text, parked }) from the texts the page fetched. */
+export const unitFiles = (unit, texts) => unit.paths.map(p => ({ file: p.split('/').pop(), text: texts.get(p), parked: unit.parked }));
+
+/**
+ * One unit drawn by the engine (the page's worker, or the page itself with none): CardEngineApi.Wiki on its files
+ * (`{ file, text, parked }`). Answers { groups, errors, files }, as loadRoot does.
+ */
+export function drawUnit(engine, files) {
+  const answer = JSON.parse(engine.Wiki(JSON.stringify(files)));
+  answer.files = files;
+  return answer;
+}
+
+/**
+ * The pack standard on each parked group of a drawn unit (standardOf, every pack file in `all` beside it), asked after
+ * the drawing so the cards never wait for it. The CardNames answers are kept in `memo` (one per pack text), so the next
+ * class asks none again. Answers { <group id>: [finding lines] }.
+ */
+export function unitStandard(engine, groups, files, all, standardRequest, memo = new Map()) {
+  const standard = {};
+  if (!files.length || !files.every(f => f.parked)) return standard;
+  const cardNames = t => { if (!memo.has(t)) memo.set(t, engine.CardNames(t)); return memo.get(t); };
+  const asked = { Standard: r => engine.Standard(r), CardNames: cardNames };
+  for (const g of groups) {
+    try { standard[g.id] = standardOf(asked, { ...g, source: 'parked', equipment: !!g.equipment }, [{ files: all }], standardRequest); }
+    catch (e) { standard[g.id] = ['The standard did not run: ' + e.message]; }
+  }
+  return standard;
+}
+
+/**
+ * Loads the wiki: the manifest's shipped and parked pack files, unit by unit through the engine as the page draws them
+ * (packUnits), the groups built. Answers { groups, errors, timings }. The parity check calls it.
  */
 export async function loadWiki(engine, fetchText, manifest) {
   const t0 = Date.now();
-  const shipped = await loadRoot(engine, fetchText, manifest.shipped);
+  const lists = manifestLists(manifest);
+  const units = packUnits(lists);
+  const shipped = await loadRoot(engine, fetchText, lists.shipped);
   const t1 = Date.now();
-  const parked = await loadRoot(engine, fetchText, manifest.parked, true);
+  const parked = { groups: [], errors: [], files: [] };
+  for (const unit of units.filter(u => u.parked)) {
+    const root = await loadRoot(engine, fetchText, unit.paths, true);
+    parked.groups.push(...root.groups); parked.errors.push(...root.errors); parked.files.push(...root.files);
+  }
+  // the equipment pack's group after every class, where the whole root's call (WikiSite.Groups) puts it
+  parked.groups = [...parked.groups.filter(g => !g.equipment), ...parked.groups.filter(g => g.equipment)];
   const t2 = Date.now();
   const backdrops = JSON.parse(engine.Backdrops());
   return {
@@ -155,10 +287,10 @@ export function traitTip(g, t) {
 }
 
 export function hex(g, t) {
-  const icon = t.icon ? `icons/${t.icon}.svg` : `icons/${COLUMN_ICON[t.type]}.svg`;
+  const icon = asset(t.icon ? `icons/${t.icon}.svg` : `icons/${COLUMN_ICON[t.type]}.svg`);
   const index = g.traits.indexOf(t);
   return `<button class="hex" data-i="${index}" aria-label="${esc(t.name)}">
-    ${mask('icons/Hex.svg', 'fill')}${mask('icons/HexEdge.svg', 'edge')}${mask('icons/HexRim.svg', 'rim')}
+    ${mask(asset('icons/Hex.svg'), 'fill')}${mask(asset('icons/HexEdge.svg'), 'edge')}${mask(asset('icons/HexRim.svg'), 'rim')}
     ${mask(icon, 'icon')}
     <span class="line"></span>
   </button>`;
@@ -173,7 +305,7 @@ export function traitsHtml(g) {
     const banner = n ? `<svg class="cbanner" viewBox="0 0 88 ${bannerH + 20}" width="88" height="${bannerH + 20}" preserveAspectRatio="none">
         <path d="M44,0 L88,22 L88,${bannerH} L44,${bannerH + 18} L0,${bannerH} L0,22 Z"/></svg>` : '';
     return `<div class="column">
-      <div class="emblem-box">${mask(`icons/${EMBLEM[type]}.svg`, 'emblem')}</div>
+      <div class="emblem-box">${mask(asset(`icons/${EMBLEM[type]}.svg`), 'emblem')}</div>
       ${banner}
       <div class="hexes">${traits.map(t => hex(g, t)).join('')}</div>
     </div>`;
@@ -195,7 +327,7 @@ export function cardHtml(g, c) {
   // #2744: a card the game's code cannot draw keeps its place, its name and its warning.
   if (c.placeholder || !c.face) return `<div class="cf-card placeholder" title="${esc(c.warning || '')}"><div class="ph-name">${esc(c.name)}</div>` +
     `<div class="ph-warning">${esc(c.warning || 'This card cannot be drawn yet.')}</div></div>`;
-  return cardFaceHtml(c.face, { artUrl: c.art, badgeUrl: `badges/${g.id}.svg` });
+  return cardFaceHtml(c.face, { artUrl: c.art, badgeUrl: g.equipment ? null : asset(`badges/${g.id}.svg`) });
 }
 
 /**
@@ -210,26 +342,33 @@ export function cardTip(g, c) {
   return `<div class="cf-stack">${panels}<div class="cf-tip cf-note"><div class="note">${note}</div></div></div>`;
 }
 
-function section(title, note, cards, g, labelOf, keyOf) {
-  if (!cards.length) return '';
-  return `<hr class="rule"><h2>${esc(title)} <small>${esc(note)}</small></h2><div class="grid">${cards.map(c =>
-    `<div class="ctile" data-key="${keyOf(c)}">${cardHtml(g, c)}<div class="tile-label">${esc(c.name)}<span>${labelOf(c)}</span></div></div>`).join('')}</div>`;
+/**
+ * The Cards tab in its parts, so the page can draw it a card at a time (#3241): the legend, then each section (its
+ * heading, and its cards, each tile's HTML made when asked), then the line for a group with no cards. `cards` is in key
+ * order. cardsHtml joins them; the page's drawing and the check's HTML are the same string.
+ */
+export function cardsPlan(g) {
+  const all = [...g.startingCards, ...g.cards];
+  const keyOf = c => all.indexOf(c);
+  const head = `<div class="legend">${['Attack', 'Defense', 'Action'].map(t =>
+    `<span class="item"><span class="swatch" style="background:${TYPE_COLOR[t]}"></span>${mask(asset(`icons/${TYPE_GLYPH[t]}.svg`))}${t}</span>`).join('')}
+    ${RARITIES.map((r, i) => `<span class="item" style="color:${RARITY_COLOR[r]}">${pipsSvg(i + 1, RARITY_COLOR[r], 26)}${r}</span>`).join('')}</div>`;
+  const section = (title, note, cards, labelOf) => cards.length ? {
+    heading: `<hr class="rule"><h2>${esc(title)} <small>${esc(note)}</small></h2>`,
+    tiles: cards.map(c => ({ key: keyOf(c), html: () => `<div class="ctile" data-key="${keyOf(c)}">${cardHtml(g, c)}<div class="tile-label">${esc(c.name)}<span>${labelOf(c)}</span></div></div>` })),
+  } : null;
+  const sections = [section('Starting cards', `${g.startingCards.reduce((n, c) => n + (c.count || 1), 0)} cards in the starting deck`, g.startingCards,
+    c => `${c.costType.toUpperCase()} · ×${c.count || 1}`)];
+  for (const r of RARITIES) {
+    const cards = g.cards.filter(c => c.rarity === r);
+    sections.push(section(r, `${cards.length} card${cards.length === 1 ? '' : 's'}`, cards, c => `${c.costType.toUpperCase()} · ${c.cost}`));
+  }
+  return { head, sections: sections.filter(Boolean), tail: all.length ? '' : '<p class="pickline">This group has no card package yet.</p>', cards: all };
 }
 
 /** The Cards tab: the legend, the starting deck with counts, then the reward pool by rarity. Answers the HTML and the cards in key order. */
 export function cardsHtml(g) {
-  const all = [...g.startingCards, ...g.cards];
-  const keyOf = c => all.indexOf(c);
-  const legend = `<div class="legend">${['Attack', 'Defense', 'Action'].map(t =>
-    `<span class="item"><span class="swatch" style="background:${TYPE_COLOR[t]}"></span>${mask(`icons/${TYPE_GLYPH[t]}.svg`)}${t}</span>`).join('')}
-    ${RARITIES.map((r, i) => `<span class="item" style="color:${RARITY_COLOR[r]}">${pipsSvg(i + 1, RARITY_COLOR[r], 26)}${r}</span>`).join('')}</div>`;
-  let body = legend;
-  body += section('Starting cards', `${g.startingCards.reduce((n, c) => n + (c.count || 1), 0)} cards in the starting deck`, g.startingCards, g,
-    c => `${c.costType.toUpperCase()} · ×${c.count || 1}`, keyOf);
-  for (const r of RARITIES) {
-    const cards = g.cards.filter(c => c.rarity === r);
-    body += section(r, `${cards.length} card${cards.length === 1 ? '' : 's'}`, cards, g, c => `${c.costType.toUpperCase()} · ${c.cost}`, keyOf);
-  }
-  if (!all.length) body += '<p class="pickline">This group has no card package yet.</p>';
-  return { html: body, cards: all };
+  const plan = cardsPlan(g);
+  const body = plan.head + plan.sections.map(s => `${s.heading}<div class="grid">${s.tiles.map(t => t.html()).join('')}</div>`).join('') + plan.tail;
+  return { html: body, cards: plan.cards };
 }
