@@ -1,0 +1,1421 @@
+{
+  "name": "Necromancer",
+  "description": "The deck is the graveyard: bury cards to strike above your cost, let bones crumble and rise again, and hunt the living who already carry rot or fear.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Grim Strike",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Withering Touch",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "Damage",
+            "parameters": [ 4 ]
+          },
+          {
+            "name": "Poison",
+            "parameters": [ 0, 4 ]
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Bone Guard",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Bone Spike",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Wither",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Corpse Explosion",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 8 ]
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Necrotic Touch",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "library", "exhaust", "random" ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Grave Frost",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Rattling Blow",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "discard", "hand", "choose" ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Blight",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Poison",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Life Drain",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Grave Shield",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 2, "library", "discard", "random" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Bone Wall",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 1, "hand", "Crumbling Skeleton" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Grave Chill",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "discard", "exhaust", "random" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Crumbling Skeleton",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Miasma",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "library", "discard", "random" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Bone Splinters",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 6 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Raise Dead",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "discard", "hand", "choose" ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 1, "hand", "Crumbling Skeleton" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Harvest",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "exhaust", "choose" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Skeletal Guard",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 2, "hand", "Crumbling Skeleton" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Dark Ritual",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "exhaust", "choose" ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Unearth",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 3, "library", "discard", "random" ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "discard", "hand", "choose" ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Embalm",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Plating",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "discard", "exhaust", "choose" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Death Coil",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Plague",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Spectral Strike",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Fester",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 6 ]
+            }
+          ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Carrion Feast",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Bleed"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Burn"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Septic Ward",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Lich's Ward",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 2, "library", "exhaust", "random" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Restless Dead",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "exhaust", "hand", "random" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Shroud of Decay",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Weakness",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Bone Cage",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Stun",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Army of the Dead",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 2, "hand", "Bone Spike" ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 2, "hand", "Crumbling Skeleton" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Reaper",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "OnCardExhausted",
+          "parameters": [ -1, 1, 0, 3, 0, "true" ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Reanimate",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "exhaust", "hand", "choose" ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Pestilent Aura",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ -1, 1, 0, 2, 0, "true" ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Plating",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Necrotic Infusion",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "exhaust", "choose" ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Soul Furnace",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 3, "library", "exhaust", "random" ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Bone Colossus",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 3.0 ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 2, "hand", "Crumbling Skeleton" ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Doom Ray",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 16 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 16 ]
+            }
+          ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "hand", "exhaust", "choose" ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Grim Harvest",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Energy",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "DrawCards",
+              "parameters": [ 1, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Deathless Guard",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Weakness"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Lord of Bones",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "AddCard",
+          "parameters": [ -1, 1, "hand", "Crumbling Skeleton" ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "exhaust", "discard", "choose" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Exhume",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "exhaust", "hand", "random" ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "discard", "hand", "choose" ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Wail of the Banshee",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 4 ]
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 3 ]
+            },
+            {
+              "name": "Weakness",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Vulnerable",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Endless Legion",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 1.0 ]
+            },
+            {
+              "name": "AddCard",
+              "parameters": [ 1, 1, "hand", "Crumbling Skeleton" ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Danse Macabre",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "OnCardExhausted",
+          "parameters": [ -1, 1, 0, 2, 0, "true" ],
+          "children": [
+            {
+              "name": "AddCard",
+              "parameters": [ 1, 1, "hand", "Bone Spike" ]
+            }
+          ]
+        },
+        {
+          "name": "OnCardExhausted",
+          "parameters": [ -1, 2, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "Energy",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    }
+  ]
+}

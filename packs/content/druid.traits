@@ -1,0 +1,206 @@
+{
+  "name": "Druid Traits",
+  "description": "Plant now, reap later: Energy, cards, strength and thorns that grow over the next turns, roots that hold the prey in place, and claws for whatever cannot get away.",
+  "traitGroups": [
+    {
+      "name": "Druid",
+      "description": "Focuses on the wild's patience: thorns that answer every blow, roots that hold whoever strikes, and growth that comes a little more each turn.",
+      "color": { "r": 0.420, "g": 0.620, "b": 0.300, "a": 1.0 },
+      "palette": { "primary": { "ground": "#6b9e4c", "lines": "#89b170" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Borrowed Fangs",
+          "icon": "Jaws",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 3, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Bleed",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Thornfruit",
+          "icon": "Stake",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Bleed",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Rooted Prey",
+          "icon": "Target",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1 ],
+              "children": [
+                {
+                  "name": "Immobile"
+                },
+                {
+                  "name": "Vulnerable",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Growth Rings",
+          "icon": "Strata",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Fortitude",
+              "parameters": [ 4, 1 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Deep Roots",
+          "icon": "Roots",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 3, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Grasping Undergrowth",
+          "icon": "BearTrap",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 3, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Immobile",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Early Bloom",
+          "icon": "Leaves",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Energy",
+              "parameters": [ 3, 1 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Compost",
+          "icon": "Sprout",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardExhausted",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Moonlit Paths",
+          "icon": "WinterMoon",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "MoveCard",
+              "parameters": [ 2, 1, "library", "hand", "choose" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

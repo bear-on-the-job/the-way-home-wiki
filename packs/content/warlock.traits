@@ -1,0 +1,243 @@
+{
+  "name": "Warlock Traits",
+  "description": "Power on credit: health paid now or in instalments buys blows, shields and Energy above their price, while Feeble and Frailty wither the foe for the whole fight and Poison and Bleeding finish it.",
+  "traitGroups": [
+    {
+      "name": "Warlock",
+      "description": "Focuses on the contract's small print: curses that stay, a patron who covers the debt, interest on every wound, and terms that make a spell cheaper for a little blood.",
+      "color": { "r": 0.690, "g": 0.314, "b": 0.541, "a": 1.0 },
+      "palette": { "primary": { "ground": "#8f3d6b", "lines": "#a56489" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Fine Print",
+          "icon": "Snake",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 3, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Lethargy",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Compound Interest",
+          "icon": "Heartbeat",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, -3, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Power",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Signed in Blood",
+          "icon": "VenomDagger",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 4, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ -1 ]
+                },
+                {
+                  "name": "Damage",
+                  "parameters": [ 5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Patron's Collateral",
+          "icon": "HeatWall",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, -1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Block",
+                  "parameters": [ 5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Curse Shelter",
+          "icon": "FlameShield",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Exploit",
+                  "parameters": [ 0 ],
+                  "children": [
+                    {
+                      "name": "Lethargy"
+                    },
+                    {
+                      "name": "Block",
+                      "parameters": [ 4 ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Debt Insurance",
+          "icon": "Scales",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, -4, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Loophole",
+          "icon": "Gust",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, -3, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Patron's Attention",
+          "icon": "Eye",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Energy",
+              "parameters": [ 3, 1 ]
+            },
+            {
+              "name": "DrawCards",
+              "parameters": [ 3, 1 ]
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 3, -2 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Terms of Service",
+          "icon": "Capacitor",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Cost",
+                  "parameters": [ -1 ]
+                },
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ -1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

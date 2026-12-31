@@ -1,0 +1,1227 @@
+{
+  "name": "Artificer",
+  "description": "Gadgets, spare parts and a bench that never stops humming: draw deep, upgrade the cards in your hand, and feed every spark of energy back into the machine.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Mallet Strike",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Nail Gun",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "Multi",
+            "parameters": [ 2 ],
+            "children": [
+              {
+                "name": "Damage",
+                "parameters": [ 3 ]
+              }
+            ]
+          },
+          {
+            "name": "DrawCards",
+            "parameters": [ 1, 1 ]
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "Ranged",
+            "parameters": [ 6, 0 ]
+          }
+        ]
+      },
+      {
+        "name": "Tin Shield",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Wrench Strike",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Rivet Gun",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 3 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Shock Coil",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Flamethrower",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 4, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Magnetic Grapple",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 7 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "discard", "hand", "choose" ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 5, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Recall Drone",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "self", "hand" ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 6, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Deploy Barrier",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.5, 0, 1 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Reinforced Plating",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Upgrade",
+          "parameters": [ 1, 1, "hand" ],
+          "children": [
+            {
+              "name": "Defense"
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Hotwire",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.25 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Ablative Layers",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Sensor Array",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Scrapyard Guard",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 1, "discard", "hand", "random" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Tinker",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Upgrade",
+          "parameters": [ 0, 1, "hand" ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Salvage",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, 2, "discard", "hand", "choose" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Disassemble",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "exhaust", "choose" ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Blueprint",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 3, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Calibrate",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Preserve",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Power Cell",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Deploy Turret",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "OnCardPlayed",
+          "parameters": [ 3, 3, 0, 3, 0, "true" ],
+          "children": [
+            {
+              "name": "Modifier"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 3 ]
+            }
+          ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Wind the Spring",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Preserve",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Field Test",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Upgrade",
+          "parameters": [ 1, 1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Scrap Cannon",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.25 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 2, "discard", "library", "random" ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Grenade",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 4 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 3 ]
+            }
+          ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 6, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Launch Drones",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 2, "hand", "Nail Gun" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 6, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Overload Pulse",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 8 ]
+            }
+          ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 5, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Shield Generator",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Block",
+          "parameters": [ 6, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Steam Vent",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Gearhead",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Preserve",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Tesla Coil",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Rummage",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "library", "choose" ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Repair",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Block",
+          "parameters": [ 4, 3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Flywheel",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "OnEnergyChanged",
+          "parameters": [ -1, -5, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "DrawCards",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Spare Parts",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 1, "hand", "library", "choose" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Prototype",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Upgrade",
+          "parameters": [ 0, 2, "hand" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Sentry Construct",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "OnCardDrawn",
+          "parameters": [ 3, 4, 0, 3, 0, "true" ],
+          "children": [
+            {
+              "name": "Modifier"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Orbital Laser",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 40 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 20 ]
+        },
+        {
+          "name": "Preserve",
+          "parameters": [ 0, -1 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 25, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow", "effect": "fire" }
+    },
+    {
+      "name": "Overdrive",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            },
+            {
+              "name": "DrawCards",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Mech Suit",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Block",
+          "parameters": [ 6, -1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 3 ]
+        }
+      ]
+    },
+    {
+      "name": "Assembly Line",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "Upgrade",
+          "parameters": [ 1, 1, "hand" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Perpetual Motion",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "OnEnergyChanged",
+          "parameters": [ -1, -4, 0, 2, 0, "true" ],
+          "children": [
+            {
+              "name": "Energy",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Master Artificer",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Upgrade",
+          "parameters": [ 0, -1, "hand" ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 2, "hand" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Reassemble",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "MoveCard",
+          "parameters": [ 0, -1, "discard", "library" ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "Upgrade",
+          "parameters": [ 0, 1, "hand" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Doomsday Device",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 12 ]
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Clockwork Legion",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Block",
+          "parameters": [ 10, 3 ]
+        },
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 5 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Grand Workshop",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 2, 1 ]
+        },
+        {
+          "name": "Upgrade",
+          "parameters": [ -1, 1, "hand" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    }
+  ]
+}

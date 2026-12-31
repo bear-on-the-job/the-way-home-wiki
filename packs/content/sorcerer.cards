@@ -1,0 +1,1385 @@
+{
+  "name": "Sorcerer",
+  "description": "Magic in the blood, not the book: spells that hit for a little or a lot, Energy and Power borrowed from the next turn, and Might, Power and fire that make every burst bigger.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Focus Strike",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Chaos Spark",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "Damage",
+            "parameters": [ 3, 8 ]
+          },
+          {
+            "name": "Might",
+            "parameters": [ 0, 1 ]
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "Ranged",
+            "parameters": [ 12, 0 ]
+          }
+        ]
+      },
+      {
+        "name": "Sorcerous Guard",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Chaos Orb",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 4, 22 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Wild Flame",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 1, 9 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Spark Shower",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 2, 6 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Flame Burst",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 5, 18 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Unbound Flare",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 4, 10 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Might"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 4, 10 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ],
+      "animation": { "effect": "fire" }
+    },
+    {
+      "name": "Chromatic Orb",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 3, 9 ]
+        },
+        {
+          "name": "Vulnerable",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ],
+      "animation": { "effect": "fire" }
+    },
+    {
+      "name": "Arc Flash",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 2, 8 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Might"
+            },
+            {
+              "name": "Stun",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 8, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Mana Shield",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Might"
+            },
+            {
+              "name": "Energy",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Innate Magic",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Innate"
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Wild Ward",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 1, 10 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Static Charge",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Flame Veil",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Glimmer Ward",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Barrier of Will",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Power"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Mana Surge",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, -1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Flaring Blood",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 1, -3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Sorcerous Vigor",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Kindled Spell",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Quickened Spell",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "library" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Cost",
+              "parameters": [ -1 ]
+            }
+          ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Raw Magic",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Lightning Lance",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 2, 24 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 10 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Cascade",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 2, 10 ]
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Elemental Adept",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 4, 10 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Vulnerable"
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 8 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ],
+      "animation": { "effect": "fire" }
+    },
+    {
+      "name": "Spreading Flames",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Burn"
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 5 ]
+            }
+          ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Searing Ray",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 10, 26 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, -1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ],
+      "animation": { "effect": "fire" }
+    },
+    {
+      "name": "Twin Spell",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 2, 6 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Chaos Shield",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, -1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Blink",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Speed",
+          "parameters": [ 1, 6 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Might"
+            },
+            {
+              "name": "DrawCards",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Backdraft",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Burn"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 6, 14 ]
+            }
+          ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Prismatic Ward",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "Slow",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "Stun",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Font of Magic",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "OnDamageDealt",
+          "parameters": [ 3, 15, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "Energy",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Wild Surge",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, -2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Sorcery Points",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, -1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Tides of Chaos",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Improve",
+          "parameters": [ 0, 3, "hand", "random" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 1, 12 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Heighten Spell",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "library" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Cost",
+              "parameters": [ 1 ]
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 6, 12 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Wild Magic Storm",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 4, 12 ]
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Meteor",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 14, 36 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Might"
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 12 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 10 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow", "effect": "fire" }
+    },
+    {
+      "name": "Annihilate",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Might"
+            },
+            {
+              "name": "Vulnerable",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 3.0 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Power"
+            },
+            {
+              "name": "Energy",
+              "parameters": [ 1, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 10 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Draconic Bloodline",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 8 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Spell Siphon",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Burn"
+            },
+            {
+              "name": "Power",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "Burn",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Metamagic",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "Power",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Energy",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Chaos Incarnate",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Might",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "OnDamageDealt",
+          "parameters": [ -1, 20, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "Might",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "OnDamageDealt",
+          "parameters": [ -1, 40, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "Energy",
+              "parameters": [ 1, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Supernova",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 16, 38 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Power"
+            },
+            {
+              "name": "Burn",
+              "parameters": [ 0, 15 ]
+            }
+          ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, -3 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow", "effect": "fire" }
+    },
+    {
+      "name": "Font of Chaos",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 10, 30 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 5 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 3 ]
+        }
+      ],
+      "animation": { "effect": "fire" }
+    },
+    {
+      "name": "Sorcerous Wellspring",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "OnDamageDealt",
+          "parameters": [ 3, 10, 0, 2, 0, "true" ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 4, 12 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    }
+  ]
+}

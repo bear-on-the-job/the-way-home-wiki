@@ -1,10 +1,10 @@
 {
   "name": "Knight Traits",
-  "description": "Plate, oath and lance: stand between the party and harm, answer every blow the shield meets, and break the line with one great charge.",
+  "description": "Plate, oath and shield: stand between the party and harm, carry the guard over from turn to turn, and throw its whole weight back at whoever struck it.",
   "traitGroups": [
     {
       "name": "Knight",
-      "description": "Focuses on holding the line: block, Fortitude and Protection that build through the fight and reach the allies beside you, blows answered at the attacker, and one foe challenged and pinned in place.",
+      "description": "Focuses on holding the line: Plating and Fortitude that build through the fight, guard that is kept for the next turn, blows answered with the force they came with, and one great charge.",
       "color": { "r": 0.604, "g": 0.647, "b": 0.694, "a": 1.0 },
       "palette": { "primary": { "ground": "#9aa5b1", "lines": "#aeb7c1" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
       "traits": [
@@ -22,7 +22,7 @@
                 },
                 {
                   "name": "Pierce",
-                  "parameters": [ 3 ]
+                  "parameters": [ 5 ]
                 }
               ]
             },
@@ -61,12 +61,12 @@
           "description": "",
           "modifiersData": [
             {
-              "name": "OnBlock",
-              "parameters": [ -1, 1 ],
+              "name": "OnDamageBlocked",
+              "parameters": [ -1, 15 ],
               "children": [
                 {
                   "name": "Damage",
-                  "parameters": [ 4 ]
+                  "parameters": [ 5 ]
                 }
               ]
             },
@@ -83,8 +83,8 @@
           "description": "",
           "modifiersData": [
             {
-              "name": "Protection",
-              "parameters": [ 0, 5 ]
+              "name": "Plating",
+              "parameters": [ 0, 6 ]
             },
             {
               "name": "Trait"
@@ -147,7 +147,7 @@
           "modifiersData": [
             {
               "name": "OnBlock",
-              "parameters": [ -1, 2 ],
+              "parameters": [ -1, 2, 0, 1, 0, "true" ],
               "children": [
                 {
                   "name": "DrawCards",
@@ -163,13 +163,13 @@
           "traitTypes": [ 3 ]
         },
         {
-          "name": "Ordered Advance",
+          "name": "Standing Watch",
           "icon": "Pennant",
           "description": "",
           "modifiersData": [
             {
-              "name": "Preserve",
-              "parameters": [ -1, 2 ]
+              "name": "PreserveBlock",
+              "parameters": [ -1, 8 ]
             },
             {
               "name": "Trait"

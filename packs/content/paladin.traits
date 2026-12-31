@@ -1,0 +1,277 @@
+{
+  "name": "Paladin Traits",
+  "description": "Stand under the ward and smite: while Protection holds, every blow does more, every guard answers and every oath pays; let it fall, and you are only a soldier with a heavy mace.",
+  "traitGroups": [
+    {
+      "name": "Paladin",
+      "description": "Focuses on the kept vow: the ward is up before the first blow, whoever strikes it is answered in light, and as long as it holds it gives a little back every turn.",
+      "color": { "r": 0.851, "g": 0.737, "b": 0.369, "a": 1.0 },
+      "palette": { "primary": { "ground": "#d9bc5e", "lines": "#e1c97e" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Witnessed Vow",
+          "icon": "Medal",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "WeaponDamage",
+                  "parameters": [ 0.5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Shards of Dawn",
+          "icon": "Horizon",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Damage",
+                  "parameters": [ 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Measured Judgment",
+          "icon": "Scales",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Enhance",
+                  "parameters": [ 0 ],
+                  "children": [
+                    {
+                      "name": "Protection"
+                    },
+                    {
+                      "name": "Damage",
+                      "parameters": [ 3 ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "First Vow",
+          "icon": "Pennant",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Protection",
+              "parameters": [ 0, 5 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Penitent's Shelter",
+          "icon": "Tower",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, -5, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Unspent Mercy",
+          "icon": "Heartbeat",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Enhance",
+              "parameters": [ -1 ],
+              "children": [
+                {
+                  "name": "Protection"
+                },
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Standing Vow",
+          "icon": "Banner",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Divine Health",
+          "icon": "Antidote",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Enhance",
+              "parameters": [ -1 ],
+              "children": [
+                {
+                  "name": "Poison"
+                },
+                {
+                  "name": "Cleanse",
+                  "parameters": [ 0, -1 ],
+                  "children": [
+                    {
+                      "name": "Poison"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Enhance",
+              "parameters": [ -1 ],
+              "children": [
+                {
+                  "name": "Bleed"
+                },
+                {
+                  "name": "Cleanse",
+                  "parameters": [ 0, -1 ],
+                  "children": [
+                    {
+                      "name": "Bleed"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Enhance",
+              "parameters": [ -1 ],
+              "children": [
+                {
+                  "name": "Burn"
+                },
+                {
+                  "name": "Cleanse",
+                  "parameters": [ 0, -1 ],
+                  "children": [
+                    {
+                      "name": "Burn"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Vigilant Squire",
+          "icon": "Visor",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Innate"
+                },
+                {
+                  "name": "Cost",
+                  "parameters": [ -1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

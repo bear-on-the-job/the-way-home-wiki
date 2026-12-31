@@ -1,0 +1,1310 @@
+{
+  "name": "Druid",
+  "description": "Plant now, reap later: Energy, cards, strength and thorns that grow over the next turns, roots that hold the prey in place, and claws for whatever cannot get away.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Oaken Strike",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Thorn Whip",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "Damage",
+            "parameters": [ 5 ]
+          },
+          {
+            "name": "Bleed",
+            "parameters": [ 0, 3 ]
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "Ranged",
+            "parameters": [ 6, 0 ]
+          }
+        ]
+      },
+      {
+        "name": "Barkguard",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Wolf Lunge",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Speed",
+          "parameters": [ 1, 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Grasping Vine",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Immobile",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Maul",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Pack Bite",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Immobile"
+            },
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 5 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Gore",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Bleed"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 7 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Briar Lash",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 3, 2 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Insect Swarm",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "Damage",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Bark Skin",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 2, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Talon Sweep",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Bleed"
+            },
+            {
+              "name": "Damage",
+              "parameters": [ 4 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Entangle",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Immobile",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Hibernate",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 1, 4 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, -1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Thornhide",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Mossbed",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 3, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Burrow",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Bear Hide",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Protection",
+          "parameters": [ 3, 1 ]
+        },
+        {
+          "name": "Vitality",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Raven Wings",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Speed",
+          "parameters": [ 3, 5 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Seedling",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 2, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Sharpen Claws",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Gather Herbs",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Cleanse",
+          "parameters": [ 0, 1 ],
+          "children": [
+            {
+              "name": "DamageOverTimeModifier"
+            }
+          ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Wolf Call",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AddCard",
+          "parameters": [ 0, 2, "hand", "Pack Bite" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Trample",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Immobile"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.5 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Rending Claws",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Bleed"
+            },
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Thirsting Roots",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "Immobile",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Bleed"
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Pack Hunt",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
+          "children": [
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Thorn Volley",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 2, 3 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Nature's Grasp",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Immobile",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Iron Bark",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 2, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Grove Ward",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 2, 1 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Thicket",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Heartwood",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 2, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Wild Growth",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Power",
+          "parameters": [ 1, 1 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 3, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Photosynthesis",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 3, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Regrowth",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 4, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Briar Coat",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "OnBlock",
+          "parameters": [ 3, 1 ],
+          "children": [
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Wolf Form",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "OnCardPlayed",
+          "parameters": [ 3, 1, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "Speed",
+          "parameters": [ 3, 3 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Alpha's Bite",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Bleed"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 3 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Wall of Thorns",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 5 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 3, 3 ]
+        },
+        {
+          "name": "Immobile",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Savage Pounce",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "Immobile",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Ancient Oak",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 3, 2 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 3, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "World Tree",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 3, 1 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 3, 1 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Shapeshifter",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "OnAttack",
+          "parameters": [ -1, 1, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "OnBlock",
+          "parameters": [ -1, 1, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Speed",
+          "parameters": [ -1, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Barbed Tendrils",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ -1, 1 ],
+          "children": [
+            {
+              "name": "Immobile"
+            },
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Gaia's Wrath",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 3, 4 ]
+        },
+        {
+          "name": "Immobile",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Avatar of the Wild",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 3, 2 ]
+        },
+        {
+          "name": "Fortitude",
+          "parameters": [ 3, 2 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Eternal Spring",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -1, 1 ]
+        },
+        {
+          "name": "AddCard",
+          "parameters": [ 1, 1, "hand", "Seedling" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    }
+  ]
+}

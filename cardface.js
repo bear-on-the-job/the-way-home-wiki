@@ -45,6 +45,27 @@ export function pipsSvg(n, color, size = 50) {
 
 const textSize = (text, sizes) => { const n = text.length; for (const [limit, size] of sizes) if (n <= limit) return size; return sizes[sizes.length - 1][1]; };
 
+/**
+ * How the rules fit their panel (#3635), as the game's text does (CardFaceLayout: its rules shrink from their size down to
+ * RULES_TEXT_MIN, 11.4, on lines 1.15 of it). A text keeps the size its length gives it when it fits `height` (the hairline
+ * under the panel is 4 px below); else it steps down to `least` on lines of `line`; then its lines close up to `tight`; and
+ * a text too long for that too goes on down to `floor`, past the game's least, since nothing of a card's text may be cut.
+ */
+export const RULES_FIT = { height: 102, line: 1.3, tight: 1.15, least: 11.4, floor: 8, step: 0.2, lineStep: 0.05 };
+
+/** The size and line of a rules text whose length gives it `size`; `heightOf(size, line)`: how tall it is laid out so. */
+export function fitRules(size, heightOf) {
+  const f = RULES_FIT, round = n => Math.round(n * 100) / 100, fits = (s, l) => heightOf(s, l) <= f.height + 0.01;
+  for (let s = size; s > f.least; s = round(s - f.step)) if (fits(s, f.line)) return { size: s, line: f.line };
+  for (let s = Math.min(size, f.least); s >= f.floor; s = round(s - f.step))
+    if (fits(s, f.tight)) {   // the largest size that fits at all, on the loosest lines it fits on
+      let line = f.line;
+      while (line > f.tight && !fits(s, line)) line = round(line - f.lineStep);
+      return { size: s, line };
+    }
+  return { size: f.floor, line: f.tight };
+}
+
 const CSS = fonts => `
 @font-face{font-family:"CF Kreon";src:url("${fonts}Kreon-400.ttf") format("truetype");font-weight:400}
 @font-face{font-family:"CF Kreon";src:url("${fonts}Kreon-700.ttf") format("truetype");font-weight:700}
@@ -63,7 +84,7 @@ const CSS = fonts => `
 .cf-card .cf-hair{position:absolute;height:1px;background:#e8e0d855;left:80px;right:16px}
 .cf-card .cf-side{position:absolute;left:10px;width:60px;display:flex;justify-content:center;z-index:4}
 .cf-card .cf-side .cf-glyph{width:24px;height:24px;color:#d8ccbe}
-.cf-card .cf-desc{position:absolute;left:82px;right:16px;top:320px;height:96px;color:#cfc3b6;overflow:hidden;line-height:1.3}
+.cf-card .cf-desc{position:absolute;left:82px;right:16px;top:320px;height:${RULES_FIT.height}px;color:#cfc3b6;overflow:hidden;line-height:${RULES_FIT.line}}
 .cf-card .cf-desc b{color:#f6efe3;font-weight:700}.cf-card .cf-desc .cf-effect+.cf-effect{margin-top:2px}
 .cf-card .cf-desc .cf-break{height:1px;background:#e8e0d855;margin:5px 0 4px}
 .cf-card .cf-range{position:absolute;right:16px;top:430px;font:10px Arial,sans-serif;letter-spacing:1px;color:#8f8278;text-transform:uppercase}
@@ -217,15 +238,62 @@ export function cardFaceHtml(face, { art = null, artUrl = null, badgeUrl = null 
  * <c>text</c>: unused since E3 (the face carries its range), kept for callers; <c>art</c>: a function from the card's art
  * resource to a URL (the card's own art is shown when it has one, else the sigil backdrop of its type and group).
  * <c>tooltip</c>: false to leave it off. The tooltip's text is the engine's own HTML (escaped text in colour spans).
+ * <c>artUrl</c> (#3516): the card's drawn picture, shown before either when it has one.
  */
-export function cardFace(face, text, { art = null, tooltip = true } = {}) {
+export function cardFace(face, text, { art = null, tooltip = true, artUrl = null } = {}) {
   installCardFaceStyle();
   const wrap = document.createElement('div');
   wrap.className = 'cf-wrap';
-  wrap.innerHTML = cardFaceHtml(face, { art }) + (tooltip && face.tooltip ? `<div class="cf-tips">${tooltipHtml(face.tooltip)}</div>` : '');
+  wrap.innerHTML = cardFaceHtml(face, { art, artUrl }) + (tooltip && face.tooltip ? `<div class="cf-tips">${tooltipHtml(face.tooltip)}</div>` : '');
+  fitCardRules(wrap);
   const img = wrap.querySelector('.cf-art img');
   if (img.dataset.backdrop) img.addEventListener('error', e => { e.target.src = e.target.dataset.backdrop; }, { once: true });
   return wrap;
+}
+
+const fitted = new Map();   // a rules text at its size -> its fit, measured in the face's own font
+let faceFonts = null;       // the font's loading, asked for once
+/** Whether Kreon is there to measure with; if not, `then` runs once it is. */
+function fontsReady(then) {
+  const both = ['400 12px "CF Kreon"', '700 12px "CF Kreon"'];
+  if (both.every(f => document.fonts.check(f))) return true;
+  faceFonts ??= Promise.all(both.map(f => document.fonts.load(f)));
+  faceFonts.then(then, () => { });   // no font file: the fallback's fit stands
+  return false;
+}
+
+/**
+ * Fits a card face's rules to their panel (fitRules), measured on a copy off the page, so the face may be in no document
+ * yet. A face made before its font has loaded is fitted to the fallback font and again once Kreon is there. A page that
+ * writes cardFaceHtml itself calls it on each .cf-card (or its wrap).
+ */
+export function fitCardRules(face) {
+  const desc = face.querySelector('.cf-desc');
+  if (!desc) return;
+  const size = parseFloat(desc.dataset.size ??= parseFloat(desc.style.fontSize));
+  const ready = fontsReady(() => fitCardRules(face));
+  const key = `${size}|${desc.innerHTML}`;
+  let fit = ready ? fitted.get(key) : null;
+  if (!fit) {
+    const host = document.createElement('div');
+    host.className = 'cf-wrap';
+    host.setAttribute('aria-hidden', 'true');
+    host.style.cssText = 'position:fixed;left:-9999px;top:0;visibility:hidden';
+    host.innerHTML = '<div class="cf-card"></div>';
+    const copy = desc.cloneNode(true);
+    copy.style.height = 'auto';
+    host.firstChild.append(copy);
+    document.body.append(host);
+    fit = fitRules(size, (s, l) => {
+      copy.style.fontSize = `${s}px`;
+      copy.style.lineHeight = l;
+      return copy.getBoundingClientRect().height;
+    });
+    host.remove();
+    if (ready) { if (fitted.size > 2000) fitted.clear(); fitted.set(key, fit); }
+  }
+  desc.style.fontSize = `${fit.size}px`;
+  desc.style.lineHeight = fit.line === RULES_FIT.line ? '' : fit.line;
 }
 
 /** A trait's icon (CardEngineApi.TraitIcon's "svg") as an inline element in the current colour, with a title. */

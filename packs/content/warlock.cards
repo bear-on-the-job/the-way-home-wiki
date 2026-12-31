@@ -1,0 +1,1452 @@
+{
+  "name": "Warlock",
+  "description": "Power on credit: health paid now or in instalments buys blows, shields and Energy above their price, while Feeble and Frailty wither the foe for the whole fight and Poison and Bleeding finish it.",
+  "cardPackage": {
+    "name": "Base",
+    "cards": [
+      {
+        "name": "Pact Strike",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "WeaponDamage",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "WeaponModifiers"
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "WeaponRange"
+          }
+        ]
+      },
+      {
+        "name": "Hex",
+        "description": "",
+        "count": 1,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "AdjustHealth",
+            "parameters": [ -1 ]
+          },
+          {
+            "name": "Damage",
+            "parameters": [ 3 ]
+          },
+          {
+            "name": "Poison",
+            "parameters": [ 0, 4 ]
+          },
+          {
+            "name": "Lethargy",
+            "parameters": [ 0, 1 ]
+          },
+          {
+            "name": "AttackCost",
+            "parameters": [ 1 ]
+          },
+          {
+            "name": "Ranged",
+            "parameters": [ 10, 0 ]
+          }
+        ]
+      },
+      {
+        "name": "Warding Pact",
+        "description": "",
+        "count": 3,
+        "rarity": "Common",
+        "modifiersData": [
+          {
+            "name": "EquipmentBlock",
+            "parameters": [ 1.0 ]
+          },
+          {
+            "name": "ShieldModifiers"
+          },
+          {
+            "name": "DefenseCost",
+            "parameters": [ 1 ]
+          }
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Eldritch Blast",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Lethargy"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 12, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Hex Needle",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Soul Tithe",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Grasp of Hadar",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Bloodletting",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Blood Hex",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Ray of Enfeeblement",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Patron's Shield",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.75 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 1, -1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Pact of Steel",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -1 ]
+        },
+        {
+          "name": "Power",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Curse of Weakness",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Weakness",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Hellish Rebuke",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 12 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ],
+      "animation": { "effect": "fire" }
+    },
+    {
+      "name": "Armor of Agathys",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 4 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Rending Ward",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Thirsting Ward",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Bleed"
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Dark Bargain",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -3 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Pact of the Chain",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, -1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Fiendish Vigor",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "Block",
+          "parameters": [ 8 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 1, -2 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Whispers",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -4 ]
+        },
+        {
+          "name": "MoveCard",
+          "parameters": [ 2, "library", "hand", "choose" ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Fell Insight",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Improve",
+          "parameters": [ 0, 1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Lethargy",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Pact Offering",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -1 ]
+        },
+        {
+          "name": "Might",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Hunger of Hadar",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Damage",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 3, 2 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Devour Soul",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.25 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "Power",
+              "parameters": [ 0, 2 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Witch Strike",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Lethargy"
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Frailty"
+            },
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Witchblight",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 10, 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Blood Curse",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -3 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Debt Collector",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 2, -1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Shadow Cloak",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 1, -2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Malediction",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -2 ]
+        },
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Frailty",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Fiendish Resilience",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Lethargy"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.75 ]
+            }
+          ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Hungering Dark",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Pact of the Tome",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Improve",
+          "parameters": [ 0, -1, "hand" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Cost",
+              "parameters": [ -1 ]
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ -2 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Agonizing Blast",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Improve",
+          "parameters": [ 0, 3, "library" ],
+          "children": [
+            {
+              "name": "Attack"
+            },
+            {
+              "name": "Exploit",
+              "parameters": [ 0 ],
+              "children": [
+                {
+                  "name": "Lethargy"
+                },
+                {
+                  "name": "Damage",
+                  "parameters": [ 6 ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Life Tap",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 2, -3 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Dark One's Blessing",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ 3, 1, 0, 2, 0, "true" ],
+          "children": [
+            {
+              "name": "Lethargy"
+            },
+            {
+              "name": "Block",
+              "parameters": [ 6 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Leeching Curse",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "OnModifierApplied",
+          "parameters": [ 3, 1, 0, 2, 0, "true" ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "AdjustHealth",
+              "parameters": [ 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Hurl Through Hell",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -3 ]
+        },
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 2.5 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Lethargy"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.5 ]
+            }
+          ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 10 ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Finger of Death",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "WeaponDamage",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Poison"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Bleed"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Lethargy"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Exploit",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Frailty"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Sickening Radiance",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -3 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "Bleed",
+          "parameters": [ 0, 6 ]
+        },
+        {
+          "name": "Lethargy",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 2 ]
+        },
+        {
+          "name": "Ranged",
+          "parameters": [ 15, 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Pact of the Fiend",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.5 ]
+        },
+        {
+          "name": "Might",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 1, 2 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 2, -1 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Soul Cage",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.0 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 5 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ 6 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 2 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Master of Hexes",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "OnHealthChanged",
+          "parameters": [ -1, -1, 0, 1, 0, "true" ],
+          "children": [
+            {
+              "name": "Poison",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 2 ]
+        }
+      ]
+    },
+    {
+      "name": "Blood Pact",
+      "description": "",
+      "rarity": "Rare",
+      "modifiersData": [
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -6 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Energy",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        }
+      ]
+    },
+    {
+      "name": "Damnation",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Multi",
+          "parameters": [ -1 ],
+          "children": [
+            {
+              "name": "AdjustHealth",
+              "parameters": [ -1 ]
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
+            },
+            {
+              "name": "Poison",
+              "parameters": [ 0, 2 ]
+            },
+            {
+              "name": "Lethargy",
+              "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "Frailty",
+              "parameters": [ 0, 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "WeaponModifiers"
+        },
+        {
+          "name": "AttackCost",
+          "parameters": [ 1 ]
+        },
+        {
+          "name": "WeaponRange"
+        }
+      ]
+    },
+    {
+      "name": "Patron's Embrace",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 2.5 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -4 ]
+        },
+        {
+          "name": "Poison",
+          "parameters": [ 0, 4 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 0 ]
+        }
+      ],
+      "animation": { "speed": "slow" }
+    },
+    {
+      "name": "Infernal Pact",
+      "description": "",
+      "rarity": "Epic",
+      "modifiersData": [
+        {
+          "name": "Energy",
+          "parameters": [ -1, 1 ]
+        },
+        {
+          "name": "DrawCards",
+          "parameters": [ -1, 1 ]
+        },
+        {
+          "name": "AdjustHealth",
+          "parameters": [ -1, -1 ]
+        },
+        {
+          "name": "Innate"
+        },
+        {
+          "name": "Exhaust"
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    }
+  ]
+}

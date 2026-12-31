@@ -1,0 +1,216 @@
+{
+  "name": "Cleric Traits",
+  "description": "Many small prayers that add up: every heal is a point or two, most of them reach the friends nearby, and each one feeds a light that shields the faithful and burns their enemies.",
+  "traitGroups": [
+    {
+      "name": "Cleric",
+      "description": "Focuses on mercy shared: strikes and guards that mend a little each turn, healing that turns into Power, Protection and Energy, and prayers kept ready for the moment they are needed.",
+      "color": { "r": 0.894, "g": 0.835, "b": 0.596, "a": 1.0 },
+      "palette": { "primary": { "ground": "#e4d598", "lines": "#e9ddad" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Tithe of Light",
+          "icon": "Blaze",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnAttack",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 1 ]
+                },
+                {
+                  "name": "Weakness",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Mercy's Edge",
+          "icon": "Cauterize",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, 6 ],
+              "children": [
+                {
+                  "name": "Power",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Unanswered Prayer",
+          "icon": "Trumpet",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 2 ],
+              "children": [
+                {
+                  "name": "Damage",
+                  "parameters": [ 4 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Sanctuary Bell",
+          "icon": "Bell",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, 4 ],
+              "children": [
+                {
+                  "name": "Protection",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Last Candle",
+          "icon": "Bonfire",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Cleanse",
+              "parameters": [ -1, 1 ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Gentle Hands",
+          "icon": "Bandage",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 2, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "AdjustHealth",
+                  "parameters": [ 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Daily Devotion",
+          "icon": "Banner",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnHealthChanged",
+              "parameters": [ -1, 5, 0, 3, 0, "false" ],
+              "children": [
+                {
+                  "name": "Energy",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Illuminated Script",
+          "icon": "Notes",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 3 ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Book of Offices",
+          "icon": "SpellBook",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 3, "library" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

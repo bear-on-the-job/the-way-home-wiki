@@ -1,0 +1,246 @@
+{
+  "name": "Spellblade Traits",
+  "description": "Steel and spell woven together: attacks that raise a ward, guards that strike back, actions that charge the next blow, and spells that carry the weapon's bite fifteen to twenty paces through a raised guard.",
+  "traitGroups": [
+    {
+      "name": "Spellblade",
+      "description": "Focuses on the weave: blows that leave a ward behind them, guards that store lightning for the next stroke, sigils spent on a strike from afar, and runes that carry the blade past arm's length and through a raised guard.",
+      "color": { "r": 0.333, "g": 0.420, "b": 0.749, "a": 1.0 },
+      "palette": { "primary": { "ground": "#556bbf", "lines": "#7789cc" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Runic Puncture",
+          "icon": "RuneStone",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 4, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Ranged",
+                  "parameters": [ 10, 0 ]
+                },
+                {
+                  "name": "Damage",
+                  "parameters": [ 3 ]
+                },
+                {
+                  "name": "Pierce",
+                  "parameters": [ 5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Building Charge",
+          "icon": "Static",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnAttack",
+              "parameters": [ -1, 2, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Damage",
+                  "parameters": [ 8 ]
+                },
+                {
+                  "name": "Stun",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Spent Sigil",
+          "icon": "FlameSword",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "WeaponDamage",
+                  "parameters": [ 1.0 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Balanced Guard",
+          "icon": "Scales",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 1, 0, 2, 0, "true" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Block",
+                  "parameters": [ 6 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Ward in the Hilt",
+          "icon": "BoltShield",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 5, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "EquipmentBlock",
+                  "parameters": [ 0.5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Sheathed Lightning",
+          "icon": "LightningRod",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Might",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Thread the Needle",
+          "icon": "Kindling",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 2, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Patient Rune",
+          "icon": "Hibernation",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 3, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Retain",
+                  "parameters": [ 0, 1, "self" ]
+                },
+                {
+                  "name": "WeaponDamage",
+                  "parameters": [ 0.5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Duelist's Grimoire",
+          "icon": "SpellBook",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnBlock",
+              "parameters": [ -1, 2, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "AddCard",
+                  "parameters": [ 1, 1, "hand", "Cantrip" ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

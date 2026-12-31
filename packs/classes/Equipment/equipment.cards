@@ -137,10 +137,6 @@
             },
             {
               "name": "WeaponRange"
-            },
-            {
-              "name": "Stun",
-              "parameters": [ 0, 1 ]
             }
           ]
         },
@@ -166,92 +162,9 @@
                 },
                 {
                   "name": "Might",
-                  "parameters": [ 0, 5 ]
+                  "parameters": [ 0, 1 ]
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Necklace",
-      "cards": [
-        {
-          "name": "Amulet Blast",
-          "description": "",
-          "rarity": "Common",
-          "modifiersData": [
-            {
-              "name": "AttackCost",
-              "parameters": [ 0 ]
-            },
-            {
-              "name": "Damage",
-              "parameters": [ 1 ]
-            },
-            {
-              "name": "AreaOfEffect",
-              "parameters": [ 10 ]
-            },
-            {
-              "name": "Ranged",
-              "parameters": [ 10 ]
-            },
-            {
-              "name": "Exhaust"
-            }
-          ]
-        },
-        {
-          "name": "Psychic Dagger",
-          "description": "",
-          "rarity": "Common",
-          "modifiersData": [
-            {
-              "name": "AttackCost",
-              "parameters": [ 0 ]
-            },
-            {
-              "name": "Damage",
-              "parameters": [ 5 ]
-            },
-            {
-              "name": "Ranged",
-              "parameters": [ 15 ]
-            },
-            {
-              "name": "Exhaust"
-            }
-          ]
-        },
-        {
-          "name": "Clockwork Bomb",
-          "description": "",
-          "rarity": "Common",
-          "modifiersData": [
-            {
-              "name": "AttackCost",
-              "parameters": [ 0 ]
-            },
-            {
-              "name": "Damage",
-              "parameters": [ 20 ]
-            },
-            {
-              "name": "Burn",
-              "parameters": [ 0, 10 ]
-            },
-            {
-              "name": "AreaOfEffect",
-              "parameters": [ 20 ]
-            },
-            {
-              "name": "Ranged",
-              "parameters": [ 10 ]
-            },
-            {
-              "name": "Exhaust"
             }
           ]
         }

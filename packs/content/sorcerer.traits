@@ -1,0 +1,225 @@
+{
+  "name": "Sorcerer Traits",
+  "description": "Magic in the blood, not the book: spells that hit for a little or a lot, Energy and Power borrowed from the next turn, and Might, Power and fire that make every burst bigger.",
+  "traitGroups": [
+    {
+      "name": "Sorcerer",
+      "description": "Focuses on magic in the blood: power that turns into might and scales, sparks that fly with every blow, and Energy that comes faster than the hand can hold it.",
+      "color": { "r": 0.820, "g": 0.420, "b": 0.220, "a": 1.0 },
+      "palette": { "primary": { "ground": "#d16b38", "lines": "#da8960" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Forked Fate",
+          "icon": "SwiftBolt",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnDamageDealt",
+              "parameters": [ -1, 10, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Damage",
+                  "parameters": [ 2, 10 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Surging Blood",
+          "icon": "Surge",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Power"
+                },
+                {
+                  "name": "Might",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Fire in the Blood",
+          "icon": "Fireball",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Burn"
+                },
+                {
+                  "name": "Power",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Static Mantle",
+          "icon": "Static",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnDamageDealt",
+              "parameters": [ -1, 15, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Block",
+                  "parameters": [ 6 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Scalding Wards",
+          "icon": "FlameShield",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "Burn",
+                  "parameters": [ 0, 2 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Draconic Resilience",
+          "icon": "Scales",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Enhance",
+              "parameters": [ -1 ],
+              "children": [
+                {
+                  "name": "Power"
+                },
+                {
+                  "name": "Block",
+                  "parameters": [ 5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Lucky Misfire",
+          "icon": "Conduit",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnDamageDealt",
+              "parameters": [ -1, 20, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Echoing Spark",
+          "icon": "LightningRod",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardPlayed",
+              "parameters": [ -1, 2, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Action"
+                },
+                {
+                  "name": "Energy",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Instinctive Casting",
+          "icon": "Kindling",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Energy",
+              "parameters": [ -1, 1 ]
+            },
+            {
+              "name": "MoveCard",
+              "parameters": [ -1, 1, "hand", "discard", "random" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

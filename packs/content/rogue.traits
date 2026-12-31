@@ -1,0 +1,236 @@
+{
+  "name": "Rogue Traits",
+  "description": "Quick hands and dirty tricks: cheap cuts, cards that pay when they are thrown away, a purse lifted now and then, and gone before the answer lands.",
+  "traitGroups": [
+    {
+      "name": "Rogue",
+      "description": "Focuses on the busy hand: whatever is thrown away cuts, shields or pays, every small wound opens the next one, and one clean escape is always kept ready.",
+      "color": { "r": 0.420, "g": 0.384, "b": 0.475, "a": 1.0 },
+      "palette": { "primary": { "ground": "#6b6279", "lines": "#898194" }, "dark": { "ground": "#1e1e20", "lines": "#3f3f41" }, "light": { "ground": "#ededeb", "lines": "#c8c8c5" } },
+      "traits": [
+        {
+          "name": "Knife in the Fold",
+          "icon": "VenomDagger",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardDiscarded",
+              "parameters": [ -1, 1, 0, 3, 0, "true" ],
+              "children": [
+                {
+                  "name": "Damage",
+                  "parameters": [ 5 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Loaded Sleeve",
+          "icon": "Fangs",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "Improve",
+              "parameters": [ 0, 2, "library" ],
+              "children": [
+                {
+                  "name": "Attack"
+                },
+                {
+                  "name": "Innate"
+                },
+                {
+                  "name": "Damage",
+                  "parameters": [ 4 ]
+                },
+                {
+                  "name": "Bleed",
+                  "parameters": [ 0, 3 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Cruel Improvisation",
+          "icon": "VenomEye",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Bleed"
+                },
+                {
+                  "name": "Vulnerable",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 1 ]
+        },
+        {
+          "name": "Cloak Full of Lies",
+          "icon": "Snake",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardDiscarded",
+              "parameters": [ -1, 1, 0, 2, 0, "true" ],
+              "children": [
+                {
+                  "name": "Block",
+                  "parameters": [ 6 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Blood in the Eye",
+          "icon": "Eye",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnModifierApplied",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "Bleed"
+                },
+                {
+                  "name": "Weakness",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "Escape Artist",
+          "icon": "Antidote",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardDiscarded",
+              "parameters": [ -1, 4, 0, 1, 0, "false" ],
+              "children": [
+                {
+                  "name": "Invulnerable",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 2 ]
+        },
+        {
+          "name": "False Bottom",
+          "icon": "Gust",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "DrawCards",
+              "parameters": [ -1, 1 ]
+            },
+            {
+              "name": "MoveCard",
+              "parameters": [ -1, 1, "hand", "discard", "choose" ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Second Pocket",
+          "icon": "Shout",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnCardDiscarded",
+              "parameters": [ -1, 1, 0, 1, 0, "true" ],
+              "children": [
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        },
+        {
+          "name": "Sticky Fingers",
+          "icon": "Rage",
+          "description": "",
+          "modifiersData": [
+            {
+              "name": "OnAttack",
+              "parameters": [ -1, 1, 0, 3, 0, "false" ],
+              "children": [
+                {
+                  "name": "AdjustGold",
+                  "parameters": [ 2 ]
+                }
+              ]
+            },
+            {
+              "name": "OnAttack",
+              "parameters": [ -1, 1, 0, 3, 0, "false" ],
+              "children": [
+                {
+                  "name": "DrawCards",
+                  "parameters": [ 1, 1 ]
+                }
+              ]
+            },
+            {
+              "name": "Trait"
+            }
+          ],
+          "imageData": { "resourceName": null },
+          "traitTypes": [ 3 ]
+        }
+      ]
+    }
+  ]
+}

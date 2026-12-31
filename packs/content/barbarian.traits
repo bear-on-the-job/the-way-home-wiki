@@ -70,7 +70,8 @@
                   "parameters": [ 0 ],
                   "children": [
                     {
-                      "name": "Vulnerable"
+                      "name": "Weakness",
+                      "parameters": [ 0, 0 ]
                     },
                     {
                       "name": "WeaponDamage",
@@ -216,7 +217,7 @@
           "modifiersData": [
             {
               "name": "MoveCard",
-              "parameters": [ -1, 1, "exhaust", "hand", "choose" ]
+              "parameters": [ -1, 1, "exhaust", "library", "random" ]
             },
             {
               "name": "Trait"

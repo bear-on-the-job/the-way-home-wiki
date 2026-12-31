@@ -1,19 +1,75 @@
 {
- "commit": "3478a1bf0057c05c68952ec18f692ec69ed3770b",
- "built": "2026-12-16T20:09:38Z",
+ "commit": "4cb889d915ce8d5b7391c40998b10c14cce9309c",
+ "built": "2026-12-31T10:25:26Z",
  "files": [
+  {
+   "path": "packs/content/alchemist.cards",
+   "source": "Assets/StreamingAssets/Content/alchemist.cards",
+   "sha256": "08db890d91652119e21676e6af6024ad17787cef6e3fb2b4db27c5e8442a30f1",
+   "bytes": 30613,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/alchemist.traits",
+   "source": "Assets/StreamingAssets/Content/alchemist.traits",
+   "sha256": "79eb96c63dd09e70666f38a28f04e9680eb67f96e2ea083f429169d9083e9513",
+   "bytes": 6654,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/artificer.cards",
+   "source": "Assets/StreamingAssets/Content/artificer.cards",
+   "sha256": "b34b7c343bbd44f7d791c2754acf96253bb93d8c16e669a6d2d55ced3a186815",
+   "bytes": 25050,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/artificer.traits",
+   "source": "Assets/StreamingAssets/Content/artificer.traits",
+   "sha256": "4c6d4700837eec67d6cb4748683cd2c12b8c5deb2df1ed3c495d832b759aba52",
+   "bytes": 6142,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/assassin.cards",
+   "source": "Assets/StreamingAssets/Content/assassin.cards",
+   "sha256": "6901f9c66a6093cca40b447fd77d5aa0d4ae381e4fd8658389dd78c52c45d88d",
+   "bytes": 28909,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/assassin.traits",
+   "source": "Assets/StreamingAssets/Content/assassin.traits",
+   "sha256": "454aedb4e5b4a1d6ce0e3b6b29aec77f09492a222d78baf34d57bec2fcff9feb",
+   "bytes": 6713,
+   "role": "shipped"
+  },
   {
    "path": "packs/content/barbarian.cards",
    "source": "Assets/StreamingAssets/Content/barbarian.cards",
-   "sha256": "b890c3fc8e37d6bfc27db954ce1c707ae8eab254504e35de0f89f5ad04f9ba0a",
-   "bytes": 29879,
+   "sha256": "0647af17b5b38a2016e12822fdad9d44dbe0afdb9f94e70c5ff19a0207844c27",
+   "bytes": 29927,
    "role": "shipped"
   },
   {
    "path": "packs/content/barbarian.traits",
    "source": "Assets/StreamingAssets/Content/barbarian.traits",
-   "sha256": "15f4be98567c91828262afdc744f9a31b07ce39f202254944a5cdb8867fbcf72",
-   "bytes": 5986,
+   "sha256": "d4f7a5d65a2b6083bf1ff1e4f51708ad8c700fc79c5f707e7942ff9836f2c752",
+   "bytes": 6033,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/bard.cards",
+   "source": "Assets/StreamingAssets/Content/bard.cards",
+   "sha256": "848b0842f63c448e65ea896de42c1ad4a82cd27b9942e99b5fbc5faf2fa0e386",
+   "bytes": 27598,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/bard.traits",
+   "source": "Assets/StreamingAssets/Content/bard.traits",
+   "sha256": "461e75dd9ef67ccc330c731414e3b91dee2043ff4a670718321f5f4aeec0155d",
+   "bytes": 6085,
    "role": "shipped"
   },
   {
@@ -31,276 +87,227 @@
    "role": "shipped"
   },
   {
+   "path": "packs/content/cleric.cards",
+   "source": "Assets/StreamingAssets/Content/cleric.cards",
+   "sha256": "40a2de128920cdc01b5e48a9184c561e124eb97ee1bed4347c80fd318fbde8e8",
+   "bytes": 26730,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/cleric.traits",
+   "source": "Assets/StreamingAssets/Content/cleric.traits",
+   "sha256": "99eef3251b6e28e898edb23dc7bf5df647bfaf9997d4ad6450ea58d0d4704cac",
+   "bytes": 5946,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/druid.cards",
+   "source": "Assets/StreamingAssets/Content/druid.cards",
+   "sha256": "82790dc811d306e36a4d37d032155eade71600ee9dbdba474e8d93f54b80fa94",
+   "bytes": 26483,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/druid.traits",
+   "source": "Assets/StreamingAssets/Content/druid.traits",
+   "sha256": "226cbfd822ec945b8ff38415225a2db901bfc483041650419e76836af7107785",
+   "bytes": 5582,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/equipment.cards",
+   "source": "Assets/StreamingAssets/Content/equipment.cards",
+   "sha256": "6814d8eb5ef500635272ea882e25269661459e8d3d42af6e690f4a0abf77e121",
+   "bytes": 3841,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/fighter.cards",
+   "source": "Assets/StreamingAssets/Content/fighter.cards",
+   "sha256": "6e7db945db0cd14ac8320e5fa6d7a775e89a4601af9075a4ca32f63b53aff190",
+   "bytes": 27903,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/fighter.traits",
+   "source": "Assets/StreamingAssets/Content/fighter.traits",
+   "sha256": "eaa812251043b8fa5a7fa4c89926237a9ac97cf3ceb4af707c5c2c836970d2fa",
+   "bytes": 6529,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/illusionist.cards",
+   "source": "Assets/StreamingAssets/Content/illusionist.cards",
+   "sha256": "f8301fa6a0495d37f5187c682e4f6babe688fa404795f682723e809e3c63a09f",
+   "bytes": 27826,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/illusionist.traits",
+   "source": "Assets/StreamingAssets/Content/illusionist.traits",
+   "sha256": "a7f55fc3f47b5a956894aec71a0942d8f2cdad2a0eeb684fef6096e31a8daaff",
+   "bytes": 5794,
+   "role": "shipped"
+  },
+  {
    "path": "packs/content/knight.cards",
    "source": "Assets/StreamingAssets/Content/knight.cards",
-   "sha256": "0be21bedd95d8db3beac803937e3416b1fc62a4368b7ebe136b0d13e739eac5f",
-   "bytes": 24722,
+   "sha256": "9166f49b78dfffb79ed16220e43389e29655d8e08887f191325046da1ee8d443",
+   "bytes": 26870,
    "role": "shipped"
   },
   {
    "path": "packs/content/knight.traits",
    "source": "Assets/StreamingAssets/Content/knight.traits",
-   "sha256": "c462043bce2edf584699d23b0d6d20116efcac75ade72e5dc06105088249f9e1",
-   "bytes": 5717,
+   "sha256": "89d11f463e814ef0b381fd9c28d3b54403a4e6939b8d90b7c8e3f2f10d8d88fc",
+   "bytes": 5749,
    "role": "shipped"
   },
   {
-   "path": "packs/classes/Alchemist/alchemist.cards",
-   "source": "Docs/Classes/Alchemist/alchemist.cards",
-   "sha256": "bf25f96d0ae3b00a8fe7bd7818b157fe0835c8267422b3e2f4b3e69a91bf4dd6",
-   "bytes": 28474,
-   "role": "parked"
+   "path": "packs/content/monk.cards",
+   "source": "Assets/StreamingAssets/Content/monk.cards",
+   "sha256": "4fdae1e42451c5ab124a66f025c8b9d19d80e979758f132958291ee6d817f160",
+   "bytes": 29677,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Alchemist/alchemist.traits",
-   "source": "Docs/Classes/Alchemist/alchemist.traits",
-   "sha256": "6394886f7883a6543d27605cbf61c4296fb2067c2c2566285f28e08d04daed15",
-   "bytes": 6569,
-   "role": "parked"
+   "path": "packs/content/monk.traits",
+   "source": "Assets/StreamingAssets/Content/monk.traits",
+   "sha256": "f96302c99c3ecd37ba7d33679f897d9b3ac07b6fac2992ffa8359449af4fd8bd",
+   "bytes": 6980,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Artificer/artificer.cards",
-   "source": "Docs/Classes/Artificer/artificer.cards",
-   "sha256": "ec5ddcd83ab9c8a0e260089eabdfef5d45b08dd26e87f7ecd89ba3c4181bdbef",
-   "bytes": 25121,
-   "role": "parked"
+   "path": "packs/content/necromancer.cards",
+   "source": "Assets/StreamingAssets/Content/necromancer.cards",
+   "sha256": "101f940ecd29bd5c7e5f960ce3de6fd454436d9d7d5cf9614337175a402bac25",
+   "bytes": 29711,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Artificer/artificer.traits",
-   "source": "Docs/Classes/Artificer/artificer.traits",
-   "sha256": "47017ed3e9d64494c7aee989e458c797d5fbea0415147ab2a21d2dab9013cf22",
-   "bytes": 6205,
-   "role": "parked"
+   "path": "packs/content/necromancer.traits",
+   "source": "Assets/StreamingAssets/Content/necromancer.traits",
+   "sha256": "9499853aa2a4472f7f6fe3f0e2a36e3bb861e1178efe5b200ed2de0dc310575c",
+   "bytes": 6810,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Assassin/assassin.cards",
-   "source": "Docs/Classes/Assassin/assassin.cards",
-   "sha256": "b0bd51ab7a0ec0db927a5094eb5ce54b4aa5cd2bdc41a9c779f44647ae7a8474",
-   "bytes": 26015,
-   "role": "parked"
+   "path": "packs/content/paladin.cards",
+   "source": "Assets/StreamingAssets/Content/paladin.cards",
+   "sha256": "4f942a5b3d12ee37b0a4d4d730cea32c90a9b301d7f0cb1233473b95920287ff",
+   "bytes": 32508,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Assassin/assassin.traits",
-   "source": "Docs/Classes/Assassin/assassin.traits",
-   "sha256": "a171aa2b3bacdb1b6151be13856f2cbc058e6a181024dbd5f5a7852f22d95b74",
-   "bytes": 6701,
-   "role": "parked"
+   "path": "packs/content/paladin.traits",
+   "source": "Assets/StreamingAssets/Content/paladin.traits",
+   "sha256": "b745ce0719d0a4e751eee5b0a9279008461fab102b073b706030f790a501d1dc",
+   "bytes": 7487,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Bard/bard.cards",
-   "source": "Docs/Classes/Bard/bard.cards",
-   "sha256": "f4d79ebf9bec735148912d40084b7967dfd0aa83edbe0f7dcce4c589ad23cbaf",
-   "bytes": 25100,
-   "role": "parked"
+   "path": "packs/content/ranger.cards",
+   "source": "Assets/StreamingAssets/Content/ranger.cards",
+   "sha256": "86f749c8cd3a6c9925325d762b38003c2f84167145c0130ed738f60f489c8f92",
+   "bytes": 28303,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Bard/bard.traits",
-   "source": "Docs/Classes/Bard/bard.traits",
-   "sha256": "3b150c633e142931e29ea5751ddaa92ed5b4f00881c2b23ccc30c0b54f6ffe5a",
-   "bytes": 6046,
-   "role": "parked"
+   "path": "packs/content/ranger.traits",
+   "source": "Assets/StreamingAssets/Content/ranger.traits",
+   "sha256": "6c3aee71d9c71d9a21d27b4564c35f14466f0b317a56859d87c4934c6d3ca119",
+   "bytes": 6448,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Cleric/cleric.cards",
-   "source": "Docs/Classes/Cleric/cleric.cards",
-   "sha256": "288eb49eb4121348486016211a5aa6c3a14c0a067e314cb025923e526047fce1",
-   "bytes": 26357,
-   "role": "parked"
+   "path": "packs/content/rogue.cards",
+   "source": "Assets/StreamingAssets/Content/rogue.cards",
+   "sha256": "12fbd6cf80f800f8d0c921ab404b6ff1d0491222dcae3691634a97a4cf4f497d",
+   "bytes": 27653,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Cleric/cleric.traits",
-   "source": "Docs/Classes/Cleric/cleric.traits",
-   "sha256": "4af807aa930e9bcba27ba260d41f8a79d6aca9d17415dac6f008cbbb8503c950",
-   "bytes": 5963,
-   "role": "parked"
+   "path": "packs/content/rogue.traits",
+   "source": "Assets/StreamingAssets/Content/rogue.traits",
+   "sha256": "0a8a25b06ba7230430b00cc099fd1f3d84fea5e0acee873f3a89dbadcebf88ac",
+   "bytes": 6517,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Druid/druid.cards",
-   "source": "Docs/Classes/Druid/druid.cards",
-   "sha256": "b7299b7a2bc5bec2d907bec3cba56790a58057a7dd180afd8233c64a9099b491",
-   "bytes": 26892,
-   "role": "parked"
+   "path": "packs/content/shaman.cards",
+   "source": "Assets/StreamingAssets/Content/shaman.cards",
+   "sha256": "9942bdfa779b6be9ab40898c4612e3221330a5517c0bf41b720812bf059ef8f9",
+   "bytes": 28870,
+   "role": "shipped"
   },
   {
-   "path": "packs/classes/Druid/druid.traits",
-   "source": "Docs/Classes/Druid/druid.traits",
-   "sha256": "7688f7658d292d803cbb416b0341f160f3a2eec41d8bbcfebcb1360bb783affc",
-   "bytes": 6031,
-   "role": "parked"
+   "path": "packs/content/shaman.traits",
+   "source": "Assets/StreamingAssets/Content/shaman.traits",
+   "sha256": "9d158299e1c6d276bb3bde2c625b51e3d4d02e599b3193e913587cb856aefda0",
+   "bytes": 6484,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/sorcerer.cards",
+   "source": "Assets/StreamingAssets/Content/sorcerer.cards",
+   "sha256": "0e6e56bf75fb32ad3915943a15a3924eab713fa76f59a08714d0aa8165b605bb",
+   "bytes": 28365,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/sorcerer.traits",
+   "source": "Assets/StreamingAssets/Content/sorcerer.traits",
+   "sha256": "24af29222baa1ba35566f15bf0bf70db8d21e5accc069f3437c43c050e6dbc5e",
+   "bytes": 6206,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/spellblade.cards",
+   "source": "Assets/StreamingAssets/Content/spellblade.cards",
+   "sha256": "bad2632c78f25c7f39462024d084004b582d831595cf5f9b7b4d0a7df73a269d",
+   "bytes": 30385,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/spellblade.traits",
+   "source": "Assets/StreamingAssets/Content/spellblade.traits",
+   "sha256": "8b6a339f694a2eda3da17874b8a7d5f94b5b36676127887e7e0368ed15fc250d",
+   "bytes": 6909,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/warlock.cards",
+   "source": "Assets/StreamingAssets/Content/warlock.cards",
+   "sha256": "7354d6f947615a140f909f8601f417fef9712cb887bff552211f749ebda41c42",
+   "bytes": 29949,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/warlock.traits",
+   "source": "Assets/StreamingAssets/Content/warlock.traits",
+   "sha256": "41bc66561f14ce118013c21970c30a8afbaf02051dc8662ab27852e7a7427dd3",
+   "bytes": 6723,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/wizard.cards",
+   "source": "Assets/StreamingAssets/Content/wizard.cards",
+   "sha256": "ed0754d0bbb35531cc78212b0b9dccc243a28252d40965f506d95a027be55eee",
+   "bytes": 27152,
+   "role": "shipped"
+  },
+  {
+   "path": "packs/content/wizard.traits",
+   "source": "Assets/StreamingAssets/Content/wizard.traits",
+   "sha256": "acec1d9b96416d871442b0143ed2cd23deccf4ec91dfa02b5efdb2c2cd8fb27d",
+   "bytes": 6422,
+   "role": "shipped"
   },
   {
    "path": "packs/classes/Equipment/equipment.cards",
    "source": "Docs/Classes/Equipment/equipment.cards",
-   "sha256": "9778e66437f3d3a6f2aa714782de657444c6710e8c92562e57485f84e49ad344",
-   "bytes": 5821,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Fighter/fighter.cards",
-   "source": "Docs/Classes/Fighter/fighter.cards",
-   "sha256": "596a96a9fb6dbfdc7d91d5deb0ad27fea59206a9831436c9167a245b237d9cc5",
-   "bytes": 27907,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Fighter/fighter.traits",
-   "source": "Docs/Classes/Fighter/fighter.traits",
-   "sha256": "10bb48cd32bb4737b54ded6bf6006cc39c19406a6efbfae95ac1042040fc4078",
-   "bytes": 6529,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Illusionist/illusionist.cards",
-   "source": "Docs/Classes/Illusionist/illusionist.cards",
-   "sha256": "4c914ac91409871703d374a592365320c5eee614cacfd5fe6d7a05ad9fb060f2",
-   "bytes": 26750,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Illusionist/illusionist.traits",
-   "source": "Docs/Classes/Illusionist/illusionist.traits",
-   "sha256": "b3d1878c22c168b2a11fb9d668cb978517b7d1878e3920aeadc2df9772a90356",
-   "bytes": 6000,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Monk/monk.cards",
-   "source": "Docs/Classes/Monk/monk.cards",
-   "sha256": "4cc8be6b868a6a677012b67aba41df44a110457ed1b0038e6e47860e856039c9",
-   "bytes": 27713,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Monk/monk.traits",
-   "source": "Docs/Classes/Monk/monk.traits",
-   "sha256": "403fde5e2d0c1c7878f158626c4899144663cf57e381cc73eccc0ab0d54b4f78",
-   "bytes": 6093,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Necromancer/necromancer.cards",
-   "source": "Docs/Classes/Necromancer/necromancer.cards",
-   "sha256": "efb922fb5699e36f32be533c58f786dfdfbb2d396f0ae4ab5bdf0e99f73bd090",
-   "bytes": 29776,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Necromancer/necromancer.traits",
-   "source": "Docs/Classes/Necromancer/necromancer.traits",
-   "sha256": "770c4a68b84d96ce9d0e62eb498fa520728277fe76f3a272461f80518f3fcc44",
-   "bytes": 6414,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Paladin/paladin.cards",
-   "source": "Docs/Classes/Paladin/paladin.cards",
-   "sha256": "14cba5d289520971ee279695550e6576f2fb819e5a2331688483b9596e83e66e",
-   "bytes": 30228,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Paladin/paladin.traits",
-   "source": "Docs/Classes/Paladin/paladin.traits",
-   "sha256": "cf06ad049cb1899dccd744b99f7768b8762daaafcf8eaa0c2e3e46c6df44b5fb",
-   "bytes": 6960,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Ranger/ranger.cards",
-   "source": "Docs/Classes/Ranger/ranger.cards",
-   "sha256": "1460c24f8ea8fa0c984889bc84a4ccdaba54ed221cfe454523ac90f462fc26db",
-   "bytes": 27240,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Ranger/ranger.traits",
-   "source": "Docs/Classes/Ranger/ranger.traits",
-   "sha256": "c2a9852e044fd330a512c646a17b275fa1466457ee4ca591331e310780ae34f7",
-   "bytes": 5842,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Rogue/rogue.cards",
-   "source": "Docs/Classes/Rogue/rogue.cards",
-   "sha256": "aa6f00e7d49508333036cd15e3e5f58d389b0e3f1bc0f803a8188dc4b8e89a4b",
-   "bytes": 26693,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Rogue/rogue.traits",
-   "source": "Docs/Classes/Rogue/rogue.traits",
-   "sha256": "e8dfb7aa9a507f5814970080cf660f0af917c0d61fa02517a2af65cae4e9b3d4",
-   "bytes": 6136,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Shaman/shaman.cards",
-   "source": "Docs/Classes/Shaman/shaman.cards",
-   "sha256": "fadd621c746f4bdf72ccd6243a323b54ffb0a912317b802be31ec60f3cd3eb3d",
-   "bytes": 27186,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Shaman/shaman.traits",
-   "source": "Docs/Classes/Shaman/shaman.traits",
-   "sha256": "8259865667c9f68b479986e122bf9b36feb0eb4ba01c2433358ca884ac2b7e17",
-   "bytes": 6125,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Sorcerer/sorcerer.cards",
-   "source": "Docs/Classes/Sorcerer/sorcerer.cards",
-   "sha256": "47b5c257c85a0f723af487a1613b34b479f7497b00a900e852b0ab8382c44507",
-   "bytes": 27377,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Sorcerer/sorcerer.traits",
-   "source": "Docs/Classes/Sorcerer/sorcerer.traits",
-   "sha256": "00996616362a502bba9361c4f20a88276b84d1858902f5e99bfee3605980f81d",
-   "bytes": 6365,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Spellblade/spellblade.cards",
-   "source": "Docs/Classes/Spellblade/spellblade.cards",
-   "sha256": "1763fef6102d26f7805ea21d594dbfd3081f17c4ad43f23b6fa3e6b30b9bec91",
-   "bytes": 28059,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Spellblade/spellblade.traits",
-   "source": "Docs/Classes/Spellblade/spellblade.traits",
-   "sha256": "46a9ceb79861e23cfa569fc0118b4fe43ad37bf11851bfaad4f7357bc976da2f",
-   "bytes": 6934,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Warlock/warlock.cards",
-   "source": "Docs/Classes/Warlock/warlock.cards",
-   "sha256": "e2c7e52c23db3dd47afc1859e8eabfb40093ca694b306960cdcc148352b8b8ae",
-   "bytes": 27470,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Warlock/warlock.traits",
-   "source": "Docs/Classes/Warlock/warlock.traits",
-   "sha256": "b31e6bf452312c760954af6e0e0e31611f148133dcd72dbfffda780c11365a8c",
-   "bytes": 6412,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Wizard/wizard.cards",
-   "source": "Docs/Classes/Wizard/wizard.cards",
-   "sha256": "ec10dcce6c1077c112f97b5b685e85159025194355197a3ab28b3f4918fec4d1",
-   "bytes": 27023,
-   "role": "parked"
-  },
-  {
-   "path": "packs/classes/Wizard/wizard.traits",
-   "source": "Docs/Classes/Wizard/wizard.traits",
-   "sha256": "de178205d541e2d7f9409ea7d9b712ce1107b8f5dac0d1a3026eb52c68d54fe0",
-   "bytes": 6405,
+   "sha256": "6814d8eb5ef500635272ea882e25269661459e8d3d42af6e690f4a0abf77e121",
+   "bytes": 3841,
    "role": "parked"
   },
   {
@@ -334,8 +341,8 @@
   {
    "path": "cardface.js",
    "source": "Tools/CardEditor/cardface.mjs",
-   "sha256": "272729ad6bc66c9182d91a3a8318aaac0e4b76fb177da0370feaa43191cbf1c2",
-   "bytes": 16893,
+   "sha256": "1c1d8d6039b9f4a42297d154c8cd125fdd15f736561ed3d6c969c270aebf0d08",
+   "bytes": 20447,
    "role": "page"
   },
   {
@@ -1788,6 +1795,13 @@
    "role": "art"
   },
   {
+   "path": "art/assassin/assassin-s-patience.svg",
+   "source": "Art/Cards/scenes/assassin/assassins-patience.svg",
+   "sha256": "1f9b5fe3474ce1c74daa1442bc7f5a65d5a9b5ce647cbfc535117d1c96e0e15b",
+   "bytes": 10441,
+   "role": "art"
+  },
+  {
    "path": "art/assassin/assassins-patience.svg",
    "source": "Art/Cards/scenes/assassin/assassins-patience.svg",
    "sha256": "1f9b5fe3474ce1c74daa1442bc7f5a65d5a9b5ce647cbfc535117d1c96e0e15b",
@@ -1992,16 +2006,23 @@
   },
   {
    "path": "art/barbarian/avalanche.svg",
-   "source": "Art/Cards/scenes/barbarian/avalanche.svg",
-   "sha256": "3f52b5771f79fbb9eb2fa966591aee64e22e42ec9be60e7fea8f1e0aef400907",
-   "bytes": 14331,
+   "source": "Art/Cards/Barbarian/avalanche.svg",
+   "sha256": "a43a57ea291f5f51793403c730afd3aa5af90b4ae8fb2ad556710d35cb3caaa5",
+   "bytes": 14924,
    "role": "art"
   },
   {
    "path": "art/barbarian/battle-scars.svg",
-   "source": "Art/Cards/scenes/barbarian/battle-scars.svg",
-   "sha256": "d0a264dab718b25c1fc930d267ca625541f87a8e51f0b7e901ec940ca1e99a2f",
-   "bytes": 14329,
+   "source": "Art/Cards/Barbarian/battle-scars.svg",
+   "sha256": "95fbbcadfc239e2751de4b7666cdf59c5b204464a7aa7dbe3abf84f612ccf07f",
+   "bytes": 25385,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/berserker-s-bargain.svg",
+   "source": "Art/Cards/Barbarian/berserker-s-bargain.svg",
+   "sha256": "d8a114f53f07dc81697119054894afbb868f344b3ba026ffc4f67db333761b59",
+   "bytes": 22836,
    "role": "art"
   },
   {
@@ -2013,23 +2034,23 @@
   },
   {
    "path": "art/barbarian/blood-for-blood.svg",
-   "source": "Art/Cards/scenes/barbarian/blood-for-blood.svg",
-   "sha256": "f60e8d099e5541b288c137e312759391bc8cb9fcb88a978a9a0edc6b0318242a",
-   "bytes": 11212,
+   "source": "Art/Cards/Barbarian/blood-for-blood.svg",
+   "sha256": "29d53bf1732c9a3785c791f6754256ba89cdebc64ebdf913d5f5c6460339ce12",
+   "bytes": 19601,
    "role": "art"
   },
   {
    "path": "art/barbarian/bloodlust.svg",
-   "source": "Art/Cards/scenes/barbarian/bloodlust.svg",
-   "sha256": "61e35d06616b4c1de0000a10abf941f02f3045c79dd4ade045d1bb432ed6af20",
-   "bytes": 9561,
+   "source": "Art/Cards/Barbarian/bloodlust.svg",
+   "sha256": "22489c75a1f120a394985874f66f283446d8cc6119c38b110cc4641500c78102",
+   "bytes": 14347,
    "role": "art"
   },
   {
    "path": "art/barbarian/bone-breaker.svg",
-   "source": "Art/Cards/scenes/barbarian/bone-breaker.svg",
-   "sha256": "16d952ce6c584887a19371320a38b027488dde79cc60ae23eaee3ae3d32684fb",
-   "bytes": 14334,
+   "source": "Art/Cards/Barbarian/bone-breaker.svg",
+   "sha256": "5f3e86b6324d006d489962402afb722bc92900257b9d435250a9891c2aee8782",
+   "bytes": 17052,
    "role": "art"
   },
   {
@@ -2041,149 +2062,163 @@
   },
   {
    "path": "art/barbarian/build-up.svg",
-   "source": "Art/Cards/scenes/barbarian/build-up.svg",
-   "sha256": "7601aa870e0ba7f48ca1799f2e8d870dff4af2ec1024f0016ce708a5f3e0800e",
-   "bytes": 11155,
+   "source": "Art/Cards/Barbarian/build-up.svg",
+   "sha256": "244afb5af035d45457a00952a3f76bb1312f78cb50b180f75043df9032286b3f",
+   "bytes": 15407,
    "role": "art"
   },
   {
    "path": "art/barbarian/cataclysm.svg",
-   "source": "Art/Cards/scenes/barbarian/cataclysm.svg",
-   "sha256": "05a9d987f1128fb5b2234d6b224f29e8336d47d17dd18d7d245f8729a40b8cbb",
-   "bytes": 15456,
+   "source": "Art/Cards/Barbarian/cataclysm.svg",
+   "sha256": "59440c4448c4520deada329004ad91f99b2e9749b72f8a8522ecef8bfdfe54e1",
+   "bytes": 45788,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/counter.svg",
+   "source": "Art/Cards/Barbarian/counter.svg",
+   "sha256": "2693f5abaf1cf9b3af2b6032e1d1839329fd0120e15fcc7f27ea4ef5d021a003",
+   "bytes": 19919,
    "role": "art"
   },
   {
    "path": "art/barbarian/crush.svg",
-   "source": "Art/Cards/scenes/barbarian/crush.svg",
-   "sha256": "79649f05c4035ada6007f0433e3ec52b91141af52742e430c695e7f772e44efa",
-   "bytes": 10292,
+   "source": "Art/Cards/Barbarian/crush.svg",
+   "sha256": "84a5a6f67f404447897da2ebe166ac097885038c4f1f25a1b728b405d90d0d36",
+   "bytes": 34426,
    "role": "art"
   },
   {
    "path": "art/barbarian/death-wish.svg",
-   "source": "Art/Cards/scenes/barbarian/death-wish.svg",
-   "sha256": "df88013943490a43f2241d87e201e2b6f483abad620db9c80f533e246c6cc781",
-   "bytes": 14712,
+   "source": "Art/Cards/Barbarian/death-wish.svg",
+   "sha256": "afd01b87b5b6bb0de89b917b2e6dc7045ec88cdb441072259330e4ac8b2fd9a6",
+   "bytes": 13399,
    "role": "art"
   },
   {
    "path": "art/barbarian/deflect.svg",
-   "source": "Art/Cards/scenes/barbarian/deflect.svg",
-   "sha256": "c5e75bdd8485d422e2003fa231c54d62ce80f8c952921139a1d2f144dbc6d694",
-   "bytes": 13039,
+   "source": "Art/Cards/Barbarian/deflect.svg",
+   "sha256": "c069f9baf319d8f293f005002337d71cbfa03d51bfb7969e6d50a7b0cb489041",
+   "bytes": 15833,
    "role": "art"
   },
   {
    "path": "art/barbarian/dominate.svg",
-   "source": "Art/Cards/scenes/barbarian/dominate.svg",
-   "sha256": "d1499a1fe0e6203253504014ab6d29cf60d551129a1e8fa7476bc841776fa985",
-   "bytes": 10395,
+   "source": "Art/Cards/Barbarian/dominate.svg",
+   "sha256": "94f9356e51d87f2ab972a760a706553aab7f71ff6804cf4a9bb9bf4103062e0f",
+   "bytes": 42230,
    "role": "art"
   },
   {
    "path": "art/barbarian/execute.svg",
-   "source": "Art/Cards/scenes/barbarian/execute.svg",
-   "sha256": "76f5d574d5ed8b60fec1ed13900dd255b3df21a9b4e7403544e532dad093e20c",
-   "bytes": 12064,
+   "source": "Art/Cards/Barbarian/execute.svg",
+   "sha256": "e7739a36a335d9eb12fb8e521e2b3daf1975f88e86b7f19b952c6f0610542060",
+   "bytes": 7723,
    "role": "art"
   },
   {
    "path": "art/barbarian/fearless.svg",
-   "source": "Art/Cards/scenes/barbarian/fearless.svg",
-   "sha256": "5754ea13ef011c10ded3eec7689a66d40e20bb46307fc0a764f0e4fd99df38a8",
-   "bytes": 10925,
+   "source": "Art/Cards/Barbarian/fearless.svg",
+   "sha256": "75140db1c822126ee26db3cdadd6e31f48fe593acab18faefc1c382e0d81e242",
+   "bytes": 16545,
    "role": "art"
   },
   {
    "path": "art/barbarian/feral-instinct.svg",
-   "source": "Art/Cards/scenes/barbarian/feral-instinct.svg",
-   "sha256": "f111a22c4c616fa8ec7dca932c13a5ccb10bfb0fed7e13b9b2fea67e5630afd3",
-   "bytes": 10766,
+   "source": "Art/Cards/Barbarian/feral-instinct.svg",
+   "sha256": "093162d2d29431bca880e42f2a0887af49f14555d6e2a54109b94c90c1f54eee",
+   "bytes": 12413,
    "role": "art"
   },
   {
    "path": "art/barbarian/finisher.svg",
-   "source": "Art/Cards/scenes/barbarian/finisher.svg",
-   "sha256": "e82f2b1e6b63bd6159b18987e0e670f8098c93571b4834be6106027b5ef92f43",
-   "bytes": 12800,
+   "source": "Art/Cards/Barbarian/finisher.svg",
+   "sha256": "b886332506f0e7fd28e821e3d7e7cd197adb28398d5a4102fedee4b3dc0fe33f",
+   "bytes": 16736,
    "role": "art"
   },
   {
    "path": "art/barbarian/fortress.svg",
-   "source": "Art/Cards/scenes/barbarian/fortress.svg",
-   "sha256": "e9c2ef98ca17845d25ee853ffdd76537992dfd5026d31f571611a5e8169c7bd9",
-   "bytes": 12160,
+   "source": "Art/Cards/Barbarian/fortress.svg",
+   "sha256": "6d5ecfe862725675e3c21dfd792cf77132be7f21dca9bd4ec6ac32ce10645e34",
+   "bytes": 22390,
    "role": "art"
   },
   {
    "path": "art/barbarian/frenzied-strikes.svg",
-   "source": "Art/Cards/scenes/barbarian/frenzied-strikes.svg",
-   "sha256": "d5c346ab250ec4879e6c6f7df4b75509b0ceea029772df886522dbf070f0ee62",
-   "bytes": 14153,
+   "source": "Art/Cards/Barbarian/frenzied-strikes.svg",
+   "sha256": "abf57f955b2a53956d8c7646532239da736c1455235311a19eb47662bea08b2b",
+   "bytes": 15268,
    "role": "art"
   },
   {
    "path": "art/barbarian/fury-strike.svg",
-   "source": "Art/Cards/scenes/barbarian/fury-strike.svg",
-   "sha256": "0703be78bb735f93aeb158f20cb8af6e860dcafd17437d0ed8d1725795d3e0f9",
-   "bytes": 13028,
+   "source": "Art/Cards/Barbarian/fury-strike.svg",
+   "sha256": "8705bb43e78f69427664d70cfbeee510456e09b2a8b7840c35e5f300d29ee513",
+   "bytes": 16907,
    "role": "art"
   },
   {
    "path": "art/barbarian/ground-slam.svg",
-   "source": "Art/Cards/scenes/barbarian/ground-slam.svg",
-   "sha256": "906a7f782dad4c9b111e84f5c5947ead061fcbca9c1a6f9b0219fc5c4548b55a",
-   "bytes": 14323,
+   "source": "Art/Cards/Barbarian/ground-slam.svg",
+   "sha256": "1903a2ea260564972b1e980d7c33c6d0bb4e612718baffaee40bf526ee95e259",
+   "bytes": 13033,
    "role": "art"
   },
   {
    "path": "art/barbarian/guard.svg",
-   "source": "Art/Cards/scenes/barbarian/guard.svg",
-   "sha256": "907512e4ef941cb082a16e0c0d4f6f88795f2236bc2edc32c4876a140ea4a09c",
-   "bytes": 11387,
+   "source": "Art/Cards/Barbarian/guard.svg",
+   "sha256": "023fbed86179a9e07c0eccc8a5421ccb15b93cc8163722e1677e8d4f1b63d49a",
+   "bytes": 12513,
    "role": "art"
   },
   {
    "path": "art/barbarian/hamstring.svg",
-   "source": "Art/Cards/scenes/barbarian/hamstring.svg",
-   "sha256": "1057f3b585b794283e050a6f09db3180a151a82cfdaae4b83cad1f61a987fa90",
-   "bytes": 11951,
+   "source": "Art/Cards/Barbarian/hamstring.svg",
+   "sha256": "5f7c861f9ee73a487c323d9183fcf473fc25a63498a9a529f629e226baba6058",
+   "bytes": 13575,
+   "role": "art"
+  },
+  {
+   "path": "art/barbarian/hold-fast.svg",
+   "source": "Art/Cards/Barbarian/hold-fast.svg",
+   "sha256": "cf9fb0a82329f9e40ede14f8337b79bc27faf0a0d9f12cc5cf57d0150eccfc79",
+   "bytes": 30716,
    "role": "art"
   },
   {
    "path": "art/barbarian/howl.svg",
-   "source": "Art/Cards/scenes/barbarian/howl.svg",
-   "sha256": "f565250ea36dd84595ca75a9bb46ff2a10af27da8c2f664d4167e65816f06236",
-   "bytes": 14136,
+   "source": "Art/Cards/Barbarian/howl.svg",
+   "sha256": "dd7c7fbfcd5ad85e168281b8c8346e6f84c548381c13edfe3af83902a24d1813",
+   "bytes": 37563,
    "role": "art"
   },
   {
    "path": "art/barbarian/iron-will.svg",
-   "source": "Art/Cards/scenes/barbarian/iron-will.svg",
-   "sha256": "ffa742b884ad6e621fee5575af231d449f205d53142b4b49337928a281babea9",
-   "bytes": 11751,
+   "source": "Art/Cards/Barbarian/iron-will.svg",
+   "sha256": "26fc78213fdd8cc62106a23575758207a2ec3a2f6b58f430320d87073a0a3e19",
+   "bytes": 14930,
    "role": "art"
   },
   {
    "path": "art/barbarian/last-stand.svg",
-   "source": "Art/Cards/scenes/barbarian/last-stand.svg",
-   "sha256": "18be076428d932f8a8d38fe25d5d0d3c4ed3db15cd1474830368c2cadbbf85ed",
-   "bytes": 11452,
+   "source": "Art/Cards/Barbarian/last-stand.svg",
+   "sha256": "4c112001d599d0289cc6be8122af8ebf37bb33c7fe9d77d340a8e175a7339786",
+   "bytes": 19295,
    "role": "art"
   },
   {
    "path": "art/barbarian/momentum-strike.svg",
-   "source": "Art/Cards/scenes/barbarian/momentum-strike.svg",
-   "sha256": "0d4accf3a1c86eb38081b049c09d00fb4f8beb1a640a85f25711e99b1055278f",
-   "bytes": 10517,
+   "source": "Art/Cards/Barbarian/momentum-strike.svg",
+   "sha256": "68eb4a002e68cbcfc42e4b98c6ca38580a514d5c044baca621c84e823f8365b1",
+   "bytes": 14121,
    "role": "art"
   },
   {
    "path": "art/barbarian/open-wounds.svg",
-   "source": "Art/Cards/scenes/barbarian/open-wounds.svg",
-   "sha256": "74bd11115b06b30cf804862673c434c82c72018899ff02b858132678fe1026b4",
-   "bytes": 15488,
+   "source": "Art/Cards/Barbarian/open-wounds.svg",
+   "sha256": "78aac9ed832e28546c8e40c2774174f1875c3df2bd9bab729a4e9d12fff9b585",
+   "bytes": 24220,
    "role": "art"
   },
   {
@@ -2195,135 +2230,135 @@
   },
   {
    "path": "art/barbarian/preparation-strike.svg",
-   "source": "Art/Cards/scenes/barbarian/preparation-strike.svg",
-   "sha256": "f76b5345b5e2f280a9b0ea8f4280e2494318d61b9a5a40b9ebde11ab3e0ad90e",
-   "bytes": 10260,
+   "source": "Art/Cards/Barbarian/preparation-strike.svg",
+   "sha256": "d0752c36e4290a8bf6e38fffb6b884960923ea5f1983499f052c5c9d263012ed",
+   "bytes": 17961,
    "role": "art"
   },
   {
    "path": "art/barbarian/primal-scream.svg",
-   "source": "Art/Cards/scenes/barbarian/primal-scream.svg",
-   "sha256": "ff7f62ed63792d952558ae69f67d7674d2684526cda9fdb4540327dca4098990",
-   "bytes": 12235,
+   "source": "Art/Cards/Barbarian/primal-scream.svg",
+   "sha256": "3e0e58e7a7c93c0860032e6fde7d425c4473afac11791ee1d09110aa0535730e",
+   "bytes": 11078,
    "role": "art"
   },
   {
    "path": "art/barbarian/rage.svg",
-   "source": "Art/Cards/scenes/barbarian/rage.svg",
-   "sha256": "a7585fed8277c9ce2ebe6e2f1e06359c7e14d724c5c40c60975fb2436036c9b8",
-   "bytes": 11796,
+   "source": "Art/Cards/Barbarian/rage.svg",
+   "sha256": "4b4e43149f8b389577f3e876924e1dba502deb0c2b5622596bb035613709d251",
+   "bytes": 45246,
    "role": "art"
   },
   {
    "path": "art/barbarian/ragnarok.svg",
-   "source": "Art/Cards/scenes/barbarian/ragnarok.svg",
-   "sha256": "37211915df5898e541a65c09476bf1ac1f9cd144c74833de81753b412a66f3e5",
-   "bytes": 15520,
+   "source": "Art/Cards/Barbarian/ragnarok.svg",
+   "sha256": "88c5af18c1f817e17e2fd82871d27d41086597f6ed9270a0aa8524db0b58638d",
+   "bytes": 15103,
    "role": "art"
   },
   {
    "path": "art/barbarian/reckless-strike.svg",
-   "source": "Art/Cards/scenes/barbarian/reckless-strike.svg",
-   "sha256": "df7dde9f3cabed448c0a0ffdcad51665bc434fd5c73969c0e022e5324e9035a5",
-   "bytes": 12427,
+   "source": "Art/Cards/Barbarian/reckless-strike.svg",
+   "sha256": "e2bbc30fb739c095c83d300836999b8ff4a5adab36945b7ec9856daf090a7e93",
+   "bytes": 21323,
    "role": "art"
   },
   {
    "path": "art/barbarian/savage-leap.svg",
-   "source": "Art/Cards/scenes/barbarian/savage-leap.svg",
-   "sha256": "8a0ac3af1d77f65fe919072af11aeb0ac0171e724ea565ad34cf3a519c52e55b",
-   "bytes": 11153,
+   "source": "Art/Cards/Barbarian/savage-leap.svg",
+   "sha256": "960f2a618fab1183999d2e68a4723c716ed8cc9a1d3077f8b4deaee57346cec3",
+   "bytes": 12567,
    "role": "art"
   },
   {
    "path": "art/barbarian/scar-tissue.svg",
-   "source": "Art/Cards/scenes/barbarian/scar-tissue.svg",
-   "sha256": "e6e3c05d62f4ede7d8487c2f212fb8f2d13e4bc550bafc183ce4cd497428c7c4",
-   "bytes": 13028,
+   "source": "Art/Cards/Barbarian/scar-tissue.svg",
+   "sha256": "b580aae5d8b2ad03461769d831877af4c47807a4a6029426fa28c8bf0567e387",
+   "bytes": 9686,
    "role": "art"
   },
   {
    "path": "art/barbarian/second-wind.svg",
-   "source": "Art/Cards/scenes/barbarian/second-wind.svg",
-   "sha256": "78c10e1f632fdefbee5e87f1c4b5b6be8c1bf340823019037f09e54980001677",
-   "bytes": 9888,
+   "source": "Art/Cards/Barbarian/second-wind.svg",
+   "sha256": "c47270fa04d1c251f5ea1a3c95948a24c0262216697baff8a3b9ac10c0c9c4c3",
+   "bytes": 36530,
    "role": "art"
   },
   {
    "path": "art/barbarian/shake-it-off.svg",
-   "source": "Art/Cards/scenes/barbarian/shake-it-off.svg",
-   "sha256": "707ef750f778de5aaa4f62ce8141569107c6bc8cd5afab9eef35c55426d7a182",
-   "bytes": 14424,
+   "source": "Art/Cards/Barbarian/shake-it-off.svg",
+   "sha256": "4944d205116db0c5f5d51e3c491b68ea0b6f262e24d6cbf563d47cf1f339cd0b",
+   "bytes": 25272,
    "role": "art"
   },
   {
    "path": "art/barbarian/shatter.svg",
-   "source": "Art/Cards/scenes/barbarian/shatter.svg",
-   "sha256": "687ed26070c421f65c1485923e180480f1c0c4e6d7351c4dd231f543098d4bd1",
-   "bytes": 13884,
+   "source": "Art/Cards/Barbarian/shatter.svg",
+   "sha256": "558e3b8e4d7dad17d84e00b3cf8b1aa26e20cdb171ddb97a61a108cf750bf8d9",
+   "bytes": 13796,
    "role": "art"
   },
   {
    "path": "art/barbarian/shield-breaker.svg",
-   "source": "Art/Cards/scenes/barbarian/shield-breaker.svg",
-   "sha256": "9db1fe6c53be50c91149704e03b543f661a6d2eb6e09dc32f28b955670aa8cc4",
-   "bytes": 12001,
+   "source": "Art/Cards/Barbarian/shield-breaker.svg",
+   "sha256": "15c67e74be67e69b1b24e28d0abf4b1b61c751568e2b2fdeb4e72df5924ce4ec",
+   "bytes": 14825,
    "role": "art"
   },
   {
    "path": "art/barbarian/shout.svg",
-   "source": "Art/Cards/scenes/barbarian/shout.svg",
-   "sha256": "3d6f87906a1767fe4a0e07d045ae19450d1a81f5065f4e18f4b889843599c21a",
-   "bytes": 13297,
+   "source": "Art/Cards/Barbarian/shout.svg",
+   "sha256": "4145b248b683ae7ab251027b417a06ad5741a8c17a933a035963b40a687c5223",
+   "bytes": 35354,
    "role": "art"
   },
   {
    "path": "art/barbarian/skullsplitter.svg",
-   "source": "Art/Cards/scenes/barbarian/skullsplitter.svg",
-   "sha256": "cf7b2b168cb59bda350732c9ac614104de81a833edc369525542ba1abc7ecf9a",
-   "bytes": 12655,
+   "source": "Art/Cards/Barbarian/skullsplitter.svg",
+   "sha256": "67e2e32996e4d3db3d6a065fbf070ebfee41ebb3aa29e28ad9a5a662485e2db8",
+   "bytes": 17213,
    "role": "art"
   },
   {
    "path": "art/barbarian/tackle.svg",
-   "source": "Art/Cards/scenes/barbarian/tackle.svg",
-   "sha256": "89038d59e06218aef8b4cc6c66f408c6113a8ed0b0caa6c744f0eb1fb533c21b",
-   "bytes": 14353,
+   "source": "Art/Cards/Barbarian/tackle.svg",
+   "sha256": "4734634674c2a20e6117d7f575e07302d1317a6e4a36bb7e0321d2d4240e0c0d",
+   "bytes": 18476,
    "role": "art"
   },
   {
    "path": "art/barbarian/thick-skin.svg",
-   "source": "Art/Cards/scenes/barbarian/thick-skin.svg",
-   "sha256": "c246f3621eaf4e4209ac5e48cd5595455798a08c66e63064e3dc5907f760f89e",
-   "bytes": 31752,
+   "source": "Art/Cards/Barbarian/thick-skin.svg",
+   "sha256": "8545f6c51e1677df49c54008870b602eb802d14cb51f67a0809d80633803ef8e",
+   "bytes": 20007,
    "role": "art"
   },
   {
    "path": "art/barbarian/unbreakable.svg",
-   "source": "Art/Cards/scenes/barbarian/unbreakable.svg",
-   "sha256": "5fee43c6eb5236a8f06242f86b56ac8d4a8f378c62d2b82ed6f8bdc1fd1e5cbe",
-   "bytes": 10013,
+   "source": "Art/Cards/Barbarian/unbreakable.svg",
+   "sha256": "94209c444aef630890dca28e6062c87a0a6f6e09ab743e7b179e05a5a648daf1",
+   "bytes": 22216,
    "role": "art"
   },
   {
    "path": "art/barbarian/undying-fury.svg",
-   "source": "Art/Cards/scenes/barbarian/undying-fury.svg",
-   "sha256": "629d1ca202e664449eecc6daa5b21e7c455e8636930d0aee8145d6b6f7cb829a",
-   "bytes": 10184,
+   "source": "Art/Cards/Barbarian/undying-fury.svg",
+   "sha256": "3048e9315c10e3a9138a1ed431e45edc3d617cb605d647d8a1e2a376cfd73f9e",
+   "bytes": 11803,
    "role": "art"
   },
   {
    "path": "art/barbarian/war-cry.svg",
-   "source": "Art/Cards/scenes/barbarian/war-cry.svg",
-   "sha256": "fea0a203df0422dd04a1e5436d6366b92861ab4e5c0be7a643572e784605ac24",
-   "bytes": 29475,
+   "source": "Art/Cards/Barbarian/war-cry.svg",
+   "sha256": "722b35c924e55773a559aa5b9d6fe0294633d112cc106efd4f3e90a6a4f4ce1e",
+   "bytes": 14593,
    "role": "art"
   },
   {
    "path": "art/barbarian/whirlwind.svg",
-   "source": "Art/Cards/scenes/barbarian/whirlwind.svg",
-   "sha256": "bf3d953acb4e799841aa951015e59b1bb1afa99de0e36bc80c06e5a6f471c72a",
-   "bytes": 14956,
+   "source": "Art/Cards/Barbarian/whirlwind.svg",
+   "sha256": "946484d40e7a71a679c784f03e0e4695cdc0509cd4837f0c95167225fe017b75",
+   "bytes": 25562,
    "role": "art"
   },
   {
@@ -2537,21 +2572,2135 @@
    "role": "art"
   },
   {
+   "path": "art/fighter/adrenaline-surge.svg",
+   "source": "Art/Cards/Fighter/adreneline-surge.svg",
+   "sha256": "de42c2a2601704b933846bc3a6993f783fbadf379310cc03e6dfca19908e021c",
+   "bytes": 12955,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/adreneline-surge.svg",
+   "source": "Art/Cards/Fighter/adreneline-surge.svg",
+   "sha256": "de42c2a2601704b933846bc3a6993f783fbadf379310cc03e6dfca19908e021c",
+   "bytes": 12955,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/bash.svg",
+   "source": "Art/Cards/Fighter/bash.svg",
+   "sha256": "5693fc223396116ac8db3df3075a8cca44001bca1ae282b7a1395a4196304177",
+   "bytes": 15405,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/battle-master.svg",
+   "source": "Art/Cards/Fighter/battle-master.svg",
+   "sha256": "551ed34498500c561f9904bc1efdd8857a9db1f143569d37e4b1037e7bcb3ff4",
+   "bytes": 15126,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/brace.svg",
+   "source": "Art/Cards/Fighter/brace.svg",
+   "sha256": "4a36143b935d6c80949d281acc4f49cc1d65c2618e637cb09dfd58f838a12297",
+   "bytes": 27573,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/catch-your-breath.svg",
+   "source": "Art/Cards/Fighter/catch-your-breath.svg",
+   "sha256": "d8f0fbd5a572503c0687e646e37c76748968ed158c1cb4c75ca68cf4017c8bc8",
+   "bytes": 13993,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/champion-s-guard.svg",
+   "source": "Art/Cards/Fighter/champion-s-guard.svg",
+   "sha256": "4afc068322a0c628d63d92542988150bb31a7d46aab7c179bc9ae0c1074141ef",
+   "bytes": 45948,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/changeover.svg",
+   "source": "Art/Cards/Fighter/changeover.svg",
+   "sha256": "293c6b72c73eb2e4d6c17b2dd7a1cb9ac58e5c4a6bbc239506d29113f693805a",
+   "bytes": 13141,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/combat-recovery.svg",
+   "source": "Art/Cards/Fighter/combat-recovery.svg",
+   "sha256": "329c911af4d1521f9c436dc089e60fd6baef076f164058532675cd3abbfd27a6",
+   "bytes": 9015,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/decisive-blow.svg",
+   "source": "Art/Cards/Fighter/decisive-blow.svg",
+   "sha256": "a934afd6e9988d22439ee5875ca37a924adc11661f2d8bbfc620795b285bcc36",
+   "bytes": 16216,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/disarm.svg",
+   "source": "Art/Cards/Fighter/disarm.svg",
+   "sha256": "3af500a6da9978fe15fe6c4a28a6c6315208d11e704db477ae805341820627bf",
+   "bytes": 17637,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/double-strike.svg",
+   "source": "Art/Cards/Fighter/double-strike.svg",
+   "sha256": "410d911ddc9df02b8345a3a247d364fc8837ebab7ad279816827910525543793",
+   "bytes": 19177,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/exposing-guard.svg",
+   "source": "Art/Cards/Fighter/exposing-guard.svg",
+   "sha256": "31757d92a76caa7e8ebf3a9907bb21dc37dd40d1c8c4eeafadd8ec302b2ac82f",
+   "bytes": 13247,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/false-opening.svg",
+   "source": "Art/Cards/Fighter/false-opening.svg",
+   "sha256": "f471b4c1ee5950c5dd166aa0a3afdd329fc83bd918640fffbe19c60436cf25c3",
+   "bytes": 14931,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/feint.svg",
+   "source": "Art/Cards/Fighter/feint.svg",
+   "sha256": "08742afa5cb2fb48d1b54bc73c65da514c19481082fd85477ffb313052cfe6bd",
+   "bytes": 12342,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/final-strike.svg",
+   "source": "Art/Cards/Fighter/final-strike.svg",
+   "sha256": "03f26c7bcb623946cd95b6950d3cc7b622e50ef27a7b9563e01e3f07ba775442",
+   "bytes": 17413,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/guile.svg",
+   "source": "Art/Cards/Fighter/guile.svg",
+   "sha256": "8dedc4947ff45e66f36d916767f5fc2c797369362327339acee819b9e6926204",
+   "bytes": 14322,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/headbutt.svg",
+   "source": "Art/Cards/Fighter/headbutt.svg",
+   "sha256": "6f124177740abbc0c99859bc2af50e377671b6bc70eb502a9754fa018cb990a0",
+   "bytes": 10979,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/indomitable.svg",
+   "source": "Art/Cards/Fighter/indomitable.svg",
+   "sha256": "46f7112d06f4dc0099aa2116f842cf30e4402ea0c35b91a3f0593cf350e9cac7",
+   "bytes": 12980,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/kick.svg",
+   "source": "Art/Cards/Fighter/kick.svg",
+   "sha256": "f44be8a990ba85e09723cf8c987659b5d31b2af861ffed9b1c4059f7898b4559",
+   "bytes": 14221,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/leading-strike.svg",
+   "source": "Art/Cards/Fighter/leading-strike.svg",
+   "sha256": "5c14b9f60655c8caf81d5f4c2edfee8d1771be8215fb228aa1114fd5d877d59e",
+   "bytes": 15868,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/lunge.svg",
+   "source": "Art/Cards/Fighter/lunge.svg",
+   "sha256": "b0f19b98217da8c49b63be291b896cfc708c18351cd6a9239565792dc8e6e103",
+   "bytes": 13496,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/mangle.svg",
+   "source": "Art/Cards/Fighter/mangle.svg",
+   "sha256": "55620823a1675cba750141d802a775c5e3863ff07cb0b18ccb3371eabb880ac9",
+   "bytes": 14492,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/master-of-arms.svg",
+   "source": "Art/Cards/Fighter/master-of-arms.svg",
+   "sha256": "130acd27598567e453f3393317d4cd4671bc10fcb6c195a47b4e5876f3a396a4",
+   "bytes": 18193,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/measured-strike.svg",
+   "source": "Art/Cards/Fighter/measured-strike.svg",
+   "sha256": "5d7f2504f0615398670ca2218894e535929bb33a8fce27f8e2f35609b93d1074",
+   "bytes": 13481,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/mighty-guard.svg",
+   "source": "Art/Cards/Fighter/mighty-guard.svg",
+   "sha256": "70b3ac0201f865ff8dcbe37089255cda02173f9a0f03e09e83f41b5495da45aa",
+   "bytes": 14589,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/pace-yourself.svg",
+   "source": "Art/Cards/Fighter/pace-yourself.svg",
+   "sha256": "0d68a0d410799465604096f7e85e7d9fd3fe99a61b2594a8bb321b49e4f7e531",
+   "bytes": 11532,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/parry.svg",
+   "source": "Art/Cards/Fighter/parry.svg",
+   "sha256": "36f074684e80b49ec5f270f4717c74af366b251de23dfb3ad397fdaa1a355e9d",
+   "bytes": 21467,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/patient-guard.svg",
+   "source": "Art/Cards/Fighter/patient-guard.svg",
+   "sha256": "1158c0c5549f6de956332d55e569e367df176af65a2619b4c84c539cb0dbea62",
+   "bytes": 10913,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/peerless-warrior.svg",
+   "source": "Art/Cards/Fighter/peerless-warrior.svg",
+   "sha256": "211ab484bfe9890a7872b57fcc6b1f4e0c9079aab8547bf5241cbf616acf21e1",
+   "bytes": 45887,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/perfect-parry.svg",
+   "source": "Art/Cards/Fighter/perfect-parry.svg",
+   "sha256": "45d4c6434ade33c753207c54c3097e7e321a5d0e725d61d0f483a28192a59d69",
+   "bytes": 24644,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/pommel-strike.svg",
+   "source": "Art/Cards/Fighter/pommel-strike.svg",
+   "sha256": "bbdd7429cfba43fc10032a535f00b17188675da7aad7d4935175aa553ac48f82",
+   "bytes": 12091,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/precision-strike.svg",
+   "source": "Art/Cards/Fighter/precision-strike.svg",
+   "sha256": "cb45ca356b1e4d8234dfc5ec1bbd95e23a22e6a7df5605ce39b7dc5e10090542",
+   "bytes": 12404,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/press-the-attack.svg",
+   "source": "Art/Cards/Fighter/press-the-attack.svg",
+   "sha256": "98b6ba88831c58f193e63580c68d182477f2fff292f03d09fa60f940e6cde349",
+   "bytes": 11500,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/rallying-cry.svg",
+   "source": "Art/Cards/Fighter/rallying-cry.svg",
+   "sha256": "fdf848b8b86dba9678dbbd6fc7dc2f470cd08e77a275e728f07a142f8d2da27e",
+   "bytes": 14312,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/rending-cut.svg",
+   "source": "Art/Cards/Fighter/rending-cut.svg",
+   "sha256": "e3b1c5dd922230e68aa9951b31d0a83e81d99b7148578413826d6c96c71da876",
+   "bytes": 15193,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/riposte.svg",
+   "source": "Art/Cards/Fighter/riposte.svg",
+   "sha256": "f5654de4cdddeb5273a1c073991e4ee12686083c283604afee1fa5f8781802b8",
+   "bytes": 14382,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/shield-up.svg",
+   "source": "Art/Cards/Fighter/shield-up.svg",
+   "sha256": "8c05d0b22e5482e15d7ce2e4c517ec8d27109fa68f26888b107e6784c0221611",
+   "bytes": 12415,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/sidestep.svg",
+   "source": "Art/Cards/Fighter/sidestep.svg",
+   "sha256": "a0a792221196dc40272ed1db16c422f414299b9aa825f887eff5f4ea48fe4d3b",
+   "bytes": 15653,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/size-up.svg",
+   "source": "Art/Cards/Fighter/size-up.svg",
+   "sha256": "ae11eb9dcdece0fe9b595c5f69ee82a323005c2830bc4b911e4031b822e54eab",
+   "bytes": 23518,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/stand-your-ground.svg",
+   "source": "Art/Cards/Fighter/stand-your-ground.svg",
+   "sha256": "e4fd36f9eb5a5b3a6f85b014281c62f9f8f6ebdcc58fd7a8e6a63406700b6694",
+   "bytes": 19889,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/steady-guard.svg",
+   "source": "Art/Cards/Fighter/steady-guard.svg",
+   "sha256": "ac0969decb34490375e6dab5ef0dbca574534a645edd0d962226472073ed35ad",
+   "bytes": 13402,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/steady-stance.svg",
+   "source": "Art/Cards/Fighter/steady-stance.svg",
+   "sha256": "5f083a0790848a7351acce22a3419d50d13e0a78acc842743f3f029b33ff3a4a",
+   "bytes": 12985,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/sweeping-strike.svg",
+   "source": "Art/Cards/Fighter/sweeping-strike.svg",
+   "sha256": "7188b632ab6c6cc103a0d0ddae554f2a2ff3cf8bb2572dc5d63ecd9b6c8d6607",
+   "bytes": 13287,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/trained-strike.svg",
+   "source": "Art/Cards/Fighter/trained-strike.svg",
+   "sha256": "32f885f67bb1930c335def68c25861a6b3e58000d7351095f7ff311c649dbc05",
+   "bytes": 14935,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/trip.svg",
+   "source": "Art/Cards/Fighter/trip.svg",
+   "sha256": "98073ef4e49ffa0b359325272c63f185cccc873fe5a93ffa2335ffb9e0afe322",
+   "bytes": 20928,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/unmovable.svg",
+   "source": "Art/Cards/Fighter/unmovable.svg",
+   "sha256": "94f4d7cc0384fd06c06df729fb83992e805913cebf0118650f47d6f972c884ed",
+   "bytes": 9238,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/unrelenting.svg",
+   "source": "Art/Cards/Fighter/unrelenting.svg",
+   "sha256": "13b153532c5449750bf1b0aa692599a6f657a50b660db7afea599f2e175ecfdf",
+   "bytes": 27655,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/uppercut.svg",
+   "source": "Art/Cards/Fighter/kick.svg",
+   "sha256": "f44be8a990ba85e09723cf8c987659b5d31b2af861ffed9b1c4059f7898b4559",
+   "bytes": 14221,
+   "role": "art"
+  },
+  {
+   "path": "art/fighter/weapon-drill.svg",
+   "source": "Art/Cards/Fighter/weapon-drill.svg",
+   "sha256": "e2b7d0251271d01d1082b8aa9e4cc66b7c6c6b336137df2fb5a074828bdae5ca",
+   "bytes": 20966,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/afterimage.svg",
+   "source": "Art/Cards/Illusionist/afterimage.svg",
+   "sha256": "69edf9d2efc36d18720babc675ed5310f1ea8049971cca87e62a92bc243cd2bf",
+   "bytes": 17193,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/blinding-spectacle.svg",
+   "source": "Art/Cards/Illusionist/blinding-spectacle.svg",
+   "sha256": "a2b2ef123ba060e752d3a0f32ce3ca6813993b558d210fef99950931a0cd2470",
+   "bytes": 15107,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/blur.svg",
+   "source": "Art/Cards/Illusionist/blur.svg",
+   "sha256": "75b6b6addd443cd5545cbb5bd8856a42bc987290724bad2283ffe215a051e92d",
+   "bytes": 14293,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/captive-audience.svg",
+   "source": "Art/Cards/Illusionist/captive-audience.svg",
+   "sha256": "93d3ff56b40c2fbacc44f4eb967ff0d20a54aded80af0037e7f5cb2a43a7e6af",
+   "bytes": 20784,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/cold-reading.svg",
+   "source": "Art/Cards/Illusionist/cold-reading.svg",
+   "sha256": "d18c6a5dcc0f6fbc4b99e3728094d64e28905b10bfcddc2ca6c36466ed4021eb",
+   "bytes": 17990,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/dazzle.svg",
+   "source": "Art/Cards/Illusionist/dazzle.svg",
+   "sha256": "8bcb4a07b8454c7015372f53ac67bc090940d304dde04be18c28ebb350892d18",
+   "bytes": 37908,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/displacement.svg",
+   "source": "Art/Cards/Illusionist/displacement.svg",
+   "sha256": "b3c9e6a9584254a62d122c2bb71f9162da8111d3e234deb078028cdc8e21487c",
+   "bytes": 14363,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/dissolve.svg",
+   "source": "Art/Cards/Illusionist/vanishing-trick.svg",
+   "sha256": "e140cc5d6280914d63deb0f18c0d769b6a296dac4317761b2015b72e129b1357",
+   "bytes": 14112,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/doppelganger.svg",
+   "source": "Art/Cards/Illusionist/doppelganger.svg",
+   "sha256": "6531b71c52053f35ce8cb4725e88a81afc89bde8466c73a50e08d45b8832d556",
+   "bytes": 13579,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/duplicate.svg",
+   "source": "Art/Cards/Illusionist/duplicate.svg",
+   "sha256": "bff337a479541c1d77930e5202e699bdfd12026f8308ecb8c719155bb63fd10d",
+   "bytes": 15213,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/endless-illusion.svg",
+   "source": "Art/Cards/Illusionist/endless-illusion.svg",
+   "sha256": "7405a203e874e75980253843ad51dbbb27d8f023700f8298ed4d27f14ccebebd",
+   "bytes": 57206,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/endless-masquerade.svg",
+   "source": "Art/Cards/Illusionist/endless-masquerade.svg",
+   "sha256": "8ceeade99051096bff8c4666bfabff720f259f5e98cc7e589058c7f3b3ed7fbd",
+   "bytes": 47205,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/fade.svg",
+   "source": "Art/Cards/Illusionist/fade.svg",
+   "sha256": "cda97ee4b773b4694bcb3ceb6cd50297f8920539ca6a61a4267ee860879db59b",
+   "bytes": 9852,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/false-strike.svg",
+   "source": "Art/Cards/Illusionist/false-strike.svg",
+   "sha256": "7d43e7968abd4a9888b7a27480662672d2b038bc0ac6fd74f53418f3512f348e",
+   "bytes": 16296,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/flicker-flash.svg",
+   "source": "Art/Cards/Illusionist/flicker-flash.svg",
+   "sha256": "1cad26f143e026693096a185f4a71c421af5f16eff4a2dadffcdc6a29f79c4bd",
+   "bytes": 23633,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/glamour-strike.svg",
+   "source": "Art/Cards/Illusionist/glamour-strike.svg",
+   "sha256": "74396b716e8d72c40f06a3100a9599ff1e6fa805e0b6c7f565624e513afee362",
+   "bytes": 17733,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/glamour-ward.svg",
+   "source": "Art/Cards/Illusionist/glamour-ward.svg",
+   "sha256": "77aded18abedb8807300df7717b0ef09b4dd681aa519c221d7b0671a42042d30",
+   "bytes": 12747,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/grand-illusion.svg",
+   "source": "Art/Cards/Illusionist/grand-illusion.svg",
+   "sha256": "41788d346bfe0f4f65e2acf87727b685aa9790261a15d287e0e5330176e82c34",
+   "bytes": 36467,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/hall-of-mirrors.svg",
+   "source": "Art/Cards/Illusionist/hall-of-mirrors.svg",
+   "sha256": "44be3c580baabb984fbf5548f7db37f6f8ca85720e8ee18ed2a35c9db750919f",
+   "bytes": 24753,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/hypnotic-pattern.svg",
+   "source": "Art/Cards/Illusionist/hypnotic-pattern.svg",
+   "sha256": "621974606350ad7af25e51adaa8efeac6fe324316e11f98dee0beeb30bfdf625",
+   "bytes": 11092,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/illusory-strike.svg",
+   "source": "Art/Cards/Illusionist/illusory-strike.svg",
+   "sha256": "7f72154055614254ffe9205459cbe524c1ce098514f51e93f64659429685786a",
+   "bytes": 17304,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/invisibility.svg",
+   "source": "Art/Cards/Illusionist/invisibility.svg",
+   "sha256": "10a0b58a988701fd1cf6dee2afce922af7840784b88e83391fe2138854ed95a1",
+   "bytes": 9280,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/lingering-glamour.svg",
+   "source": "Art/Cards/Illusionist/lingering-glamour.svg",
+   "sha256": "a06357edd0f936acbf8954ab640bde0ac8771152a6dc77fe16e946259b375103",
+   "bytes": 13255,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/mass-hallucination.svg",
+   "source": "Art/Cards/Illusionist/mass-hallucination.svg",
+   "sha256": "0d06a199ea2f15f2a6cfa80109dadbc81430418714c99aff537935befbf9cf41",
+   "bytes": 26521,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/master-of-illusions.svg",
+   "source": "Art/Cards/Illusionist/master-of-illusions.svg",
+   "sha256": "c7cd2a93723157e22833fa0379ddceaea6e999ab83e9b98ecbead0640916f5e7",
+   "bytes": 32750,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/mesmerize.svg",
+   "source": "Art/Cards/Illusionist/mesmerize.svg",
+   "sha256": "cbe0b28c651f4eaeaa73223ec3d651f695871e44a3db70336ec91c3bbd085225",
+   "bytes": 50040,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/mind-blank.svg",
+   "source": "Art/Cards/Illusionist/mind-blank.svg",
+   "sha256": "5e2236e9cd4f6967d78a8e594f02f5cc589c1ba1c261174b48eb03861738dba9",
+   "bytes": 46815,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/mirage.svg",
+   "source": "Art/Cards/Illusionist/mirage.svg",
+   "sha256": "14fe1e33c5902116c0ae1f287edf0d1bec1490e50034fae589cc1933ee385063",
+   "bytes": 36052,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/mirror-image.svg",
+   "source": "Art/Cards/Illusionist/mirror-image.svg",
+   "sha256": "13520a7a392808b65dd3e39ca9f1a92442798b2380c836be35c1c89192dc8e39",
+   "bytes": 10043,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/mirror-shards.svg",
+   "source": "Art/Cards/Illusionist/mirror-shards.svg",
+   "sha256": "89713a94497e7ebdfe4be21a1e17436fa7f0f8dfc725ad7e70c79497eec0002a",
+   "bytes": 16775,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/mirror-ward.svg",
+   "source": "Art/Cards/Illusionist/mirror-ward.svg",
+   "sha256": "022faf6cc4ce534b556c1ec9b52cc9568c5a2a718912c9ee95740bb53fcd1c45",
+   "bytes": 19839,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/nightmare.svg",
+   "source": "Art/Cards/Illusionist/nightmare.svg",
+   "sha256": "a1e944371d648880270ff0aac1268c3eaa3a0385c6ac26d0b756e68761b61da0",
+   "bytes": 23063,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/palm-the-card.svg",
+   "source": "Art/Cards/Illusionist/palm-the-card.svg",
+   "sha256": "be30293afb02e715a55b0013e09386509837bec6c5edf6a6f7374fe618f51846",
+   "bytes": 13533,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/perfect-reflection.svg",
+   "source": "Art/Cards/Illusionist/perfect-reflection.svg",
+   "sha256": "0544825bb8e136ec36d66b5c17ff507afbb105dd75a8e5579e04f9bfb4304776",
+   "bytes": 61336,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/phantasmal-killer.svg",
+   "source": "Art/Cards/Illusionist/phantasmal-killer.svg",
+   "sha256": "643b99d5d2736bdbbc515db0b92f20e114299dcbf3eab9ce23cdd27e57b7b208",
+   "bytes": 29807,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/phantom-army.svg",
+   "source": "Art/Cards/Illusionist/phantom-army.svg",
+   "sha256": "0f44ee41fcb33cb526e5f631e9a42cb7e01abe0af44f6a218ff6d56982729b67",
+   "bytes": 19398,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/phantom-guard.svg",
+   "source": "Art/Cards/Illusionist/phantom-guard.svg",
+   "sha256": "d7d47e3409f8c8d7da7265f96e0f5979632c1bfacb19d08eca90630fe5dd0a67",
+   "bytes": 18374,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/phantom-strike.svg",
+   "source": "Art/Cards/Illusionist/phantom-strike.svg",
+   "sha256": "88993390f727c913607acaf4e3b2e2dfd7cb29338785c9fdf1c33d6b74a6d059",
+   "bytes": 17907,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/prism-blast.svg",
+   "source": "Art/Cards/Illusionist/prism-blast.svg",
+   "sha256": "76799189ceb7a9baf46ef85e8d778072c8dd8e591b5c4a920a6074fc204b988c",
+   "bytes": 7720,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/psychic-needle.svg",
+   "source": "Art/Cards/Illusionist/psychic-needle.svg",
+   "sha256": "69b1ee61c34267fb2e5ed5789ff75518075d18b59c2187f864f9b78535d319ae",
+   "bytes": 18889,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/reflection.svg",
+   "source": "Art/Cards/Illusionist/reflection.svg",
+   "sha256": "43e24d4a41f5856db199397768d3d94ad39c01c53f4b44d23062a41333f0f381",
+   "bytes": 13959,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/shattered-reality.svg",
+   "source": "Art/Cards/Illusionist/shattered-reality.svg",
+   "sha256": "2c6458dcc7e78597eb4829cbbec28e40c7d70487e3dd04d205a04b4235b095f3",
+   "bytes": 18331,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/shimmer.svg",
+   "source": "Art/Cards/Illusionist/shimmer.svg",
+   "sha256": "c8d1761518dc0f9b49c50acb2d9e2259557453f8cda0613bf52823eff5f5bf5e",
+   "bytes": 11140,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/smoke-and-mirrors.svg",
+   "source": "Art/Cards/Illusionist/smoke-and-mirrors.svg",
+   "sha256": "44e5dc9df21560db9222120eb38134830d5bac30de5087c259e4389344013a76",
+   "bytes": 23865,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/stage-fright.svg",
+   "source": "Art/Cards/Illusionist/stage-fright.svg",
+   "sha256": "720d9b8e6c25619e23b728130b793e6ede43b7a1ad7841ab2a0226e32713b6bb",
+   "bytes": 20844,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/trick-of-the-light.svg",
+   "source": "Art/Cards/Illusionist/trick-of-the-light.svg",
+   "sha256": "03b3203e1d09ed44a06beb3a4637d4209aae9d1a7a4e8f548fb5873eb9bfe95a",
+   "bytes": 13774,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/twin-phantoms.svg",
+   "source": "Art/Cards/Illusionist/twin-phantoms.svg",
+   "sha256": "186575c182e6ea2ff087e6b75bc7cbb6a60981ea9957cde44b54ef6905b1f18c",
+   "bytes": 23928,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/unseen-strike.svg",
+   "source": "Art/Cards/Illusionist/unseen-strike.svg",
+   "sha256": "89606f1fa52cc82d19bdb22546da4f6972c6f6c83282cbf633740db0b5584aa7",
+   "bytes": 17157,
+   "role": "art"
+  },
+  {
+   "path": "art/illusionist/vanishing-trick.svg",
+   "source": "Art/Cards/Illusionist/vanishing-trick.svg",
+   "sha256": "e140cc5d6280914d63deb0f18c0d769b6a296dac4317761b2015b72e129b1357",
+   "bytes": 14112,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/adamantine-plate.svg",
+   "source": "Art/Cards/Knight/adamantine-plate.svg",
+   "sha256": "f9eb73d774e19ba33d81104d2b71d2a6f64ab8002d71ac4689d0e614a51a1e7f",
+   "bytes": 14376,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/answering-blow.svg",
+   "source": "Art/Cards/Knight/answering-blow.svg",
+   "sha256": "80cb453a61cfa87267d6fbb8bc11f546c9373088ae78547f94cdff3c5fa82311",
+   "bytes": 25833,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/armored-charge.svg",
+   "source": "Art/Cards/Knight/armored-charge.svg",
+   "sha256": "5d34d537bb25da7f4bb0457dc0674828ba2ba31b7f5835a68c201223d9c00dae",
+   "bytes": 20887,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/banner.svg",
+   "source": "Art/Cards/Knight/banner.svg",
+   "sha256": "82fe0348c8322470718e43360d64438920acf21d65ec65a9d8d998aa8f8f82dd",
+   "bytes": 11278,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/barbican.svg",
+   "source": "Art/Cards/Knight/barbican.svg",
+   "sha256": "d4875a5ce8b6904c2d41714f6b472c6c602cbb5023ea13d09a475525cc188934",
+   "bytes": 19067,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/battering-ram.svg",
+   "source": "Art/Cards/Knight/battering-ram.svg",
+   "sha256": "7d47a43a51f85027f566c39d0219ca067a1e4146235bf91f8f4d6dc03fa7563d",
+   "bytes": 35554,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/bodyguard.svg",
+   "source": "Art/Cards/Knight/bodyguard.svg",
+   "sha256": "dfb96303e18996dd0fcb82de49d81dc027048bec1f8c860f29ef2a878a69176f",
+   "bytes": 36047,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/castle.svg",
+   "source": "Art/Cards/Knight/castle.svg",
+   "sha256": "d08738ca6d22035641df011a8ade745ed1f8fdd959a2243ad22c805e56d113af",
+   "bytes": 20687,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/cavalry-sweep.svg",
+   "source": "Art/Cards/Knight/cavalry-sweep.svg",
+   "sha256": "cbaf12929ce65a4e10c2cc3cc96233416284bd11d6936a983fbd4cdf0115620d",
+   "bytes": 16836,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/challenge.svg",
+   "source": "Art/Cards/Knight/challenge.svg",
+   "sha256": "18c2cf85810b3d1b08a08e43faab9672436620d676d2583e3c2ae86238cd3d2a",
+   "bytes": 17745,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/charge-of-the-last-knight.svg",
+   "source": "Art/Cards/Knight/charge-of-the-last-knight.svg",
+   "sha256": "a1c2a555cc1836dc3b080921cc576e4206259d1bf8b388cb3d0422ee133f85ea",
+   "bytes": 22707,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/chivalry.svg",
+   "source": "Art/Cards/Knight/chivalry.svg",
+   "sha256": "32b99371049abded1008c65e0c1794300260871d34eadaedf9395a5df5c01da2",
+   "bytes": 41050,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/close-ranks.svg",
+   "source": "Art/Cards/Knight/close-ranks.svg",
+   "sha256": "f218faf85020f7f4341852437d8028f867f9fa7078994ef3106ce11c5fc7999e",
+   "bytes": 23847,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/counter-strike.svg",
+   "source": "Art/Cards/Knight/counter-strike.svg",
+   "sha256": "d149c3cf611bd2a9e3de3c31f73a0d8a0acca5a457dec1bd5048a04909e3d1a6",
+   "bytes": 18342,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/crushing-blow.svg",
+   "source": "Art/Cards/Knight/crushing-blow.svg",
+   "sha256": "5b9d15670db62b89a7d7cc6b72c804e182062059c584cd1858b1c7885dcf073a",
+   "bytes": 19813,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/defend.svg",
+   "source": "Art/Cards/Knight/defend.svg",
+   "sha256": "95e49f7a11a43ecac818aee5de12e8696edc8344129b5fdfb8f7d015461afffd",
+   "bytes": 11414,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/don-the-helm.svg",
+   "source": "Art/Cards/Knight/don-the-helm.svg",
+   "sha256": "287a04fe1e930a56931e8d1b07a4f63c81f01e9e5de23297fb4fab6b09437263",
+   "bytes": 15024,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/dragon-slayer.svg",
+   "source": "Art/Cards/Knight/dragon-slayer.svg",
+   "sha256": "c5682100566e6259dc0d635d067421c05a3617c0eaf6e7866a63fd59655ab7dc",
+   "bytes": 26981,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/enduring-shield.svg",
+   "source": "Art/Cards/Knight/enduring-shield.svg",
+   "sha256": "b2aec9789795a199784eb984ecf17273f6ef0e7e604347ca0c3f850d201bcdc0",
+   "bytes": 17021,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/fortify.svg",
+   "source": "Art/Cards/Knight/fortify.svg",
+   "sha256": "ec579b13128c045d703d474cd6fa1d4cf88dec575920b3f679e28aa9a48e7c03",
+   "bytes": 13328,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/gallop.svg",
+   "source": "Art/Cards/Knight/gallop.svg",
+   "sha256": "ee37cb2a43e000644b8c92d3cc8f5923e8c6c6356984a8605800d3b0479b2218",
+   "bytes": 18134,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/guarded-strike.svg",
+   "source": "Art/Cards/Knight/guarded-strike.svg",
+   "sha256": "68f94c5073f90bb17742014f72bba07356648b95bf7db0ec4e59939aaa7331b1",
+   "bytes": 21700,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/heavy-armor.svg",
+   "source": "Art/Cards/Knight/heavy-armor.svg",
+   "sha256": "745833d16f603686701f56fca90daeac068bc10a1f2b9898674eed130ab4f3b2",
+   "bytes": 15499,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/hold-the-line.svg",
+   "source": "Art/Cards/Knight/hold-the-line.svg",
+   "sha256": "13eca3a9439b55b37e723963d5a58ff2ce658fbb3b650c89ad9c868249410899",
+   "bytes": 22248,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/impenetrable.svg",
+   "source": "Art/Cards/Knight/impenetrable.svg",
+   "sha256": "9759fbcbac2f8ad8c52dd26aef895b95d7420f0c6a7e24779bea539294e13cad",
+   "bytes": 11701,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/interpose.svg",
+   "source": "Art/Cards/Knight/interpose.svg",
+   "sha256": "3c2ecdb13e5ef00fa75935eebb80358e5fba93267feb9fc18c962619522f651d",
+   "bytes": 13958,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/jousting.svg",
+   "source": "Art/Cards/Knight/jousting.svg",
+   "sha256": "8a2072972ee5fdea2e934db3319d7b1465808d87ba8093963cbc19105da6c37a",
+   "bytes": 58653,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/kite-shield.svg",
+   "source": "Art/Cards/Knight/enduring-shield.svg",
+   "sha256": "b2aec9789795a199784eb984ecf17273f6ef0e7e604347ca0c3f850d201bcdc0",
+   "bytes": 17021,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/knight-s-vigil.svg",
+   "source": "Art/Cards/Knight/knight-s-vigil.svg",
+   "sha256": "4f9be1ff387a492bad353a5051ebabe00690520beff4e529091de8a36c8b8018",
+   "bytes": 29621,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/lance-charge.svg",
+   "source": "Art/Cards/Knight/lance-charge.svg",
+   "sha256": "da82cfb5c178847356994b0be5de6fd933fdbe2dced0cfb942f8ad9f83084a5b",
+   "bytes": 13743,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/living-wall.svg",
+   "source": "Art/Cards/Knight/ring-of-shields.svg",
+   "sha256": "7fb182a2450f1fe34997cab9b2008c56c3e9aed6ed1677b58d0c6be13708f1c0",
+   "bytes": 24454,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/plate-armor.svg",
+   "source": "Art/Cards/Knight/plate-armor.svg",
+   "sha256": "a696926bee52cf10a952a20a9e3d88751de9a26e3b701ff3834d612acaa5e850",
+   "bytes": 16984,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/rally.svg",
+   "source": "Art/Cards/Knight/rally.svg",
+   "sha256": "adcc417c027fdc0420f8a64bb4955ca8e0014305cdcec1fc78ad1b200ded10a6",
+   "bytes": 10936,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/ring-of-shields.svg",
+   "source": "Art/Cards/Knight/ring-of-shields.svg",
+   "sha256": "7fb182a2450f1fe34997cab9b2008c56c3e9aed6ed1677b58d0c6be13708f1c0",
+   "bytes": 24454,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/royal-guard.svg",
+   "source": "Art/Cards/Knight/royal-guard.svg",
+   "sha256": "aa932c0642f95988ecac42e94c810ccd538277f09a51f597f85bc40a3f13896c",
+   "bytes": 29572,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/shield-rush.svg",
+   "source": "Art/Cards/Knight/shield-rush.svg",
+   "sha256": "e299ce6b1c77324b546f1e206766b8e58740e5c8e280d297975d0e8eacc7cdaf",
+   "bytes": 19352,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/shield-shove.svg",
+   "source": "Art/Cards/Knight/shield-shove.svg",
+   "sha256": "0dbcd6d6e526c7593cf4068c6c60035c8ad4fcb4f30614b5ac80d1ac30394d0b",
+   "bytes": 20521,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/shield-wall.svg",
+   "source": "Art/Cards/Knight/shield-wall.svg",
+   "sha256": "a976fbcfd5876930aeaeda4e7f640fb8c019c0df539b890d27723a19b6cdbc0e",
+   "bytes": 27415,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/stalwart.svg",
+   "source": "Art/Cards/Knight/stalwart.svg",
+   "sha256": "bd5620d5cedc36baf5f963563fa2fff559ed1af01470dd909a824b577ca759d0",
+   "bytes": 16649,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/stand-together.svg",
+   "source": "Art/Cards/Knight/stand-together.svg",
+   "sha256": "0f3300f4c2e324d622f13790acac3f3f3300470af2824e432f3fd2078ae026b8",
+   "bytes": 47999,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/steel-resolve.svg",
+   "source": "Art/Cards/Knight/steel-resolve.svg",
+   "sha256": "722c5a20fe4f5d7cb07981fdc6eaf733eb2f3bb51cb01664178432ebc5864f3b",
+   "bytes": 14611,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/steel-strike.svg",
+   "source": "Art/Cards/Knight/steel-strike.svg",
+   "sha256": "85c5e92ea982426cebe4050cef5b33fefa3f7ba83ad40356041f355389a2f1b8",
+   "bytes": 17296,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/sunder.svg",
+   "source": "Art/Cards/Knight/sunder.svg",
+   "sha256": "1ce5becf7b45549459da553aebcd7ad95621f58f912b9dda9152f1273f5027ff",
+   "bytes": 14484,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/sworn-shield.svg",
+   "source": "Art/Cards/Knight/sworn-shield.svg",
+   "sha256": "6604b98a742bb9fe163c6f51944bad84c0f7d5dfa6d72b009eb4ba91f517ad7f",
+   "bytes": 16654,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/tourney-guard.svg",
+   "source": "Art/Cards/Knight/tourney-guard.svg",
+   "sha256": "728d5fbdba76ce25f824ccc940fc9cb49ccf6615c0302cc1643b3e1cfda2aacc",
+   "bytes": 12538,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/turn-aside.svg",
+   "source": "Art/Cards/Knight/turn-aside.svg",
+   "sha256": "e5519bf116637101dd445a0e305d830922336b4cb459d75ceaadb3ca9ccbf66c",
+   "bytes": 23298,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/unhorse.svg",
+   "source": "Art/Cards/Knight/unhorse.svg",
+   "sha256": "34a0efe095947165ebcbcf277ff46e1312cd1966c28426cb80466be212fb843b",
+   "bytes": 20969,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/unyielding.svg",
+   "source": "Art/Cards/Knight/unyielding.svg",
+   "sha256": "9235c786499b032149099353d814be430bb905dbf680abe4dbf19a2d2a1f401a",
+   "bytes": 16416,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/valiant-strike.svg",
+   "source": "Art/Cards/Knight/valiant-strike.svg",
+   "sha256": "8b00e44560b230fb4706411e1ed3bb172f1c5cca24427c5bd4fd0cb2dbaeece1",
+   "bytes": 23761,
+   "role": "art"
+  },
+  {
+   "path": "art/knight/vanguard.svg",
+   "source": "Art/Cards/Knight/vanguard.svg",
+   "sha256": "a3e06699fbb145dba9441925e8e9e0e53f24d8d82ea843ad6bcfd3d2a8c25148",
+   "bytes": 18101,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/aegis-of-the-dawn.svg",
+   "source": "Art/Cards/Paladin/aegis-of-the-dawn.svg",
+   "sha256": "de8ab3de2fef7e203c05edb1797d42c0e360f08595fbcde8299b2da6d3700d0d",
+   "bytes": 36377,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/anoint.svg",
+   "source": "Art/Cards/Paladin/anoint.svg",
+   "sha256": "6d980e5d0f2895765562f08207413afdd227b62118effbe1d5f9b6dcb5e89310",
+   "bytes": 23954,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/aura-of-protection.svg",
+   "source": "Art/Cards/Paladin/aura-of-protection.svg",
+   "sha256": "7a55be63b2fa07ebd5b685760a01daf446135c9e997303004c706245d8157309",
+   "bytes": 38758,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/avenging-guard.svg",
+   "source": "Art/Cards/Paladin/avenging-guard.svg",
+   "sha256": "3e40bb2d6b556a583f91a3b12c7d5551283f5dd228acb7af3a7670cc4620afbf",
+   "bytes": 45250,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/banishing-smite.svg",
+   "source": "Art/Cards/Paladin/banishing-strike.svg",
+   "sha256": "954943a06c456cc24232bd8c5c6bb6e818ee65268717991455be2b988befc73f",
+   "bytes": 30153,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/banishing-strike.svg",
+   "source": "Art/Cards/Paladin/banishing-strike.svg",
+   "sha256": "954943a06c456cc24232bd8c5c6bb6e818ee65268717991455be2b988befc73f",
+   "bytes": 30153,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/bastion.svg",
+   "source": "Art/Cards/Paladin/bastion.svg",
+   "sha256": "8d5f794ee6a6cf0dc5d4b6adff3e9959271f5e1bcef0ae9b8a7a82c8b1823751",
+   "bytes": 38999,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/blinding-smite.svg",
+   "source": "Art/Cards/Paladin/blinding-smite.svg",
+   "sha256": "f9698228392ce83a651d02d3285288e28c0abeb9f4839b3351cbc9596671f5a5",
+   "bytes": 29819,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/bulwark.svg",
+   "source": "Art/Cards/Paladin/bulwark.svg",
+   "sha256": "a3f12a56aa0375f597254667757e4fb87bd95786de62df87daeb336f15e33bc8",
+   "bytes": 35336,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/champion-s-oath.svg",
+   "source": "Art/Cards/Paladin/champion-s-oath.svg",
+   "sha256": "7edc2a33f19724e204295fecac303cfcd172d9ef2d0fd5e79712eae04dbd1560",
+   "bytes": 53354,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/clear-conscience.svg",
+   "source": "Art/Cards/Paladin/clear-conscience.svg",
+   "sha256": "ad50c92e1448d78bdbc249cec5d26061b517706cb313dfe60dc2392c9b2e5158",
+   "bytes": 41449,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/closing-verdict.svg",
+   "source": "Art/Cards/Paladin/closing-verdict.svg",
+   "sha256": "784b42e3005460999b1b535c7853434898b297932a71fde94c366dab6fbc182f",
+   "bytes": 26909,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/consecrated-arms.svg",
+   "source": "Art/Cards/Paladin/consecrated-arms.svg",
+   "sha256": "4824de8e9e77b1a8c2485095ef73ecd2619e25aaac5a458b3f3def163a2af68c",
+   "bytes": 39647,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/crusader-s-resolve.svg",
+   "source": "Art/Cards/Paladin/unshaken-resolve.svg",
+   "sha256": "fd5f4e6c7eb7d65c516f8550eeba607b2ba6bb04a2cb0045393c66e1c8061bb6",
+   "bytes": 56750,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/devoted-guard.svg",
+   "source": "Art/Cards/Paladin/devoted-guard.svg",
+   "sha256": "e6eb1f2facdd7c3a307e1211172b8363857350b02a46ab3ceb19e133f80a892d",
+   "bytes": 32721,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/divine-favor.svg",
+   "source": "Art/Cards/Paladin/divine-favor.svg",
+   "sha256": "58eb9ec8de02b9389f0fa3a623bbdaff5a08411e3830a826999f0ef6592e0282",
+   "bytes": 28003,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/divine-smite.svg",
+   "source": "Art/Cards/Paladin/divine-strike.svg",
+   "sha256": "8ee4d254dd0ec6e4703f0b6bbd4e6084b868b53dc124158f622d1c6f1c402c8c",
+   "bytes": 33367,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/divine-strike.svg",
+   "source": "Art/Cards/Paladin/divine-strike.svg",
+   "sha256": "8ee4d254dd0ec6e4703f0b6bbd4e6084b868b53dc124158f622d1c6f1c402c8c",
+   "bytes": 33367,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/gleaming-shield.svg",
+   "source": "Art/Cards/Paladin/gleaming-shield.svg",
+   "sha256": "01b7c1a2ac0a80a4251e50dd5d509c5fa92177d7fb407d996eaad7e11e60fc7a",
+   "bytes": 34977,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/hallowed-blow.svg",
+   "source": "Art/Cards/Paladin/hallowed-blow.svg",
+   "sha256": "72359bb813540ef0735466478061f85d8b842e545cab603851330a691ed944f5",
+   "bytes": 24753,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/holy-avenger.svg",
+   "source": "Art/Cards/Paladin/holy-avenger.svg",
+   "sha256": "045a03f4ba1727f2d7e188f04e09ea06d25fb587844a91ff41b212fad9bfdd29",
+   "bytes": 58927,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/holy-crusade.svg",
+   "source": "Art/Cards/Paladin/holy-crusade.svg",
+   "sha256": "fb15b88ef5cea7362ff96e6e8bb7bbc9f3e933e5e1020e053ae8e81409caa34d",
+   "bytes": 53674,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/judgement.svg",
+   "source": "Art/Cards/Paladin/judgement.svg",
+   "sha256": "f2218656183d936207d11d136938f2a7cfe756ff4e210bb2a86463c4afb87295",
+   "bytes": 33974,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/judgment-day.svg",
+   "source": "Art/Cards/Paladin/judgment-day.svg",
+   "sha256": "de6bac9760b0ab642648c8f86d607d3e17055610eef801f34889384e424ddf04",
+   "bytes": 27964,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/keep-the-faith.svg",
+   "source": "Art/Cards/Paladin/keep-the-faith.svg",
+   "sha256": "da831c8978c5a4609bc8694f802146f50daca86b584729ccf7e1b9a01b6c1fdc",
+   "bytes": 38156,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/lay-on-hands.svg",
+   "source": "Art/Cards/Paladin/lay-on-hands.svg",
+   "sha256": "62963bb54852e418dfb8d6be5c06df03f69c285bfa89a768f6989bd5384c8f6e",
+   "bytes": 51426,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/oath-of-conquest.svg",
+   "source": "Art/Cards/Paladin/oath-of-conquest.svg",
+   "sha256": "4cfeeb2dccf9ea357c7a88efb497d52af0277ced55249bd342c1d2faa8b25204",
+   "bytes": 31812,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/oath-of-glory.svg",
+   "source": "Art/Cards/Paladin/oath-of-glory.svg",
+   "sha256": "cdb22979fe2daf723a426f2894e9ca248385a833ef5e40d3c9992c0bd432c4cb",
+   "bytes": 51175,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/oath-of-redemption.svg",
+   "source": "Art/Cards/Paladin/oath-of-redemption.svg",
+   "sha256": "312b0baaa337b811d003f46f4015e509e1fcf7f995a572e8126517045c03d4d5",
+   "bytes": 30628,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/oath-of-the-ancients.svg",
+   "source": "Art/Cards/Paladin/oath-of-the-ancients.svg",
+   "sha256": "0d82db5ee8fd006edd86b8b7d22c564cee1aa1f905dfb0cd13119bb446130917",
+   "bytes": 29290,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/oath-of-vengeance.svg",
+   "source": "Art/Cards/Paladin/oath-of-vengeance.svg",
+   "sha256": "ad7910b9798dc3cc4c5c1d0901b96a1416e4419e01b11d63af8d74f83a0c546b",
+   "bytes": 31562,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/oathbound-strike.svg",
+   "source": "Art/Cards/Paladin/oathbound-strike.svg",
+   "sha256": "b7b7fae42720438aa19bd09ceca611de2983878d10774eed3b1fa23f91736a1f",
+   "bytes": 29324,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/olive-branch.svg",
+   "source": "Art/Cards/Paladin/olive-branch.svg",
+   "sha256": "516222647940d222e2ecca64e9d0aba4b1d4dea49cd64f615cd7e5d7a0dabda4",
+   "bytes": 47194,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/paragon.svg",
+   "source": "Art/Cards/Paladin/paragon.svg",
+   "sha256": "172eb6c533748f47cbb12775208aae448ac481012ed21e85943859691bafa620",
+   "bytes": 58575,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/punish.svg",
+   "source": "Art/Cards/Paladin/punish.svg",
+   "sha256": "13a4de96bc2c17641a8429de9dde8536eebf19b0ca2cdd7dbd12e142d348de0d",
+   "bytes": 40309,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/rebuff.svg",
+   "source": "Art/Cards/Paladin/rebuff.svg",
+   "sha256": "69cb00c3f1ba15f8cb72040531e87ffba2255811b9f1f37cba5492e0d51db76b",
+   "bytes": 46296,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/resolute-strike.svg",
+   "source": "Art/Cards/Paladin/resolute-strike.svg",
+   "sha256": "33cda26da58dad809720fffe4a247c6521e3199a5ba64ea04249ba5fdc247cd2",
+   "bytes": 37430,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/retribution.svg",
+   "source": "Art/Cards/Paladin/retribution.svg",
+   "sha256": "50cca25e210127386fc64dda5ec4e278e7b1daeb92608ba998de8da275d77240",
+   "bytes": 38518,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/righteous-strike.svg",
+   "source": "Art/Cards/Paladin/righteous-strike.svg",
+   "sha256": "1cfafa987ca3293c41c0a6c6a05c05c60c378815633e310056739fd301568362",
+   "bytes": 23265,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/sacred-shield.svg",
+   "source": "Art/Cards/Paladin/sacred-shield.svg",
+   "sha256": "de1f6939dcd9a66b900f597164413e119d931c44b405d0a24b937f35cc37f76a",
+   "bytes": 38301,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/sentinel.svg",
+   "source": "Art/Cards/Paladin/sentinel.svg",
+   "sha256": "d6dc7510eb9d789f85a7d9e60786a7764cd58b7d9c2913869fa8d7e7949f3b4b",
+   "bytes": 52952,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/shield-of-faith.svg",
+   "source": "Art/Cards/Paladin/shield-of-faith.svg",
+   "sha256": "11dd4cafdc1acd6c8944846f145f222674c685fad351cae9f8cefe04de27a5fd",
+   "bytes": 34230,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/shielded-swing.svg",
+   "source": "Art/Cards/Paladin/shielded-swing.svg",
+   "sha256": "13e5df12999d556906879e9ed4c4ac77d87a21a8be2e30fc218c72cb8b74e2d7",
+   "bytes": 49153,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/shining-strike.svg",
+   "source": "Art/Cards/Paladin/shining-strike.svg",
+   "sha256": "2ac66dc474f576baaecef35b286e1afc72dddbfe139ea1f5a62e0a075035edec",
+   "bytes": 25138,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/steel-guard.svg",
+   "source": "Art/Cards/Paladin/steel-guard.svg",
+   "sha256": "9da0fba15f67fc385d0046980b566c445fc10dd3599bac5edcf1cd88286cd53b",
+   "bytes": 35792,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/turn-the-other-cheek.svg",
+   "source": "Art/Cards/Paladin/olive-branch.svg",
+   "sha256": "516222647940d222e2ecca64e9d0aba4b1d4dea49cd64f615cd7e5d7a0dabda4",
+   "bytes": 47194,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/unbowed.svg",
+   "source": "Art/Cards/Paladin/unbowed.svg",
+   "sha256": "15259a80363e2d03ee6db477423b3ecd45124af3a8cbf94b7cb46777aa9f6355",
+   "bytes": 33067,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/unbreakable-vow.svg",
+   "source": "Art/Cards/Paladin/unbreakable-vow.svg",
+   "sha256": "c616e0b7b25105902fe3b4f5576393a1e020f6d08640ac6c5016ab61a2d17763",
+   "bytes": 17107,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/unshaken-resolve.svg",
+   "source": "Art/Cards/Paladin/unshaken-resolve.svg",
+   "sha256": "fd5f4e6c7eb7d65c516f8550eeba607b2ba6bb04a2cb0045393c66e1c8061bb6",
+   "bytes": 56750,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/vow-of-courage.svg",
+   "source": "Art/Cards/Paladin/vow-of-courage.svg",
+   "sha256": "f62a1b6c0a040e8a588f2f6b218a2ae8e56e522b423b39e883d45d151566d62a",
+   "bytes": 21762,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/wrath-of-the-righteous.svg",
+   "source": "Art/Cards/Paladin/wrath-of-the-righteous.svg",
+   "sha256": "185cdff8eee19d5980cb389debf173789e3ee852897eae7044a9eb4c09d072e2",
+   "bytes": 29740,
+   "role": "art"
+  },
+  {
+   "path": "art/paladin/zealous-charge.svg",
+   "source": "Art/Cards/Paladin/zealous-charge.svg",
+   "sha256": "7d1bee21a406f16e74c25ffbdb9e92354a3a0cfecbddc79b907a92081e52e8b9",
+   "bytes": 22899,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/ambush.svg",
+   "source": "Art/Cards/Ranger/ambush.svg",
+   "sha256": "1b092ddd2410f4a89e48528146e12c7658ea0defeda9fab2dad2847b3815be40",
+   "bytes": 21448,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/barbed-shot.svg",
+   "source": "Art/Cards/Ranger/barbed-shot.svg",
+   "sha256": "842cd4fe100c65fc9fd65d069f73199534ef5ad319c018e4f70bd4bae9736fb1",
+   "bytes": 15769,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/bear-companion.svg",
+   "source": "Art/Cards/Ranger/bear-companion.svg",
+   "sha256": "1c444402a497212f912638018e230a03c7b23bb5dc284349e689b98fb33975d0",
+   "bytes": 11544,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/blood-trail.svg",
+   "source": "Art/Cards/Ranger/blood-trail.svg",
+   "sha256": "ddfe657c13df8b853de0adb66e70c78bcb81717ab9e5e08c76bd64d883a654d2",
+   "bytes": 23020,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/bramble-guard.svg",
+   "source": "Art/Cards/Ranger/bramble-guard.svg",
+   "sha256": "a1ca75a42023ed2d11d8286eb2e144d8b96dfc2b8fe62cfcb058687fd79c65cb",
+   "bytes": 17418,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/camouflage.svg",
+   "source": "Art/Cards/Ranger/camouflage.svg",
+   "sha256": "a101d5773d6a2511bb3a551cb2b45e5a869fb60f9dc40937f18d1d452f071acd",
+   "bytes": 23828,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/crippling-shot.svg",
+   "source": "Art/Cards/Ranger/crippling-shot.svg",
+   "sha256": "01de417d3edabcd58d6093fe4c2f0a46c61ba08e3700e170a8217eac6649dbbe",
+   "bytes": 10754,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/deadeye.svg",
+   "source": "Art/Cards/Ranger/deadeye.svg",
+   "sha256": "baf8a1cf12f8dc5120d1858c0370cff248881734ab63f76c9b481577aeaea7ea",
+   "bytes": 15650,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/draw-a-bead.svg",
+   "source": "Art/Cards/Ranger/sharpen-arrows.svg",
+   "sha256": "496b328aafbf682e5a62b26e4ed3c848ba0e40a8fedb327d58a699e6e36a7033",
+   "bytes": 12420,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/drive-the-quarry.svg",
+   "source": "Art/Cards/Ranger/drive-the-quarry.svg",
+   "sha256": "6c6c93ffd0dc5220533f52bc491bcedda15d78a7dec7886681f88af07efa0931",
+   "bytes": 19465,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/evasion.svg",
+   "source": "Art/Cards/Ranger/evasion.svg",
+   "sha256": "fb88cbf51315babd5a9b4562a40c9df4fd2291cdda9636e08074fdffd05746c6",
+   "bytes": 10617,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/first-blood.svg",
+   "source": "Art/Cards/Ranger/first-blood.svg",
+   "sha256": "6001e8bdc4b6ff5daa048b58fb203c31c64a5703dbac1bdcf0d56e461f1f23fe",
+   "bytes": 11095,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/fleet-of-foot.svg",
+   "source": "Art/Cards/Ranger/fleet-of-foot.svg",
+   "sha256": "69107d0033405e45f875e3fb8846451c3e10a912d1f5ec3572c93583f386d048",
+   "bytes": 12099,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/fletcher.svg",
+   "source": "Art/Cards/Ranger/fletcher.svg",
+   "sha256": "e8e8524852cbb0591a6fa9ef3a2a631552ae879523ae0d6a20319b6a15573425",
+   "bytes": 15554,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/forage.svg",
+   "source": "Art/Cards/Ranger/forage.svg",
+   "sha256": "0bb5e5890ffd20ddd273b473cc074f88185be225654a244896246a8ec91369ab",
+   "bytes": 30045,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/fresh-fletching.svg",
+   "source": "Art/Cards/Ranger/fresh-quiver.svg",
+   "sha256": "8ed1230fcd14498b9e39245d0ca18fcf548049fe178bc1203af32791ab5686a5",
+   "bytes": 14824,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/fresh-quiver.svg",
+   "source": "Art/Cards/Ranger/fresh-quiver.svg",
+   "sha256": "8ed1230fcd14498b9e39245d0ca18fcf548049fe178bc1203af32791ab5686a5",
+   "bytes": 14824,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/hail-of-thorns.svg",
+   "source": "Art/Cards/Ranger/thistle-guard.svg",
+   "sha256": "3bc95cd273c32c7bba67d036be59a64d13c01e697c7082ac974efad7410bfb8b",
+   "bytes": 20175,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/hawk-companion.svg",
+   "source": "Art/Cards/Ranger/hawk-companion.svg",
+   "sha256": "612dba24ecc911e76b3ba0b249975c0070d7eb382523a6f2a5d5a9fcd8428dd5",
+   "bytes": 10199,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/headshot.svg",
+   "source": "Art/Cards/Ranger/headshot.svg",
+   "sha256": "d85c314c439b64ef310566bb54b261bc9c5b923c3d0b3ff86cf7adc2e69b311a",
+   "bytes": 12217,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/high-volley.svg",
+   "source": "Art/Cards/Ranger/rain-of-arrows.svg",
+   "sha256": "4bc1f98e8a07e80ea8c4df42026bff1cf618a996197347faa3df3ddb37da71b2",
+   "bytes": 18315,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/hit-and-run.svg",
+   "source": "Art/Cards/Ranger/hit-and-run.svg",
+   "sha256": "8b7e4ba7ea4f9953121fa4025f1d486ac1a2dea21e2ae57ab4a15036289600f6",
+   "bytes": 18159,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/hound-at-heel.svg",
+   "source": "Art/Cards/Ranger/hound-companion.svg",
+   "sha256": "1a188f08db1cf09cd60c8b7cd087f1607563a8b2047b463e083e9f3332f1283f",
+   "bytes": 18425,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/hound-companion.svg",
+   "source": "Art/Cards/Ranger/hound-companion.svg",
+   "sha256": "1a188f08db1cf09cd60c8b7cd087f1607563a8b2047b463e083e9f3332f1283f",
+   "bytes": 18425,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/hunter-s-mark.svg",
+   "source": "Art/Cards/Ranger/hunter-s-mark.svg",
+   "sha256": "73b6307e9ffde29cad6651b9c88b06e05a3b22c169253b9ebae12731c19d2a68",
+   "bytes": 15306,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/hunter-s-shot.svg",
+   "source": "Art/Cards/Ranger/hunter-s-shot.svg",
+   "sha256": "9138d7127f30970e2d040bf7cb45ab555edb2e4ba26b9c459aa222f709c03cb3",
+   "bytes": 9511,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/long-shot.svg",
+   "source": "Art/Cards/Ranger/long-shot.svg",
+   "sha256": "062b542b67195d6be95c8486b913f18b84353326e0929bc2fb5e8b9890642017",
+   "bytes": 15056,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/lord-of-the-hunt.svg",
+   "source": "Art/Cards/Ranger/lord-of-the-hunt.svg",
+   "sha256": "9cf88c427ae2e21483002b0c2ab86e97d94260f6380f970225448e3d9bc359e8",
+   "bytes": 39042,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/mark-of-the-hunter.svg",
+   "source": "Art/Cards/Ranger/mark-of-the-hunter.svg",
+   "sha256": "779c84f1fef68d525fdce8d32854dbf4556602dd128167b78dc0d80fbae50e8c",
+   "bytes": 16939,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/master-huntsman.svg",
+   "source": "Art/Cards/Ranger/master-huntsman.svg",
+   "sha256": "d11544b9ae41ab9f7ed977f5ab00bf5189095f7bb531ead01744ee36dc8ec4a0",
+   "bytes": 21502,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/one-with-the-wild.svg",
+   "source": "Art/Cards/Ranger/one-with-the-wild.svg",
+   "sha256": "999597390688009b7bf226e20d08ba8d08e070fea7382230e7c91200f3bff453",
+   "bytes": 39680,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/owl-companion.svg",
+   "source": "Art/Cards/Ranger/owl-companion.svg",
+   "sha256": "c88df9bc516de4835c640dfc042ea737e7f73f0f082c616892196ff1cc50086d",
+   "bytes": 20691,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/parting-shot.svg",
+   "source": "Art/Cards/Ranger/parting-shot.svg",
+   "sha256": "7f609dc2742c8ba6398be5416a6ed260a4a4d20bbf3861564257502b27bb6d98",
+   "bytes": 14882,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/pinned-down.svg",
+   "source": "Art/Cards/Ranger/pinned-down.svg",
+   "sha256": "11d484ea6bd446778b3dcf3147d967243c95ee29ebd7c4b6ccfbbe4f3626943d",
+   "bytes": 22097,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/pinning-shot.svg",
+   "source": "Art/Cards/Ranger/pinning-shot.svg",
+   "sha256": "5f21b9f4c6f4198f2601744dfbfed82c4c66feb362465c048d0cadeb0a48a799",
+   "bytes": 13512,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/pit-trap.svg",
+   "source": "Art/Cards/Ranger/pit-trap.svg",
+   "sha256": "a3d7723de8ab7ef8d22fbdf75b9e11d794878f6ed3a7f99132cc96474715f971",
+   "bytes": 16045,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/quick-shot.svg",
+   "source": "Art/Cards/Ranger/quick-shot.svg",
+   "sha256": "66f1a212bce164ff5d6ae5e7e8bc7788a8af89e7dc9207d9f7037287b5ae5f1f",
+   "bytes": 13287,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/rain-of-arrows.svg",
+   "source": "Art/Cards/Ranger/rain-of-arrows.svg",
+   "sha256": "4bc1f98e8a07e80ea8c4df42026bff1cf618a996197347faa3df3ddb37da71b2",
+   "bytes": 18315,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/ranger-s-focus.svg",
+   "source": "Art/Cards/Ranger/ranger-s-focus.svg",
+   "sha256": "0e8bca45808258cc33fa2b49650b0f510ec2dcbcac6d0c7cd9ed60fe8f1e172a",
+   "bytes": 13941,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/running-shot.svg",
+   "source": "Art/Cards/Ranger/running-shot.svg",
+   "sha256": "f444e0d52419b18df90531a0924aa6926193c607a9216670814833eccbb1c816",
+   "bytes": 16133,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/scatter-shot.svg",
+   "source": "Art/Cards/Ranger/scatter-shot.svg",
+   "sha256": "c76a73ac504e912ad821efa3f15f933df0f2441d5ed43586e5527580be549b0b",
+   "bytes": 15129,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/sharpen-arrows.svg",
+   "source": "Art/Cards/Ranger/sharpen-arrows.svg",
+   "sha256": "496b328aafbf682e5a62b26e4ed3c848ba0e40a8fedb327d58a699e6e36a7033",
+   "bytes": 12420,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/snare-trap.svg",
+   "source": "Art/Cards/Ranger/snare-trap.svg",
+   "sha256": "93fd607c1ed5559857ec3813c87c05558045b08327dfdf6d3f3e267e13a0f45a",
+   "bytes": 21979,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/steady-aim.svg",
+   "source": "Art/Cards/Ranger/steady-aim.svg",
+   "sha256": "6e113920cbe2f7908e8d936e159c5877ed5e43eab34816a5d1ecbdeec9e502db",
+   "bytes": 11758,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/take-aim.svg",
+   "source": "Art/Cards/Ranger/take-aim.svg",
+   "sha256": "7498dc2f74117acaa91981eba6796b2d30542e925df2c9787328ac738bf5a140",
+   "bytes": 15887,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/take-cover.svg",
+   "source": "Art/Cards/Ranger/take-cover.svg",
+   "sha256": "cd754ec13b332b8687564685b128f255d9720f18b955a6b7941c6b215a1956da",
+   "bytes": 10178,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/thistle-guard.svg",
+   "source": "Art/Cards/Ranger/thistle-guard.svg",
+   "sha256": "3bc95cd273c32c7bba67d036be59a64d13c01e697c7082ac974efad7410bfb8b",
+   "bytes": 20175,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/thousand-league-shot.svg",
+   "source": "Art/Cards/Ranger/thousand-league-shot.svg",
+   "sha256": "0b9acbc91632db0b3b49f80e7790bff10d5b2fc47409a137f497b82691557038",
+   "bytes": 12316,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/thrill-of-the-hunt.svg",
+   "source": "Art/Cards/Ranger/thrill-of-the-hunt.svg",
+   "sha256": "d1e856d1ea30fab71f6aaed72dc37125dfb2fea0b1f1bd1b3a050a22ef3606eb",
+   "bytes": 16099,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/track.svg",
+   "source": "Art/Cards/Ranger/track.svg",
+   "sha256": "57948445b24fdd3c6ce8d395bac8f8e17e9337d5ae928df88868b5af1920c095",
+   "bytes": 7818,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/tripwire.svg",
+   "source": "Art/Cards/Ranger/tripwire.svg",
+   "sha256": "f30f19205f1208f8ea3d9a66805dee08367430b6901ad6cf0cb6fa41cf3ffa19",
+   "bytes": 13723,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/volley.svg",
+   "source": "Art/Cards/Ranger/volley.svg",
+   "sha256": "1035176a41a2b9de5fde736a2d48aea8b3a695a7eacd2f4aa7072ba3bf015dcc",
+   "bytes": 21774,
+   "role": "art"
+  },
+  {
+   "path": "art/ranger/wolf-companion.svg",
+   "source": "Art/Cards/Ranger/wolf-companion.svg",
+   "sha256": "a147d6ceebb84fcbe2e67d9616223df3a5744988b37f66b3978c10be241c6d9d",
+   "bytes": 19772,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/absorb.svg",
+   "source": "Art/Cards/Wizard/absorb.svg",
+   "sha256": "f89f1cb7495990fe7805fd7252261b8d5304b841f653d8d9cfc9a81955942e4b",
+   "bytes": 15352,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/acid-spray.svg",
+   "source": "Art/Cards/Wizard/acid-spray.svg",
+   "sha256": "00751fe44c6c03339e9704f1e1a2546a32829b7f901e628cd0dd58f7da5a2ed2",
+   "bytes": 49002,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/ancient-scroll.svg",
+   "source": "Art/Cards/Wizard/ancient-scroll.svg",
+   "sha256": "19f4ecd904f0a0219dd6162a60f8c0337a355b457a51a9bbc4882bba8c60f917",
+   "bytes": 21450,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/arcane-blast.svg",
+   "source": "Art/Cards/Wizard/arcane-blast.svg",
+   "sha256": "487d3ed032615f86264cd0695bc600d6041d013b81c91f3221e5f088e46482fd",
+   "bytes": 20310,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/arcane-conversion.svg",
+   "source": "Art/Cards/Wizard/arcane-conversion.svg",
+   "sha256": "095f485d2edf47e1a3f509e8591852fe993a50b20da5605caa0279c347ea2437",
+   "bytes": 25521,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/arcane-lance.svg",
+   "source": "Art/Cards/Wizard/arcane-lance.svg",
+   "sha256": "1f5b36c26eba8a177810411b18217629610783d0840e0e0c8ec44bacf9dde12c",
+   "bytes": 53600,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/arcane-mastery.svg",
+   "source": "Art/Cards/Wizard/arcane-mastery.svg",
+   "sha256": "72a27ed83bc96d1b282cf349c68aa5143b39ab03a634874096f1644c670c93e6",
+   "bytes": 47299,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/arcane-study.svg",
+   "source": "Art/Cards/Wizard/arcane-study.svg",
+   "sha256": "36f20e3f8514c098088d1558756693244ef7f3806a706d2cfe422f15330315c6",
+   "bytes": 35821,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/archmage.svg",
+   "source": "Art/Cards/Wizard/archmage.svg",
+   "sha256": "0184597b22b7fd0ad41ea12316cdb069dd63017a8807d4e7eacde15d38894523",
+   "bytes": 27243,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/channel.svg",
+   "source": "Art/Cards/Wizard/channel.svg",
+   "sha256": "fa5b34545c02d44fee105cc04a576216560801ce6a07685f8d186d2c43312e3f",
+   "bytes": 18157,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/circle-of-warding.svg",
+   "source": "Art/Cards/Wizard/circle-of-warding.svg",
+   "sha256": "ab88498c40020348d68f351acb1a7111d766c42139247b1c179d5214ea686ec2",
+   "bytes": 42526,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/combust.svg",
+   "source": "Art/Cards/Wizard/combust.svg",
+   "sha256": "3cd17aa7c2a7a21d60af5e1aba67e192fe13227f143d58c1dfc079d36b3aaefe",
+   "bytes": 30283,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/cone-of-cold.svg",
+   "source": "Art/Cards/Wizard/cone-of-cold.svg",
+   "sha256": "afb36227bc28efa9c79ad1edb43f489feafaf8fbdd9d53f605c77b2c584fe4c1",
+   "bytes": 12029,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/contingency.svg",
+   "source": "Art/Cards/Wizard/contingency.svg",
+   "sha256": "06e58936f73cbdf83701bd72b15d7a209815a61fdb39470d1e5463ae11e2f52f",
+   "bytes": 18653,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/counterspell.svg",
+   "source": "Art/Cards/Wizard/counterspell.svg",
+   "sha256": "e28a0e00eb915cd036a35028b9954a2fde5d5c2d8d8fe05a0f062801b3140e57",
+   "bytes": 24029,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/disintegrate.svg",
+   "source": "Art/Cards/Wizard/disintegrate.svg",
+   "sha256": "ede403224d0aa3b7a09a3372fae5ef74e8b9a8a7e696b0710dff91b7dc26d25a",
+   "bytes": 21946,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/draining-ward.svg",
+   "source": "Art/Cards/Wizard/draining-ward.svg",
+   "sha256": "3bd667f8c18876eeff0717cd218cd6f0b16818b1f326254c6a67b8eb50871c42",
+   "bytes": 14598,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/elemental-blast.svg",
+   "source": "Art/Cards/Wizard/elemental-blast.svg",
+   "sha256": "6da93cf651ba724b2619d07690fc9b11505a72f10fbc79f332af449f1e53942f",
+   "bytes": 37503,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/empowered-blast.svg",
+   "source": "Art/Cards/Wizard/empowered-blast.svg",
+   "sha256": "932d2b7006947e9eb76e32a60a774c9c925a55a5fba4f3964fe2ac929e2382de",
+   "bytes": 30013,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/fire-ward.svg",
+   "source": "Art/Cards/Wizard/fire-ward.svg",
+   "sha256": "43a356d926294c7f49826c4feeddbf9fdf01eaca9b6fa96beb4cc51e9be89639",
+   "bytes": 23596,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/force-bubble.svg",
+   "source": "Art/Cards/Wizard/force-bubble.svg",
+   "sha256": "cf0631d7e56b481c13bdfd28d950efb92a2ff5b26fe3fd9b3ebba6be4b175786",
+   "bytes": 14253,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/forked-lightning.svg",
+   "source": "Art/Cards/Wizard/forked-lightning.svg",
+   "sha256": "de9e697de1f50ea8a7324c4b6790daca44deb98f4da3418d21b4adb3a68a153a",
+   "bytes": 11647,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/haste.svg",
+   "source": "Art/Cards/Wizard/haste.svg",
+   "sha256": "f88b7eaa15f61577e2bb5eb7683fa4a45806c5e34e47029b379809ab40357a62",
+   "bytes": 30668,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/lightning-arc.svg",
+   "source": "Art/Cards/Wizard/lightning-arc.svg",
+   "sha256": "ca164941a823629087a8e6ec758e192ce9ce007a77a20daa26cf464dc6eeac84",
+   "bytes": 20707,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/mage-armor.svg",
+   "source": "Art/Cards/Wizard/mage-armor.svg",
+   "sha256": "75e3ff2e26e8333503379ef83b8fa7d91c0a8f7632e315c2a8a76d2a08e8155a",
+   "bytes": 22072,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/magic-missile.svg",
+   "source": "Art/Cards/Wizard/magic-missile.svg",
+   "sha256": "6cbe91c1fc13274af3ab3b486d0bb0bebc427a6a2a01aa01f42950331a921886",
+   "bytes": 40931,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/mind-spike.svg",
+   "source": "Art/Cards/Wizard/mind-spike.svg",
+   "sha256": "e846019d8e5d3e8df785b6ebc2ff724f1d4b198e5514468a046cc24aa5e53a6a",
+   "bytes": 34419,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/mist-form.svg",
+   "source": "Art/Cards/Wizard/mist-form.svg",
+   "sha256": "b0963cb3b383b40513c504cad365ff107bf6c97d16f2a33a06e3c90539cbfcf7",
+   "bytes": 25224,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/mobius-shield.svg",
+   "source": "Art/Cards/Wizard/mobius-shield.svg",
+   "sha256": "ce9eff6450a397fa00bee098c230176f54cbd09bb68c59afd6df21df69f6a734",
+   "bytes": 20470,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/prestidigitation.svg",
+   "source": "Art/Cards/Wizard/prestidigitation.svg",
+   "sha256": "3a0b85681c6f609642dee7cf6259888a4f79ac2749ecafb4cea3d3c897cc849c",
+   "bytes": 15867,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/purity-seal.svg",
+   "source": "Art/Cards/Wizard/purity-seal.svg",
+   "sha256": "d08584c9f07248a48908f01db43548e9b56917620bf572a437a2558665b5614a",
+   "bytes": 15626,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/quiet-study.svg",
+   "source": "Art/Cards/Wizard/quiet-study.svg",
+   "sha256": "cb7e9e205c45de07b274bbe95de68899d1cb8c74c36d846cf656b0701701dcd9",
+   "bytes": 21271,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/ray-of-frost.svg",
+   "source": "Art/Cards/Wizard/ray-of-frost.svg",
+   "sha256": "3293ddcffda7d0dceeee3c600bc8c1f7ca321b088c20c74bec40d141af8c284e",
+   "bytes": 15432,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/recall.svg",
+   "source": "Art/Cards/Wizard/recall.svg",
+   "sha256": "0d165f1d36c8faadb0d5314e38987945acc7bb1339ff1a3c246eb6e0a4154e85",
+   "bytes": 15238,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/rewrite-reality.svg",
+   "source": "Art/Cards/Wizard/rewrite-reality.svg",
+   "sha256": "24eec555c8889d6d18affead6b309e268faba6f5a384306105817314572afb32",
+   "bytes": 17726,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/ritual-casting.svg",
+   "source": "Art/Cards/Wizard/ritual-casting.svg",
+   "sha256": "2bf9b1117b94afa0cbf728d7e9b6bbc8e30a8f281aefff9d2954a93813596234",
+   "bytes": 28332,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/runic-ward.svg",
+   "source": "Art/Cards/Wizard/runic-ward.svg",
+   "sha256": "a17fde4276d32a6e3a9118becce57991c3924e580bbe05a2a09865038a197dc5",
+   "bytes": 17858,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/scholar-s-guard.svg",
+   "source": "Art/Cards/Wizard/scholar-s-guard.svg",
+   "sha256": "eb3b55eea1074041906d01210128b52b6a928ed1197ea3a128f002ecf60cf80f",
+   "bytes": 14001,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/scholar-s-strike.svg",
+   "source": "Art/Cards/Wizard/scholar-s-strike.svg",
+   "sha256": "bebf7f678e91a5e2e2db01a24b7f76c9511bfb80f7ac3ff21784aee448f8767c",
+   "bytes": 13107,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/shield.svg",
+   "source": "Art/Cards/Wizard/shield.svg",
+   "sha256": "fe031e24955683f9e8213b456285528ec4803e6e4273945740414f18456a3857",
+   "bytes": 10175,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/shocking-grasp.svg",
+   "source": "Art/Cards/Wizard/shocking-grasp.svg",
+   "sha256": "cac23762307558b67d2234e04ece45e83ac45853deb9fdec90419f1dbb51d0a7",
+   "bytes": 35494,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/spell-focus.svg",
+   "source": "Art/Cards/Wizard/spell-focus.svg",
+   "sha256": "766c47ed1f2c2c86871cec3d8c7e5a9e0ff6f66b0c63d5136cfa5995b3534c94",
+   "bytes": 20444,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/spell-slot.svg",
+   "source": "Art/Cards/Wizard/spell-slot.svg",
+   "sha256": "ec15cf10fe8b68f073a847697346963b3f73494bd92c6002af7d0aade14c2acb",
+   "bytes": 23673,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/spellbook.svg",
+   "source": "Art/Cards/Wizard/spellbook.svg",
+   "sha256": "e2ebad3cfea5cc17e2e1f2c2115bafee9eadcd07c3e638702ce0d7bfb9e04aae",
+   "bytes": 32448,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/superheat.svg",
+   "source": "Art/Cards/Wizard/superheat.svg",
+   "sha256": "7b42dea35bdc94157d34bd88528106f378567aa854f0ce264dc6a55296d62015",
+   "bytes": 14611,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/time-stop.svg",
+   "source": "Art/Cards/Wizard/time-stop.svg",
+   "sha256": "6dc463081f577826df9a36feb3bf41f5bcff1415e95b21f83a0bdd7ac6f82d34",
+   "bytes": 59276,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/tutor.svg",
+   "source": "Art/Cards/Wizard/tutor.svg",
+   "sha256": "1d2490bf574476ac97fe1bcf9574d3f355ec73f9c6a58725bd1357071d187a4c",
+   "bytes": 28098,
+   "role": "art"
+  },
+  {
+   "path": "art/wizard/wish.svg",
+   "source": "Art/Cards/Wizard/wish.svg",
+   "sha256": "e5bd4205559b080fe74ab0f206242326e8a119b176316f7d67cd5b7844ef5313",
+   "bytes": 16001,
+   "role": "art"
+  },
+  {
    "path": "_framework/blazor.boot.json",
-   "sha256": "1b416e3345dadcd7c96adfc23ef07155e694da3bea20a79dbfd9d2d0ffa609f5",
+   "sha256": "817231832470d277022476e0e183ebffa0c0fe658fc340ba21522b131e41ac57",
    "bytes": 5089,
    "role": "generated"
   },
   {
    "path": "_framework/CardEngine.wasm",
-   "sha256": "17a87ec509b4e655cd22bb0e8981b871290437aefd601cff995555370e59c00c",
+   "sha256": "19d5760205c5f54413e13b702d3f564f1d624420e1fa1d295d8389b74ef04836",
    "bytes": 7957,
    "role": "generated"
   },
   {
    "path": "_framework/CardText.wasm",
-   "sha256": "693b1305f11515acab8ecda67119f829800e717baa7cef7c53dd12f69c79ed9d",
-   "bytes": 148245,
+   "sha256": "cb114cd241182dbe74471bd61e1f58028ad85708f5dfb155b52e5fc2503c5c20",
+   "bytes": 161557,
    "role": "generated"
   },
   {
@@ -2580,19 +4729,19 @@
   },
   {
    "path": "_framework/Game.Core.wasm",
-   "sha256": "dd5537261f70769b083c82279f5b3a62cc18095ba6501340ecc9e299476fe4c7",
-   "bytes": 1131797,
+   "sha256": "f5bcc70c50104dfa6c981785f9fb0fc863d43a4735d84a60a3cc7758cf5d2fd6",
+   "bytes": 1181973,
    "role": "generated"
   },
   {
    "path": "_framework/Game.Presentation.wasm",
-   "sha256": "060cc5213e87a7e415617ef8c63dc8d0355e3c8ac6479a2e536283b967894700",
+   "sha256": "9311b8dc644eac6493025116e8a946125308e5ac7e2dfbf332789cd7ebc4c184",
    "bytes": 37653,
    "role": "generated"
   },
   {
    "path": "_framework/Newtonsoft.Json.wasm",
-   "sha256": "3fef0b2c4ef86109e4c4ae6057994a8f6f0770d723207a1f4d4d158b4f9d59b8",
+   "sha256": "ce5c5bb2af5df27fd606e1dec2ffc8950070f18bd3fecb0577fd8433ba06ee42",
    "bytes": 339221,
    "role": "generated"
   },
@@ -2640,8 +4789,8 @@
   },
   {
    "path": "_framework/System.Console.wasm",
-   "sha256": "1fa9433c60a3ae58f9e4ec4879600fed933f416a5be092756f7ac7be8659e456",
-   "bytes": 15125,
+   "sha256": "8bdd6645f760885316912c22a8eac110d062b9bb93383b36d602ea0234dce935",
+   "bytes": 15637,
    "role": "generated"
   },
   {
@@ -2664,7 +4813,7 @@
   },
   {
    "path": "_framework/System.Linq.wasm",
-   "sha256": "31192694e3e44be5fc957f23de6e78bd178b421b0f517b607936a221f8154e36",
+   "sha256": "2770a704f648260c5769e95a2ac4c00b41c3f595af3175dd5a2df13833dbc80e",
    "bytes": 65301,
    "role": "generated"
   },
@@ -2676,8 +4825,8 @@
   },
   {
    "path": "_framework/System.Private.CoreLib.wasm",
-   "sha256": "1a3047defa6437f9b9a32c119acc755429b6590cf2412231766499ad773b2637",
-   "bytes": 1548565,
+   "sha256": "f2c6f191667ad0e8b5544ed67ef633309cebe86d0aaf40d208b82ea91112e234",
+   "bytes": 1550101,
    "role": "generated"
   },
   {

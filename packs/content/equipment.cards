@@ -1,0 +1,174 @@
+{
+  "name": "Equipment",
+  "cards": [],
+  "cardPackages": [
+    {
+      "name": "shield",
+      "cards": [
+        {
+          "name": "Shield Bash",
+          "description": "",
+          "rarity": "Common",
+          "modifiersData": [
+            {
+              "name": "Stun",
+              "parameters": [ 0, 2 ]
+            },
+            {
+              "name": "Melee"
+            },
+            {
+              "name": "ShieldModifiers"
+            },
+            {
+              "name": "AttackCost",
+              "parameters": [ 1 ]
+            }
+          ]
+        },
+        {
+          "name": "Raise Shield",
+          "description": "",
+          "rarity": "Common",
+          "modifiersData": [
+            {
+              "name": "DefenseCost",
+              "parameters": [ 1 ]
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 2 ]
+            }
+          ]
+        },
+        {
+          "name": "Tighten Straps",
+          "description": "",
+          "rarity": "Uncommon",
+          "modifiersData": [
+            {
+              "name": "ActionCost",
+              "parameters": [ 1 ]
+            },
+            {
+              "name": "Improve",
+              "parameters": [ 0, -1, "library", "choose" ],
+              "children": [
+                {
+                  "name": "Defense"
+                },
+                {
+                  "name": "EquipmentBlock",
+                  "parameters": [ 0.25 ]
+                }
+              ]
+            },
+            {
+              "name": "Exhaust"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sword",
+      "cards": [
+        {
+          "name": "Slash",
+          "description": "",
+          "rarity": "Common",
+          "modifiersData": [
+            {
+              "name": "AttackCost",
+              "parameters": [ 1 ]
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.5 ]
+            },
+            {
+              "name": "WeaponModifiers"
+            },
+            {
+              "name": "WeaponRange"
+            },
+            {
+              "name": "Bleed",
+              "parameters": [ 0, 4 ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hammer",
+      "cards": [
+        {
+          "name": "Hammer Time",
+          "description": "",
+          "rarity": "Common",
+          "modifiersData": [
+            {
+              "name": "AttackCost",
+              "parameters": [ 1 ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "greatsword",
+      "cards": [
+        {
+          "name": "Overhead Swing",
+          "description": "",
+          "rarity": "Common",
+          "modifiersData": [
+            {
+              "name": "AttackCost",
+              "parameters": [ 2 ]
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 2.5 ]
+            },
+            {
+              "name": "WeaponModifiers"
+            },
+            {
+              "name": "WeaponRange"
+            }
+          ]
+        },
+        {
+          "name": "Meet the Challenge",
+          "description": "",
+          "rarity": "Common",
+          "modifiersData": [
+            {
+              "name": "DefenseCost",
+              "parameters": [ 1 ]
+            },
+            {
+              "name": "EquipmentBlock"
+            },
+            {
+              "name": "Exploit",
+              "parameters": [ 0 ],
+              "children": [
+                {
+                  "name": "Might",
+                  "parameters": [ 0, 0 ]
+                },
+                {
+                  "name": "Might",
+                  "parameters": [ 0, 1 ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -93,7 +93,7 @@
         },
         {
           "name": "WeaponDamage",
-          "parameters": [ 1.25 ]
+          "parameters": [ 2 ]
         },
         {
           "name": "Pierce",
@@ -126,7 +126,7 @@
           "children": [
             {
               "name": "WeaponDamage",
-              "parameters": [ 0.25 ]
+              "parameters": [ 0.5 ]
             }
           ]
         },
@@ -197,7 +197,7 @@
         },
         {
           "name": "AttackCost",
-          "parameters": [ 2 ]
+          "parameters": [ 1 ]
         },
         {
           "name": "WeaponRange"
@@ -215,11 +215,11 @@
       "modifiersData": [
         {
           "name": "WeaponDamage",
-          "parameters": [ 2.0 ]
+          "parameters": [ 2.25 ]
         },
         {
           "name": "Vulnerable",
-          "parameters": [ 0, 1 ]
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "AttackCost",
@@ -249,7 +249,7 @@
         },
         {
           "name": "Stun",
-          "parameters": [ 1, 2 ]
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "AttackCost",
@@ -257,6 +257,9 @@
         },
         {
           "name": "WeaponRange"
+        },
+        {
+          "name": "Melee"
         }
       ],
       "animation": { "effect": "physical" },
@@ -306,7 +309,7 @@
       "modifiersData": [
         {
           "name": "WeaponDamage",
-          "parameters": [ 0.75 ]
+          "parameters": [ ".85" ]
         },
         {
           "name": "Vulnerable",
@@ -392,7 +395,7 @@
       }
     },
     {
-      "name": "Brace Yourself",
+      "name": "Hold Fast",
       "description": "",
       "rarity": "Common",
       "modifiersData": [
@@ -446,7 +449,8 @@
         },
         {
           "name": "Cleanse",
-          "parameters": [ 0, 2 ]
+          "parameters": [ 0, 2 ],
+          "children": []
         },
         {
           "name": "DefenseCost",
@@ -692,7 +696,7 @@
         },
         {
           "name": "Slow",
-          "parameters": [ 1, 5 ]
+          "parameters": [ 0, 5 ]
         },
         {
           "name": "WeaponModifiers"
@@ -721,7 +725,7 @@
           "children": [
             {
               "name": "AdjustHealth",
-              "parameters": [ -3 ]
+              "parameters": [ 0, -2 ]
             },
             {
               "name": "WeaponDamage",
@@ -845,7 +849,8 @@
         },
         {
           "name": "Cleanse",
-          "parameters": [ 0, 2 ]
+          "parameters": [ 0, 2 ],
+          "children": []
         },
         {
           "name": "DefenseCost",
@@ -913,7 +918,7 @@
       }
     },
     {
-      "name": "Parry",
+      "name": "Counter",
       "description": "",
       "rarity": "Uncommon",
       "modifiersData": [
@@ -946,9 +951,6 @@
         {
           "name": "Invulnerable",
           "parameters": [ 0, 1 ]
-        },
-        {
-          "name": "Exhaust"
         },
         {
           "name": "ActionCost",
@@ -1283,10 +1285,6 @@
           "parameters": [ -1 ],
           "children": [
             {
-              "name": "WeaponDamage",
-              "parameters": [ 0.75 ]
-            },
-            {
               "name": "Might",
               "parameters": [ 0, 1 ]
             },
@@ -1301,6 +1299,10 @@
             {
               "name": "Frailty",
               "parameters": [ 0, 1 ]
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 0.75 ]
             }
           ]
         },
@@ -1309,7 +1311,7 @@
         },
         {
           "name": "AttackCost",
-          "parameters": [ 0 ]
+          "parameters": [ 1 ]
         },
         {
           "name": "WeaponRange"
@@ -1354,20 +1356,6 @@
       "rarity": "Epic",
       "modifiersData": [
         {
-          "name": "ActionCost",
-          "parameters": [ 0 ]
-        },
-        {
-          "name": "Innate"
-        },
-        {
-          "name": "Retain",
-          "parameters": [ 0, 1, "self" ]
-        },
-        {
-          "name": "Exhaust"
-        },
-        {
           "name": "Improve",
           "parameters": [ 0, -1, "library" ],
           "children": [
@@ -1382,6 +1370,20 @@
               "name": "Exhaust"
             }
           ]
+        },
+        {
+          "name": "ActionCost",
+          "parameters": [ 0 ]
+        },
+        {
+          "name": "Innate"
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "Exhaust"
         }
       ],
       "imageData": {

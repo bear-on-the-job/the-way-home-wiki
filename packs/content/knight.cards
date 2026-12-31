@@ -1,6 +1,6 @@
 {
   "name": "Knight",
-  "description": "Plate, oath and lance: stand between the party and harm, answer every blow the shield meets, and break the line with one great charge.",
+  "description": "Plate, oath and shield: stand between the party and harm, carry the guard over from turn to turn, and throw its whole weight back at whoever struck it.",
   "cardPackage": {
     "name": "Base",
     "cards": [
@@ -38,7 +38,7 @@
           },
           {
             "name": "Slow",
-            "parameters": [ 1, 2 ]
+            "parameters": [ 0, 5 ]
           },
           {
             "name": "AttackCost",
@@ -52,7 +52,7 @@
         "animation": { "effect": "sonic" }
       },
       {
-        "name": "Raise Shield",
+        "name": "Defend",
         "description": "",
         "count": 3,
         "rarity": "Common",
@@ -80,11 +80,11 @@
       "modifiersData": [
         {
           "name": "WeaponDamage",
-          "parameters": [ 1.75 ]
+          "parameters": [ 2.0 ]
         },
         {
           "name": "Pierce",
-          "parameters": [ 3 ]
+          "parameters": [ 8 ]
         },
         {
           "name": "WeaponModifiers"
@@ -100,17 +100,23 @@
       "animation": { "speed": "slow" }
     },
     {
-      "name": "Find the Gap",
+      "name": "Vanguard",
       "description": "",
       "rarity": "Common",
       "modifiersData": [
         {
-          "name": "Vulnerable",
-          "parameters": [ 0, 1 ]
-        },
-        {
           "name": "WeaponDamage",
           "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Combo",
+          "parameters": [ -1, "after" ],
+          "children": [
+            {
+              "name": "Plating",
+              "parameters": [ 0, 2 ]
+            }
+          ]
         },
         {
           "name": "WeaponModifiers"
@@ -134,11 +140,11 @@
           "parameters": [ 1.0 ]
         },
         {
-          "name": "Exploit",
+          "name": "Enhance",
           "parameters": [ 0 ],
           "children": [
             {
-              "name": "Weakness"
+              "name": "Plating"
             },
             {
               "name": "WeaponDamage",
@@ -166,6 +172,10 @@
         {
           "name": "WeaponDamage",
           "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 0, 3 ]
         },
         {
           "name": "AreaOfEffect",
@@ -197,29 +207,8 @@
           "parameters": [ "block", "damage", 0.5 ]
         },
         {
-          "name": "WeaponModifiers"
-        },
-        {
-          "name": "AttackCost",
-          "parameters": [ 1 ]
-        },
-        {
-          "name": "WeaponRange"
-        }
-      ]
-    },
-    {
-      "name": "Warhammer Blow",
-      "description": "",
-      "rarity": "Common",
-      "modifiersData": [
-        {
-          "name": "WeaponDamage",
-          "parameters": [ 0.75 ]
-        },
-        {
-          "name": "Frailty",
-          "parameters": [ 0, 2 ]
+          "name": "Speed",
+          "parameters": [ 1, 3 ]
         },
         {
           "name": "WeaponModifiers"
@@ -243,14 +232,12 @@
           "parameters": [ 0.75 ]
         },
         {
-          "name": "Multi",
-          "parameters": [ 1 ],
-          "children": [
-            {
-              "name": "Fortitude",
-              "parameters": [ 0, 1 ]
-            }
-          ]
+          "name": "Fortitude",
+          "parameters": [ 0, 1 ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "WeaponModifiers"
@@ -274,8 +261,8 @@
           "parameters": [ 1.0 ]
         },
         {
-          "name": "Fortitude",
-          "parameters": [ 0, 1 ]
+          "name": "Plating",
+          "parameters": [ 0, 3 ]
         },
         {
           "name": "ShieldModifiers"
@@ -293,17 +280,11 @@
       "modifiersData": [
         {
           "name": "EquipmentBlock",
-          "parameters": [ 1.5 ]
+          "parameters": [ 1.75 ]
         },
         {
-          "name": "Combo",
-          "parameters": [ 1, "after" ],
-          "children": [
-            {
-              "name": "EquipmentBlock",
-              "parameters": [ 0.25 ]
-            }
-          ]
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "ShieldModifiers"
@@ -337,7 +318,7 @@
       ]
     },
     {
-      "name": "Kite Shield",
+      "name": "Enduring Shield",
       "description": "",
       "rarity": "Common",
       "modifiersData": [
@@ -346,8 +327,8 @@
           "parameters": [ 1.0 ]
         },
         {
-          "name": "DrawCards",
-          "parameters": [ 1, 1 ]
+          "name": "PreserveBlock",
+          "parameters": [ 0, 8 ]
         },
         {
           "name": "ShieldModifiers"
@@ -364,12 +345,19 @@
       "rarity": "Common",
       "modifiersData": [
         {
+          "name": "EquipmentBlock",
+          "parameters": [ 0.75 ]
+        },
+        {
           "name": "Plating",
-          "parameters": [ 0, 6 ]
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "AreaOfEffect",
-          "parameters": [ 0, 2 ]
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
         },
         {
           "name": "DefenseCost",
@@ -384,11 +372,15 @@
       "modifiersData": [
         {
           "name": "EquipmentBlock",
-          "parameters": [ 1.0 ]
+          "parameters": [ 0.75 ]
+        },
+        {
+          "name": "Plating",
+          "parameters": [ 0, 3 ]
         },
         {
           "name": "Slow",
-          "parameters": [ 1, 2 ]
+          "parameters": [ 0, 5 ]
         },
         {
           "name": "ShieldModifiers"
@@ -405,11 +397,43 @@
       "rarity": "Common",
       "modifiersData": [
         {
-          "name": "EquipmentBlock",
-          "parameters": [ 0.75 ]
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.5 ]
+            }
+          ]
         },
         {
-          "name": "Protection",
+          "name": "MoveCard",
+          "parameters": [ 1, "self", "hand" ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
+      "name": "Shield Shove",
+      "description": "",
+      "rarity": "Common",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.0 ]
+        },
+        {
+          "name": "Damage",
+          "parameters": [ 3 ]
+        },
+        {
+          "name": "Stun",
           "parameters": [ 0, 1 ]
         },
         {
@@ -444,29 +468,21 @@
       ]
     },
     {
-      "name": "Iron Discipline",
+      "name": "Gallop",
       "description": "",
       "rarity": "Common",
       "modifiersData": [
         {
-          "name": "Cleanse",
-          "parameters": [ 0, 1 ],
-          "children": [
-            {
-              "name": "Weakness"
-            }
-          ]
+          "name": "Speed",
+          "parameters": [ 0, 6 ]
         },
         {
-          "name": "Power",
-          "parameters": [ 0, 1 ]
-        },
-        {
-          "name": "Exhaust"
+          "name": "Plating",
+          "parameters": [ 0, 3 ]
         },
         {
           "name": "ActionCost",
-          "parameters": [ 1 ]
+          "parameters": [ 0 ]
         }
       ]
     },
@@ -480,8 +496,8 @@
           "parameters": [ 0, 2 ]
         },
         {
-          "name": "DrawCards",
-          "parameters": [ 0, 1 ]
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 5 ]
         },
         {
           "name": "Exhaust"
@@ -498,11 +514,12 @@
       "rarity": "Common",
       "modifiersData": [
         {
-          "name": "Retain"
+          "name": "Plating",
+          "parameters": [ 0, 4 ]
         },
         {
-          "name": "Plating",
-          "parameters": [ 0, 5 ]
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
         },
         {
           "name": "Exhaust"
@@ -519,12 +536,12 @@
       "rarity": "Common",
       "modifiersData": [
         {
-          "name": "Protection",
-          "parameters": [ 0, 1 ]
+          "name": "Plating",
+          "parameters": [ 0, 4 ]
         },
         {
           "name": "AreaOfEffect",
-          "parameters": [ 0, 5 ]
+          "parameters": [ 0, 3 ]
         },
         {
           "name": "ActionCost",
@@ -539,11 +556,11 @@
       "modifiersData": [
         {
           "name": "Plating",
-          "parameters": [ 0, 4 ]
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "DrawCards",
-          "parameters": [ 0, 1 ]
+          "parameters": [ 1, 1 ]
         },
         {
           "name": "ActionCost",
@@ -562,6 +579,10 @@
         },
         {
           "name": "Weakness",
+          "parameters": [ 0, 2 ]
+        },
+        {
+          "name": "Plating",
           "parameters": [ 0, 1 ]
         },
         {
@@ -584,11 +605,15 @@
       "modifiersData": [
         {
           "name": "WeaponDamage",
-          "parameters": [ 1.75 ]
+          "parameters": [ 1.5 ]
+        },
+        {
+          "name": "Conversion",
+          "parameters": [ "block", "damage", 0.25 ]
         },
         {
           "name": "Stun",
-          "parameters": [ 1, 2 ]
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "WeaponModifiers"
@@ -614,11 +639,11 @@
         },
         {
           "name": "Pierce",
-          "parameters": [ 6 ]
+          "parameters": [ 10 ]
         },
         {
-          "name": "Vulnerable",
-          "parameters": [ 0, 1 ]
+          "name": "Frailty",
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "WeaponModifiers"
@@ -639,20 +664,24 @@
       "modifiersData": [
         {
           "name": "WeaponDamage",
-          "parameters": [ 1.25 ]
+          "parameters": [ 1.75 ]
         },
         {
           "name": "Enhance",
           "parameters": [ 0 ],
           "children": [
             {
-              "name": "Fortitude"
+              "name": "Plating"
             },
             {
               "name": "WeaponDamage",
-              "parameters": [ 1.0 ]
+              "parameters": [ 0.75 ]
             }
           ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
         },
         {
           "name": "WeaponModifiers"
@@ -677,17 +706,12 @@
           "parameters": [ 1.0 ]
         },
         {
-          "name": "Exploit",
-          "parameters": [ 0 ],
-          "children": [
-            {
-              "name": "Vulnerable"
-            },
-            {
-              "name": "Weakness",
-              "parameters": [ 0, 2 ]
-            }
-          ]
+          "name": "EquipmentBlock",
+          "parameters": [ 0.5 ]
+        },
+        {
+          "name": "PreserveBlock",
+          "parameters": [ 0, 8 ]
         },
         {
           "name": "WeaponModifiers"
@@ -708,14 +732,19 @@
       "modifiersData": [
         {
           "name": "EquipmentBlock",
-          "parameters": [ 1.75 ]
+          "parameters": [ 1.5 ]
         },
         {
-          "name": "Cleanse",
-          "parameters": [ 0, 1 ],
+          "name": "Plating",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "Bolster",
+          "parameters": [ "before" ],
           "children": [
             {
-              "name": "Vulnerable"
+              "name": "Plating",
+              "parameters": [ 0, 2 ]
             }
           ]
         },
@@ -735,11 +764,11 @@
       "modifiersData": [
         {
           "name": "EquipmentBlock",
-          "parameters": [ 1.0 ]
+          "parameters": [ 1.5 ]
         },
         {
-          "name": "Damage",
-          "parameters": [ 8 ]
+          "name": "Conversion",
+          "parameters": [ "block", "damage", 0.5 ]
         },
         {
           "name": "ShieldModifiers"
@@ -757,17 +786,11 @@
       "modifiersData": [
         {
           "name": "EquipmentBlock",
-          "parameters": [ 1.0 ]
+          "parameters": [ 1.25 ]
         },
         {
-          "name": "Bolster",
-          "parameters": [ "before" ],
-          "children": [
-            {
-              "name": "EquipmentBlock",
-              "parameters": [ 0.25 ]
-            }
-          ]
+          "name": "Frailty",
+          "parameters": [ 0, 2 ]
         },
         {
           "name": "ShieldModifiers"
@@ -792,7 +815,7 @@
           "parameters": [ 0 ],
           "children": [
             {
-              "name": "Fortitude"
+              "name": "Plating"
             },
             {
               "name": "EquipmentBlock",
@@ -841,6 +864,32 @@
       ]
     },
     {
+      "name": "Bodyguard",
+      "description": "",
+      "rarity": "Uncommon",
+      "modifiersData": [
+        {
+          "name": "EquipmentBlock",
+          "parameters": [ 1.25 ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "ShieldModifiers"
+        },
+        {
+          "name": "DefenseCost",
+          "parameters": [ 1 ]
+        }
+      ]
+    },
+    {
       "name": "Stalwart",
       "description": "",
       "rarity": "Uncommon",
@@ -868,8 +917,8 @@
           "parameters": [ 0, 6 ]
         },
         {
-          "name": "Fortitude",
-          "parameters": [ 0, 2 ]
+          "name": "PreserveBlock",
+          "parameters": [ 0, -1 ]
         },
         {
           "name": "Exhaust"
@@ -886,34 +935,18 @@
       "rarity": "Uncommon",
       "modifiersData": [
         {
-          "name": "Power",
-          "parameters": [ 0, 1 ]
+          "name": "Plating",
+          "parameters": [ 0, 3 ]
         },
         {
-          "name": "Fortitude",
-          "parameters": [ 0, 1 ]
-        },
-        {
-          "name": "DrawCards",
-          "parameters": [ 0, 1 ]
-        },
-        {
-          "name": "ActionCost",
-          "parameters": [ 1 ]
-        }
-      ]
-    },
-    {
-      "name": "Squire",
-      "description": "",
-      "rarity": "Uncommon",
-      "modifiersData": [
-        {
-          "name": "MoveCard",
-          "parameters": [ 1, "discard", "hand", "choose" ]
-        },
-        {
-          "name": "Exhaust"
+          "name": "OnBlock",
+          "parameters": [ 0, 1, 0, 2, 0, "true" ],
+          "children": [
+            {
+              "name": "Fortitude",
+              "parameters": [ 0, 1 ]
+            }
+          ]
         },
         {
           "name": "ActionCost",
@@ -927,12 +960,12 @@
       "rarity": "Uncommon",
       "modifiersData": [
         {
-          "name": "Fortitude",
-          "parameters": [ 0, 1 ]
+          "name": "PreserveBlock",
+          "parameters": [ 3, 10 ]
         },
         {
-          "name": "Energy",
-          "parameters": [ 1, 1 ]
+          "name": "Fortitude",
+          "parameters": [ 0, 1 ]
         },
         {
           "name": "DrawCards",
@@ -950,16 +983,25 @@
       "rarity": "Rare",
       "modifiersData": [
         {
-          "name": "Vulnerable",
-          "parameters": [ 0, 2 ]
-        },
-        {
           "name": "WeaponDamage",
-          "parameters": [ 1.75 ]
+          "parameters": [ 2.25 ]
         },
         {
           "name": "Slow",
-          "parameters": [ 1, 3 ]
+          "parameters": [ 0, 10 ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Plating"
+            },
+            {
+              "name": "Stun",
+              "parameters": [ 0, 1 ]
+            }
+          ]
         },
         {
           "name": "WeaponModifiers"
@@ -980,16 +1022,31 @@
       "rarity": "Rare",
       "modifiersData": [
         {
-          "name": "WeaponDamage",
-          "parameters": [ 1.5 ]
+          "name": "Multi",
+          "parameters": [ 2 ],
+          "children": [
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.75 ]
+            }
+          ]
         },
         {
-          "name": "WeaponDamage",
-          "parameters": [ 1.5 ]
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Fortitude"
+            },
+            {
+              "name": "WeaponDamage",
+              "parameters": [ 1.5 ]
+            }
+          ]
         },
         {
           "name": "Pierce",
-          "parameters": [ 5 ]
+          "parameters": [ 20 ]
         },
         {
           "name": "WeaponModifiers"
@@ -1014,8 +1071,34 @@
           "parameters": [ 1.75 ]
         },
         {
-          "name": "MoveCard",
-          "parameters": [ 1, "self", "hand" ]
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Plating"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Enhance",
+          "parameters": [ 0 ],
+          "children": [
+            {
+              "name": "Fortitude"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 1.0 ]
+            }
+          ]
+        },
+        {
+          "name": "Retain",
+          "parameters": [ 0, 1, "self" ]
         },
         {
           "name": "ShieldModifiers"
@@ -1033,15 +1116,15 @@
       "modifiersData": [
         {
           "name": "EquipmentBlock",
-          "parameters": [ 1.5 ]
+          "parameters": [ 2.0 ]
         },
         {
-          "name": "Power",
-          "parameters": [ 0, 2 ]
+          "name": "PreserveBlock",
+          "parameters": [ 0, -1 ]
         },
         {
-          "name": "MoveCard",
-          "parameters": [ 1, "self", "library" ]
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 5 ]
         },
         {
           "name": "ShieldModifiers"
@@ -1053,17 +1136,19 @@
       ]
     },
     {
-      "name": "Living Wall",
+      "name": "Ring of Shields",
       "description": "",
       "rarity": "Rare",
       "modifiersData": [
         {
-          "name": "EquipmentBlock",
-          "parameters": [ 1.5 ]
-        },
-        {
-          "name": "Fortitude",
-          "parameters": [ 0, 2 ]
+          "name": "Multi",
+          "parameters": [ 3 ],
+          "children": [
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.75 ]
+            }
+          ]
         },
         {
           "name": "AreaOfEffect",
@@ -1085,16 +1170,11 @@
       "modifiersData": [
         {
           "name": "Fortitude",
-          "parameters": [ 0, 5 ]
+          "parameters": [ 0, 4 ]
         },
         {
-          "name": "Cleanse",
-          "parameters": [ 0, 1 ],
-          "children": [
-            {
-              "name": "Weakness"
-            }
-          ]
+          "name": "PreserveBlock",
+          "parameters": [ -1, 15 ]
         },
         {
           "name": "Exhaust"
@@ -1106,17 +1186,21 @@
       ]
     },
     {
-      "name": "Crusade",
+      "name": "Stand Together",
       "description": "",
       "rarity": "Rare",
       "modifiersData": [
         {
-          "name": "Power",
-          "parameters": [ 0, 3 ]
+          "name": "Plating",
+          "parameters": [ 0, 8 ]
         },
         {
           "name": "Fortitude",
           "parameters": [ 0, 3 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 5 ]
         },
         {
           "name": "Exhaust"
@@ -1134,11 +1218,19 @@
       "modifiersData": [
         {
           "name": "WeaponDamage",
-          "parameters": [ 2.5 ]
+          "parameters": [ 3.0 ]
         },
         {
           "name": "Conversion",
           "parameters": [ "block", "damage", 1 ]
+        },
+        {
+          "name": "Pierce",
+          "parameters": [ 20 ]
+        },
+        {
+          "name": "AreaOfEffect",
+          "parameters": [ 0, 1 ]
         },
         {
           "name": "Exhaust"
@@ -1166,12 +1258,8 @@
           "parameters": [ 2.0 ]
         },
         {
-          "name": "Damage",
-          "parameters": [ 12 ]
-        },
-        {
-          "name": "Fortitude",
-          "parameters": [ 0, 4 ]
+          "name": "Plating",
+          "parameters": [ -1, 3 ]
         },
         {
           "name": "Exhaust"
@@ -1191,8 +1279,21 @@
       "rarity": "Epic",
       "modifiersData": [
         {
-          "name": "ActionCost",
-          "parameters": [ 1 ]
+          "name": "Improve",
+          "parameters": [ 0, -1, "library" ],
+          "children": [
+            {
+              "name": "Defense"
+            },
+            {
+              "name": "EquipmentBlock",
+              "parameters": [ 0.5 ]
+            },
+            {
+              "name": "AreaOfEffect",
+              "parameters": [ 0, 3 ]
+            }
+          ]
         },
         {
           "name": "Innate"
@@ -1205,17 +1306,8 @@
           "name": "Exhaust"
         },
         {
-          "name": "Improve",
-          "parameters": [ 0, -1, "library" ],
-          "children": [
-            {
-              "name": "Defense"
-            },
-            {
-              "name": "Protection",
-              "parameters": [ 0, 1 ]
-            }
-          ]
+          "name": "ActionCost",
+          "parameters": [ 1 ]
         }
       ]
     }
