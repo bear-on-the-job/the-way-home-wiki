@@ -19,10 +19,7 @@
         {
           "name": "Melee"
         }
-      ],
-      "imageData": {
-        "resourceName": "Texture/Cards/sword-strike-2"
-      }
+      ]
     },
     {
       "name": "Strong Strike",
@@ -43,10 +40,7 @@
           "name": "Melee"
         }
       ],
-      "animation": { "speed": "slow" },
-      "imageData": {
-        "resourceName": "Texture/Cards/sword-strike-2"
-      }
+      "animation": { "speed": "slow" }
     },
     {
       "name": "Block",
