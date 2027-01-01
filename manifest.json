@@ -1,6 +1,6 @@
 {
- "commit": "d3dbcef4f661bacbfd1ad5007547292dcb7a5761",
- "built": "2026-12-31T17:31:53Z",
+ "commit": "567e81aa8ac32b38e62a25ac8aee8a89df7d7f9b",
+ "built": "2027-01-01T05:26:27Z",
  "files": [
   {
    "path": "packs/content/alchemist.cards",
@@ -4687,19 +4687,19 @@
   },
   {
    "path": "_framework/blazor.boot.json",
-   "sha256": "3f6df476d762bd82a25638a6f9029e2cedc60e3ab5088f9797ee9a20f1760e26",
+   "sha256": "283b888a86f0d9fa3a01577b4192cf1cb10300a4c7eb82333ad121cdf4038713",
    "bytes": 5089,
    "role": "generated"
   },
   {
    "path": "_framework/CardEngine.wasm",
-   "sha256": "4eec23d36b6fd877b2f2fad34c9c754fb1264a6842f3bc730f4f3c14d3008155",
+   "sha256": "e751001a160561dd871e87b1a7ba7ba7578883553bd91ee87a11b1a298a02b82",
    "bytes": 7957,
    "role": "generated"
   },
   {
    "path": "_framework/CardText.wasm",
-   "sha256": "fd700153056e1f4d9da2560a249393d0287fe364dc4d7f35ca0d734724276e58",
+   "sha256": "7b169ec8e08a13663c7288fcc193837e4493b22d019e12223b767582260c4bb6",
    "bytes": 161557,
    "role": "generated"
   },
@@ -4729,13 +4729,13 @@
   },
   {
    "path": "_framework/Game.Core.wasm",
-   "sha256": "836e175c4e41e9243673ed3e90db122871c1fa24daeaa6a49465167dea9a7d4e",
-   "bytes": 1181973,
+   "sha256": "f11368bccd905b7099131f29501292c94f393d90356170abe1c6e49d19542442",
+   "bytes": 1189653,
    "role": "generated"
   },
   {
    "path": "_framework/Game.Presentation.wasm",
-   "sha256": "3028f03b18a2f753652c46045a3f78430a89b43eda1c8e0775c65f1cb7a68681",
+   "sha256": "f300a9a39db9ce59a59d4769edda1ce8b568ed391a6a9343babd535b9ae58f0a",
    "bytes": 37653,
    "role": "generated"
   },
@@ -4813,8 +4813,8 @@
   },
   {
    "path": "_framework/System.Linq.wasm",
-   "sha256": "2770a704f648260c5769e95a2ac4c00b41c3f595af3175dd5a2df13833dbc80e",
-   "bytes": 65301,
+   "sha256": "724a86d5f13dd0282f6a2973075e7495c2c2a299a106c385a128d81a73c9ba28",
+   "bytes": 65813,
    "role": "generated"
   },
   {
@@ -4825,8 +4825,8 @@
   },
   {
    "path": "_framework/System.Private.CoreLib.wasm",
-   "sha256": "f2c6f191667ad0e8b5544ed67ef633309cebe86d0aaf40d208b82ea91112e234",
-   "bytes": 1550101,
+   "sha256": "92d61ec14ad8e89041aeffe441a1b25600b4ddef0dd2d24f8ecb68b0041660f7",
+   "bytes": 1552661,
    "role": "generated"
   },
   {
@@ -4849,7 +4849,7 @@
   },
   {
    "path": "_framework/System.Runtime.Numerics.wasm",
-   "sha256": "95218d238b5bf0e0816fe414ab32aec4fb8795f4c7a4bc3458d1642b026b7aa5",
+   "sha256": "a1264f596990a8c496b776b27cb1d9f6371e37d05215259c72d241637bf3fab1",
    "bytes": 76053,
    "role": "generated"
   },
