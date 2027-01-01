@@ -1,6 +1,6 @@
 {
- "commit": "567e81aa8ac32b38e62a25ac8aee8a89df7d7f9b",
- "built": "2027-01-01T05:26:27Z",
+ "commit": "4bda95ffaf90c916416f3f5f17dd30ec6c87faca",
+ "built": "2027-01-01T11:32:42Z",
  "files": [
   {
    "path": "packs/content/alchemist.cards",
@@ -4687,19 +4687,19 @@
   },
   {
    "path": "_framework/blazor.boot.json",
-   "sha256": "283b888a86f0d9fa3a01577b4192cf1cb10300a4c7eb82333ad121cdf4038713",
+   "sha256": "8513c9b59744372d727ad9e54ebbfebd731cefb99da90d2b29eca52013e92004",
    "bytes": 5089,
    "role": "generated"
   },
   {
    "path": "_framework/CardEngine.wasm",
-   "sha256": "e751001a160561dd871e87b1a7ba7ba7578883553bd91ee87a11b1a298a02b82",
+   "sha256": "41f1aff9002e7490ccb4be18e3b15b23b9e2e3dd292419fc7554fe7cc9c010d3",
    "bytes": 7957,
    "role": "generated"
   },
   {
    "path": "_framework/CardText.wasm",
-   "sha256": "7b169ec8e08a13663c7288fcc193837e4493b22d019e12223b767582260c4bb6",
+   "sha256": "968fec69799e3dfffaab8cc22525e356975731c1bf3500e8b9a865107613a0f7",
    "bytes": 161557,
    "role": "generated"
   },
@@ -4729,13 +4729,13 @@
   },
   {
    "path": "_framework/Game.Core.wasm",
-   "sha256": "f11368bccd905b7099131f29501292c94f393d90356170abe1c6e49d19542442",
-   "bytes": 1189653,
+   "sha256": "72545bc5f63b04ada3d6ec0ec430cf8b9e6aa40bfc2e7607f8d38906b60a6fc3",
+   "bytes": 1191701,
    "role": "generated"
   },
   {
    "path": "_framework/Game.Presentation.wasm",
-   "sha256": "f300a9a39db9ce59a59d4769edda1ce8b568ed391a6a9343babd535b9ae58f0a",
+   "sha256": "2461e2fc708640ca109bf3148bbe8e955226e4098907cdd5e6a2a772d41c7f82",
    "bytes": 37653,
    "role": "generated"
   },
